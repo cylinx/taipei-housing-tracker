@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="台北看房追蹤">
   <meta name="theme-color" content="#f8fafc">
-  <title>台北市中古屋房價趨勢 & 4區釋出物件追蹤</title>
+  <title>台北市中古屋房價趨勢 &amp; 釋出物件追蹤</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='68' font-size='56' text-anchor='middle'>🏠</text></svg>">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
   <style>
@@ -731,8 +731,8 @@
   <!-- 頂部列 -->
   <div class="top-bar">
     <div class="brand">
-      <h1>🏠 台北市房價趨勢 &amp; 4 區釋出物件追蹤</h1>
-      <div class="subtitle">內政部實價登錄 12 區中古屋趨勢 × 中山 / 中正 / 松山 / 文山 電梯大樓・華廈 2 房以上</div>
+      <h1>🏠 台北市房價趨勢 &amp; 釋出物件追蹤</h1>
+      <div class="subtitle" id="brandSubtitle">內政部實價登錄 12 區中古屋趨勢 × 關注區域 電梯大樓・華廈 2 房以上</div>
     </div>
     <div class="meta-pills">
       <span class="pill" id="moiUpdatedPill">實登載入中...</span>
@@ -745,7 +745,7 @@
   <!-- 快速錨點切換 -->
   <div class="nav-tabs">
     <a class="nav-tab active" href="#trendsSection" onclick="setActiveNav(this)">📈 台北市 12 區中古屋趨勢</a>
-    <a class="nav-tab" href="#listingsSection" onclick="setActiveNav(this)">🏢 4 區釋出物件（電梯大樓/華廈 2房+）</a>
+    <a class="nav-tab" href="#listingsSection" id="navListingsTab" onclick="setActiveNav(this)">🏢 釋出物件追蹤（電梯大樓/華廈 2房+）</a>
   </div>
 
   <!-- 區塊 1：台北市 12 區中古屋平均成交單價趨勢 -->
@@ -770,7 +770,7 @@
     </div>
 
     <div class="controls-row">
-      <button class="btn-sm" onclick="selectFocusDistricts()">⭐ 只看關注 4 區（中山/中正/松山/文山）</button>
+      <button class="btn-sm" id="btnSelectFocus" onclick="selectFocusDistricts()">⭐ 只看關注區域</button>
       <button class="btn-sm" onclick="selectAllDistricts()">全選 12 區</button>
       <button class="btn-sm" onclick="clearDistricts()">清除勾選</button>
     </div>
@@ -783,17 +783,17 @@
 
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-top:16px;">
       <strong style="font-size:0.9rem;">台北市 12 區近期成交單價總覽（<span id="recentWindowLabel">近 3 個月</span>，點擊卡片可切換上方曲線）</strong>
-      <span style="font-size:0.78rem; color:var(--muted);">★ 標示為你關注的 4 個行政區</span>
+      <span style="font-size:0.78rem; color:var(--muted);" id="focusHintText">★ 標示為你關注的行政區</span>
     </div>
     <div class="summary-grid" id="districtSummaryGrid"></div>
 
     <div class="note-box" id="moiMethodology">載入中...</div>
   </section>
 
-  <!-- 區塊 2：4 區釋出物件清單 -->
+  <!-- 區塊 2：關注區域釋出物件清單 -->
   <section class="card" id="listingsSection">
     <div class="section-head">
-      <h2>🏢 中山 / 中正 / 松山 / 文山 釋出物件追蹤</h2>
+      <h2 id="listingsSectionTitle">🏢 關注區域釋出物件追蹤</h2>
       <div id="sourceStatusBadges" style="display:flex; gap:6px; flex-wrap:wrap;"></div>
     </div>
 
@@ -839,11 +839,7 @@
         <div class="field">
           <label for="fDistrict">行政區</label>
           <select id="fDistrict" onchange="resetPageAndRenderListings()">
-            <option value="ALL">全部關注 4 區</option>
-            <option value="中山區">中山區</option>
-            <option value="中正區">中正區</option>
-            <option value="松山區">松山區</option>
-            <option value="文山區">文山區</option>
+            <option value="ALL">全部關注區域</option>
           </select>
         </div>
 
@@ -972,7 +968,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-  const FOCUS_DISTRICTS = ['中山區', '中正區', '松山區', '文山區'];
+  let FOCUS_DISTRICTS = ['中山區', '中正區', '松山區', '文山區', '內湖區', '南港區', '士林區', '大同區'];
   const DISTRICT_COLORS = {
     '大安區': '#ef4444',
     '信義區': '#f97316',
@@ -1320,6 +1316,38 @@
     const sel = document.getElementById('fMrtDist');
     sel.value = sel.value === '500' ? '99999' : '500';
     onMrtDistChange();
+  }
+
+  function populateDistrictDropdown() {
+    if (!listingsData) return;
+    const configured = (listingsData.filters && listingsData.filters.districts) || [];
+    const counts = {};
+    (listingsData.listings || []).forEach(it => {
+      if (it.district) counts[it.district] = (counts[it.district] || 0) + 1;
+    });
+    const ordered = Array.from(new Set([...configured, ...Object.keys(counts)]));
+    if (ordered.length > 0) {
+      FOCUS_DISTRICTS = ordered;
+      trendState.selectedDistricts = new Set(ordered);
+    }
+
+    const shortNames = ordered.map(d => d.replace(/區$/, '')).join(' / ');
+    document.getElementById('brandSubtitle').textContent =
+      `內政部實價登錄 12 區中古屋趨勢 × ${shortNames} 電梯大樓・華廈 2 房以上`;
+    document.getElementById('navListingsTab').textContent =
+      `🏢 ${ordered.length} 區釋出物件（電梯大樓/華廈 2房+）`;
+    document.getElementById('btnSelectFocus').textContent =
+      `⭐ 只看關注 ${ordered.length} 區（${shortNames}）`;
+    document.getElementById('focusHintText').textContent =
+      `★ 標示為你關注的 ${ordered.length} 個行政區`;
+    document.getElementById('listingsSectionTitle').textContent =
+      `🏢 ${shortNames} 釋出物件追蹤`;
+
+    const sel = document.getElementById('fDistrict');
+    const prev = sel.value || 'ALL';
+    sel.innerHTML = `<option value="ALL">全部關注 ${ordered.length} 區</option>` +
+      ordered.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}（${counts[d] || 0}）</option>`).join('');
+    if (prev === 'ALL' || ordered.includes(prev)) sel.value = prev;
   }
 
   function populateMrtStationDropdown() {
@@ -1680,6 +1708,7 @@
       document.getElementById('listUpdatedPill').classList.add('ok');
 
       configureBudgetSliderCap(listingsData.filters && listingsData.filters.maxPriceWan);
+      populateDistrictDropdown();
       document.getElementById('fMinPrice').value = userPrefs.minBudgetWan || '';
       document.getElementById('fMaxPrice').value = userPrefs.maxBudgetWan || '';
       syncBudgetControlsUI(userPrefs.maxBudgetWan || '');

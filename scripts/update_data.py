@@ -35,7 +35,7 @@ def main():
         fetch_moi_trends(config_path, moi_path)
 
     if not args.moi_only:
-        print("\n=== Step 2: Updating Active Listings (中山 / 中正 / 松山 / 文山) ===")
+        print("\n=== Step 2: Updating Active Listings (Target Districts from config.json) ===")
         fetch_all_listings(config_path, moi_path, history_path, listings_path)
 
     print("\nAll updates completed successfully!")

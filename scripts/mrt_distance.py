@@ -212,7 +212,7 @@ def load_json_safe(path, fallback):
         return fallback
 
 
-def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_sinyi=200, max_new_geo=150):
+def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_sinyi=500, max_new_geo=300):
     """
     替每筆物件補上 nearestMrt / nearestMrtLines / mrtDistanceM / mrtWalkMin / mrtPrecision。
     使用 mrt_cache.json（物件精確座標快取）與 geo_cache.json（路段座標快取），確保日後每日執行極速。

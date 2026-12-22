@@ -434,6 +434,7 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
     moi_elev_summary = moi_data.get("summary", {}).get("elevator_used", {})
     moi_all_summary = moi_data.get("summary", {}).get("all_used", {})
     is_initial_run = len(history) == 0
+    prev_districts = {x.get("district") for x in prev_listings_payload.get("listings", []) if x.get("district")}
 
     enriched = []
     seen_uids = set()
@@ -444,6 +445,8 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
         seen_uids.add(uid)
 
         price = item.get("priceWan")
+        dname = item["district"]
+        is_new_district_baseline = (not is_initial_run) and (dname not in prev_districts)
         hist = history.get(uid)
 
         if not hist:
@@ -452,6 +455,7 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
                 "lastSeen": today_str,
                 "initialPriceWan": price,
                 "lastPriceWan": price,
+                "baselineOnly": is_initial_run or is_new_district_baseline,
                 "priceEvents": [{"date": today_str, "priceWan": price}],
             }
             history[uid] = hist
@@ -461,10 +465,10 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
                 hist.setdefault("priceEvents", []).append({"date": today_str, "priceWan": price})
                 hist["lastPriceWan"] = price
 
-        # 判斷是否為新上架（初次建立快照時不把全部標成 NEW，避免畫面滿滿 NEW；若後續更新發現新物件，維持 new_badge_days 天）
+        # 初次建檔或新加入行政區的首批物件不標為 NEW，之後每日新增的才標為 NEW
         first_seen_dt = datetime.strptime(hist["firstSeen"], "%Y-%m-%d").replace(tzinfo=TAIPEI_TZ)
         days_since_first = (now - first_seen_dt).days
-        is_new = (not is_initial_run) and (days_since_first <= new_badge_days)
+        is_new = (not hist.get("baselineOnly", False)) and (not is_initial_run) and (days_since_first <= new_badge_days)
 
         # 計算降價（優先採跨日追蹤降幅，其次採房仲原站標示之原價降幅）
         tracked_drop = 0.0
