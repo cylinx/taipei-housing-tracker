@@ -1,0 +1,40 @@
+name: Update Taipei Housing Data
+
+on:
+  schedule:
+    # 每天台灣時間早上 08:30 自動更新一次（UTC 00:30）
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run housing data updater
+        run: python3 scripts/update_data.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/price_trends.json data/listings.json data/price_history.json data/mrt_cache.json data/geo_cache.json
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore: update taipei housing trends & listings ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
+            git push
+          fi

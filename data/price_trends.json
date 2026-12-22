@@ -1,0 +1,3784 @@
+{
+  "updatedAt": "2026-12-23T00:36:23+08:00",
+  "source": "內政部不動產交易實價登錄開放資料 (plvr.land.moi.gov.tw)",
+  "methodology": "台北市12區中古住宅（屋齡≥5年），已排除車位價積、親友/特殊交易、預售與毛胚屋，單價為萬/坪。",
+  "loadedSeasons": [
+    "112S4",
+    "113S1",
+    "113S2",
+    "113S3",
+    "113S4",
+    "114S1",
+    "114S2",
+    "114S3",
+    "114S4",
+    "115S1",
+    "115S2",
+    "115S3",
+    "10d_20261001",
+    "10d_20261011",
+    "10d_20261021",
+    "10d_20261101",
+    "10d_20261111",
+    "10d_20261121",
+    "10d_20261201",
+    "10d_20261211",
+    "current"
+  ],
+  "totalRawRows": 78039,
+  "totalValidDeals": 35885,
+  "months": [
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "recentWindowLabel": "2026-08 ~ 2026-10",
+  "districts": [
+    "中正區",
+    "大同區",
+    "中山區",
+    "松山區",
+    "大安區",
+    "萬華區",
+    "信義區",
+    "士林區",
+    "北投區",
+    "內湖區",
+    "南港區",
+    "文山區"
+  ],
+  "series": {
+    "all_used": {
+      "中正區": [
+        {
+          "avg": 94.6,
+          "median": 94.8,
+          "count": 80
+        },
+        {
+          "avg": 99.2,
+          "median": 92.1,
+          "count": 56
+        },
+        {
+          "avg": 95.6,
+          "median": 89.1,
+          "count": 60
+        },
+        {
+          "avg": 93.0,
+          "median": 83.6,
+          "count": 46
+        },
+        {
+          "avg": 100.7,
+          "median": 92.4,
+          "count": 41
+        },
+        {
+          "avg": 89.5,
+          "median": 81.3,
+          "count": 53
+        },
+        {
+          "avg": 81.3,
+          "median": 77.0,
+          "count": 44
+        },
+        {
+          "avg": 95.7,
+          "median": 89.4,
+          "count": 40
+        },
+        {
+          "avg": 94.3,
+          "median": 85.0,
+          "count": 33
+        },
+        {
+          "avg": 95.7,
+          "median": 92.3,
+          "count": 41
+        },
+        {
+          "avg": 92.3,
+          "median": 88.7,
+          "count": 35
+        },
+        {
+          "avg": 94.1,
+          "median": 85.0,
+          "count": 42
+        },
+        {
+          "avg": 92.7,
+          "median": 89.0,
+          "count": 35
+        },
+        {
+          "avg": 96.2,
+          "median": 92.0,
+          "count": 49
+        },
+        {
+          "avg": 106.9,
+          "median": 96.6,
+          "count": 39
+        },
+        {
+          "avg": 101.1,
+          "median": 94.8,
+          "count": 42
+        },
+        {
+          "avg": 97.7,
+          "median": 93.2,
+          "count": 44
+        },
+        {
+          "avg": 95.7,
+          "median": 86.5,
+          "count": 47
+        },
+        {
+          "avg": 90.7,
+          "median": 84.1,
+          "count": 42
+        },
+        {
+          "avg": 97.7,
+          "median": 97.4,
+          "count": 31
+        },
+        {
+          "avg": 100.9,
+          "median": 96.7,
+          "count": 29
+        },
+        {
+          "avg": 111.5,
+          "median": 105.0,
+          "count": 37
+        },
+        {
+          "avg": 104.4,
+          "median": 90.8,
+          "count": 50
+        },
+        {
+          "avg": 96.3,
+          "median": 90.1,
+          "count": 45
+        },
+        {
+          "avg": 102.8,
+          "median": 95.9,
+          "count": 52
+        },
+        {
+          "avg": 100.3,
+          "median": 93.2,
+          "count": 45
+        },
+        {
+          "avg": 105.4,
+          "median": 98.0,
+          "count": 40
+        },
+        {
+          "avg": 103.1,
+          "median": 99.9,
+          "count": 35
+        },
+        {
+          "avg": 100.4,
+          "median": 85.5,
+          "count": 12
+        }
+      ],
+      "大同區": [
+        {
+          "avg": 74.8,
+          "median": 74.5,
+          "count": 53
+        },
+        {
+          "avg": 74.7,
+          "median": 69.0,
+          "count": 43
+        },
+        {
+          "avg": 75.0,
+          "median": 75.3,
+          "count": 40
+        },
+        {
+          "avg": 75.7,
+          "median": 70.9,
+          "count": 35
+        },
+        {
+          "avg": 76.8,
+          "median": 69.4,
+          "count": 29
+        },
+        {
+          "avg": 69.2,
+          "median": 66.0,
+          "count": 43
+        },
+        {
+          "avg": 69.4,
+          "median": 69.7,
+          "count": 35
+        },
+        {
+          "avg": 85.5,
+          "median": 74.8,
+          "count": 18
+        },
+        {
+          "avg": 73.4,
+          "median": 72.1,
+          "count": 19
+        },
+        {
+          "avg": 70.9,
+          "median": 69.3,
+          "count": 24
+        },
+        {
+          "avg": 69.9,
+          "median": 69.9,
+          "count": 25
+        },
+        {
+          "avg": 69.9,
+          "median": 68.8,
+          "count": 42
+        },
+        {
+          "avg": 78.6,
+          "median": 68.2,
+          "count": 36
+        },
+        {
+          "avg": 74.4,
+          "median": 73.3,
+          "count": 33
+        },
+        {
+          "avg": 73.7,
+          "median": 76.4,
+          "count": 30
+        },
+        {
+          "avg": 77.0,
+          "median": 73.0,
+          "count": 28
+        },
+        {
+          "avg": 78.7,
+          "median": 74.0,
+          "count": 36
+        },
+        {
+          "avg": 69.2,
+          "median": 67.5,
+          "count": 34
+        },
+        {
+          "avg": 72.3,
+          "median": 69.7,
+          "count": 19
+        },
+        {
+          "avg": 73.4,
+          "median": 73.4,
+          "count": 32
+        },
+        {
+          "avg": 70.4,
+          "median": 72.7,
+          "count": 13
+        },
+        {
+          "avg": 78.5,
+          "median": 78.2,
+          "count": 31
+        },
+        {
+          "avg": 73.9,
+          "median": 74.0,
+          "count": 38
+        },
+        {
+          "avg": 80.8,
+          "median": 83.8,
+          "count": 45
+        },
+        {
+          "avg": 75.6,
+          "median": 71.8,
+          "count": 31
+        },
+        {
+          "avg": 76.1,
+          "median": 73.5,
+          "count": 27
+        },
+        {
+          "avg": 80.5,
+          "median": 87.0,
+          "count": 16
+        },
+        {
+          "avg": 72.5,
+          "median": 66.7,
+          "count": 12
+        },
+        {
+          "avg": 77.9,
+          "median": 83.2,
+          "count": 14
+        }
+      ],
+      "中山區": [
+        {
+          "avg": 87.1,
+          "median": 80.2,
+          "count": 217
+        },
+        {
+          "avg": 86.8,
+          "median": 84.8,
+          "count": 207
+        },
+        {
+          "avg": 84.4,
+          "median": 80.4,
+          "count": 172
+        },
+        {
+          "avg": 86.8,
+          "median": 83.7,
+          "count": 148
+        },
+        {
+          "avg": 84.5,
+          "median": 82.5,
+          "count": 122
+        },
+        {
+          "avg": 81.7,
+          "median": 78.4,
+          "count": 145
+        },
+        {
+          "avg": 83.8,
+          "median": 81.2,
+          "count": 142
+        },
+        {
+          "avg": 82.2,
+          "median": 78.9,
+          "count": 120
+        },
+        {
+          "avg": 80.4,
+          "median": 79.5,
+          "count": 106
+        },
+        {
+          "avg": 84.2,
+          "median": 83.6,
+          "count": 162
+        },
+        {
+          "avg": 88.1,
+          "median": 83.0,
+          "count": 115
+        },
+        {
+          "avg": 84.9,
+          "median": 82.9,
+          "count": 114
+        },
+        {
+          "avg": 83.3,
+          "median": 78.9,
+          "count": 119
+        },
+        {
+          "avg": 84.0,
+          "median": 80.7,
+          "count": 124
+        },
+        {
+          "avg": 81.5,
+          "median": 75.6,
+          "count": 126
+        },
+        {
+          "avg": 85.1,
+          "median": 81.4,
+          "count": 117
+        },
+        {
+          "avg": 84.7,
+          "median": 80.7,
+          "count": 95
+        },
+        {
+          "avg": 84.0,
+          "median": 79.4,
+          "count": 116
+        },
+        {
+          "avg": 82.5,
+          "median": 80.2,
+          "count": 133
+        },
+        {
+          "avg": 83.5,
+          "median": 79.9,
+          "count": 134
+        },
+        {
+          "avg": 87.1,
+          "median": 83.7,
+          "count": 91
+        },
+        {
+          "avg": 85.6,
+          "median": 80.8,
+          "count": 119
+        },
+        {
+          "avg": 84.1,
+          "median": 81.0,
+          "count": 110
+        },
+        {
+          "avg": 85.4,
+          "median": 82.0,
+          "count": 123
+        },
+        {
+          "avg": 88.9,
+          "median": 88.8,
+          "count": 142
+        },
+        {
+          "avg": 85.3,
+          "median": 83.6,
+          "count": 124
+        },
+        {
+          "avg": 83.8,
+          "median": 77.7,
+          "count": 109
+        },
+        {
+          "avg": 82.0,
+          "median": 76.0,
+          "count": 76
+        },
+        {
+          "avg": 86.8,
+          "median": 82.8,
+          "count": 41
+        }
+      ],
+      "松山區": [
+        {
+          "avg": 88.6,
+          "median": 85.9,
+          "count": 80
+        },
+        {
+          "avg": 88.1,
+          "median": 86.8,
+          "count": 97
+        },
+        {
+          "avg": 84.9,
+          "median": 83.1,
+          "count": 73
+        },
+        {
+          "avg": 92.0,
+          "median": 88.9,
+          "count": 57
+        },
+        {
+          "avg": 84.5,
+          "median": 82.4,
+          "count": 50
+        },
+        {
+          "avg": 85.5,
+          "median": 85.2,
+          "count": 66
+        },
+        {
+          "avg": 89.8,
+          "median": 87.9,
+          "count": 74
+        },
+        {
+          "avg": 91.5,
+          "median": 86.7,
+          "count": 46
+        },
+        {
+          "avg": 87.8,
+          "median": 86.1,
+          "count": 59
+        },
+        {
+          "avg": 91.0,
+          "median": 87.5,
+          "count": 80
+        },
+        {
+          "avg": 84.6,
+          "median": 84.3,
+          "count": 65
+        },
+        {
+          "avg": 91.4,
+          "median": 87.0,
+          "count": 65
+        },
+        {
+          "avg": 89.1,
+          "median": 86.9,
+          "count": 77
+        },
+        {
+          "avg": 88.3,
+          "median": 86.4,
+          "count": 55
+        },
+        {
+          "avg": 87.8,
+          "median": 87.2,
+          "count": 65
+        },
+        {
+          "avg": 91.7,
+          "median": 89.2,
+          "count": 58
+        },
+        {
+          "avg": 92.5,
+          "median": 90.6,
+          "count": 56
+        },
+        {
+          "avg": 92.1,
+          "median": 88.4,
+          "count": 64
+        },
+        {
+          "avg": 89.3,
+          "median": 86.9,
+          "count": 67
+        },
+        {
+          "avg": 89.3,
+          "median": 85.4,
+          "count": 77
+        },
+        {
+          "avg": 88.2,
+          "median": 82.5,
+          "count": 38
+        },
+        {
+          "avg": 86.5,
+          "median": 86.2,
+          "count": 70
+        },
+        {
+          "avg": 91.5,
+          "median": 90.1,
+          "count": 76
+        },
+        {
+          "avg": 91.1,
+          "median": 87.2,
+          "count": 81
+        },
+        {
+          "avg": 98.4,
+          "median": 91.8,
+          "count": 65
+        },
+        {
+          "avg": 92.4,
+          "median": 90.5,
+          "count": 56
+        },
+        {
+          "avg": 90.5,
+          "median": 89.8,
+          "count": 53
+        },
+        {
+          "avg": 97.0,
+          "median": 90.8,
+          "count": 38
+        },
+        {
+          "avg": 100.5,
+          "median": 86.1,
+          "count": 14
+        }
+      ],
+      "大安區": [
+        {
+          "avg": 111.0,
+          "median": 108.2,
+          "count": 143
+        },
+        {
+          "avg": 108.9,
+          "median": 103.0,
+          "count": 130
+        },
+        {
+          "avg": 107.8,
+          "median": 103.6,
+          "count": 79
+        },
+        {
+          "avg": 104.9,
+          "median": 103.7,
+          "count": 95
+        },
+        {
+          "avg": 106.2,
+          "median": 98.4,
+          "count": 87
+        },
+        {
+          "avg": 105.6,
+          "median": 99.5,
+          "count": 76
+        },
+        {
+          "avg": 102.9,
+          "median": 101.4,
+          "count": 98
+        },
+        {
+          "avg": 107.9,
+          "median": 103.5,
+          "count": 75
+        },
+        {
+          "avg": 106.7,
+          "median": 102.5,
+          "count": 81
+        },
+        {
+          "avg": 108.2,
+          "median": 105.7,
+          "count": 116
+        },
+        {
+          "avg": 103.4,
+          "median": 102.2,
+          "count": 102
+        },
+        {
+          "avg": 106.6,
+          "median": 104.0,
+          "count": 117
+        },
+        {
+          "avg": 106.9,
+          "median": 100.1,
+          "count": 84
+        },
+        {
+          "avg": 103.8,
+          "median": 101.3,
+          "count": 91
+        },
+        {
+          "avg": 113.6,
+          "median": 103.7,
+          "count": 96
+        },
+        {
+          "avg": 105.0,
+          "median": 100.0,
+          "count": 106
+        },
+        {
+          "avg": 106.9,
+          "median": 100.2,
+          "count": 87
+        },
+        {
+          "avg": 112.4,
+          "median": 103.6,
+          "count": 104
+        },
+        {
+          "avg": 112.0,
+          "median": 107.9,
+          "count": 112
+        },
+        {
+          "avg": 104.7,
+          "median": 101.6,
+          "count": 93
+        },
+        {
+          "avg": 105.3,
+          "median": 102.7,
+          "count": 51
+        },
+        {
+          "avg": 107.1,
+          "median": 99.8,
+          "count": 99
+        },
+        {
+          "avg": 111.3,
+          "median": 102.9,
+          "count": 122
+        },
+        {
+          "avg": 107.5,
+          "median": 104.1,
+          "count": 105
+        },
+        {
+          "avg": 111.9,
+          "median": 103.2,
+          "count": 100
+        },
+        {
+          "avg": 107.1,
+          "median": 102.4,
+          "count": 87
+        },
+        {
+          "avg": 106.6,
+          "median": 98.2,
+          "count": 85
+        },
+        {
+          "avg": 108.8,
+          "median": 105.5,
+          "count": 55
+        },
+        {
+          "avg": 109.0,
+          "median": 101.7,
+          "count": 37
+        }
+      ],
+      "萬華區": [
+        {
+          "avg": 66.1,
+          "median": 64.8,
+          "count": 96
+        },
+        {
+          "avg": 66.6,
+          "median": 67.0,
+          "count": 85
+        },
+        {
+          "avg": 65.3,
+          "median": 64.7,
+          "count": 68
+        },
+        {
+          "avg": 62.4,
+          "median": 60.5,
+          "count": 36
+        },
+        {
+          "avg": 61.9,
+          "median": 59.8,
+          "count": 55
+        },
+        {
+          "avg": 61.7,
+          "median": 64.5,
+          "count": 52
+        },
+        {
+          "avg": 63.3,
+          "median": 60.4,
+          "count": 63
+        },
+        {
+          "avg": 59.5,
+          "median": 60.0,
+          "count": 42
+        },
+        {
+          "avg": 66.4,
+          "median": 64.9,
+          "count": 39
+        },
+        {
+          "avg": 65.1,
+          "median": 62.3,
+          "count": 62
+        },
+        {
+          "avg": 60.6,
+          "median": 61.9,
+          "count": 40
+        },
+        {
+          "avg": 63.3,
+          "median": 63.5,
+          "count": 56
+        },
+        {
+          "avg": 62.8,
+          "median": 59.0,
+          "count": 49
+        },
+        {
+          "avg": 65.9,
+          "median": 65.8,
+          "count": 39
+        },
+        {
+          "avg": 59.1,
+          "median": 58.0,
+          "count": 44
+        },
+        {
+          "avg": 57.0,
+          "median": 58.9,
+          "count": 36
+        },
+        {
+          "avg": 60.8,
+          "median": 59.8,
+          "count": 53
+        },
+        {
+          "avg": 61.7,
+          "median": 60.0,
+          "count": 40
+        },
+        {
+          "avg": 63.2,
+          "median": 64.8,
+          "count": 49
+        },
+        {
+          "avg": 59.3,
+          "median": 60.0,
+          "count": 46
+        },
+        {
+          "avg": 59.8,
+          "median": 59.4,
+          "count": 22
+        },
+        {
+          "avg": 64.1,
+          "median": 63.5,
+          "count": 45
+        },
+        {
+          "avg": 62.4,
+          "median": 63.7,
+          "count": 52
+        },
+        {
+          "avg": 64.3,
+          "median": 64.8,
+          "count": 58
+        },
+        {
+          "avg": 65.9,
+          "median": 63.9,
+          "count": 50
+        },
+        {
+          "avg": 69.1,
+          "median": 64.6,
+          "count": 39
+        },
+        {
+          "avg": 65.5,
+          "median": 63.3,
+          "count": 43
+        },
+        {
+          "avg": 68.0,
+          "median": 71.0,
+          "count": 25
+        },
+        {
+          "avg": 62.5,
+          "median": 63.0,
+          "count": 18
+        }
+      ],
+      "信義區": [
+        {
+          "avg": 90.6,
+          "median": 87.0,
+          "count": 117
+        },
+        {
+          "avg": 86.1,
+          "median": 80.8,
+          "count": 110
+        },
+        {
+          "avg": 91.7,
+          "median": 89.0,
+          "count": 59
+        },
+        {
+          "avg": 86.3,
+          "median": 78.0,
+          "count": 68
+        },
+        {
+          "avg": 92.8,
+          "median": 87.3,
+          "count": 62
+        },
+        {
+          "avg": 91.6,
+          "median": 85.5,
+          "count": 71
+        },
+        {
+          "avg": 91.8,
+          "median": 81.0,
+          "count": 68
+        },
+        {
+          "avg": 91.5,
+          "median": 83.9,
+          "count": 53
+        },
+        {
+          "avg": 82.7,
+          "median": 80.0,
+          "count": 63
+        },
+        {
+          "avg": 91.1,
+          "median": 89.5,
+          "count": 80
+        },
+        {
+          "avg": 87.4,
+          "median": 80.3,
+          "count": 68
+        },
+        {
+          "avg": 93.4,
+          "median": 88.3,
+          "count": 49
+        },
+        {
+          "avg": 88.8,
+          "median": 80.9,
+          "count": 63
+        },
+        {
+          "avg": 93.1,
+          "median": 86.7,
+          "count": 50
+        },
+        {
+          "avg": 87.7,
+          "median": 85.4,
+          "count": 54
+        },
+        {
+          "avg": 91.3,
+          "median": 89.0,
+          "count": 64
+        },
+        {
+          "avg": 83.9,
+          "median": 79.4,
+          "count": 68
+        },
+        {
+          "avg": 88.4,
+          "median": 82.2,
+          "count": 64
+        },
+        {
+          "avg": 95.0,
+          "median": 91.9,
+          "count": 71
+        },
+        {
+          "avg": 84.0,
+          "median": 82.9,
+          "count": 60
+        },
+        {
+          "avg": 94.3,
+          "median": 87.5,
+          "count": 33
+        },
+        {
+          "avg": 86.8,
+          "median": 82.9,
+          "count": 55
+        },
+        {
+          "avg": 91.2,
+          "median": 83.4,
+          "count": 74
+        },
+        {
+          "avg": 93.3,
+          "median": 85.5,
+          "count": 89
+        },
+        {
+          "avg": 101.2,
+          "median": 90.1,
+          "count": 67
+        },
+        {
+          "avg": 94.5,
+          "median": 84.2,
+          "count": 70
+        },
+        {
+          "avg": 93.3,
+          "median": 84.2,
+          "count": 62
+        },
+        {
+          "avg": 86.0,
+          "median": 85.1,
+          "count": 37
+        },
+        {
+          "avg": 103.7,
+          "median": 96.2,
+          "count": 22
+        }
+      ],
+      "士林區": [
+        {
+          "avg": 74.2,
+          "median": 68.3,
+          "count": 115
+        },
+        {
+          "avg": 71.8,
+          "median": 70.0,
+          "count": 84
+        },
+        {
+          "avg": 70.3,
+          "median": 69.0,
+          "count": 85
+        },
+        {
+          "avg": 73.9,
+          "median": 67.4,
+          "count": 64
+        },
+        {
+          "avg": 69.1,
+          "median": 67.2,
+          "count": 45
+        },
+        {
+          "avg": 66.2,
+          "median": 65.2,
+          "count": 65
+        },
+        {
+          "avg": 66.6,
+          "median": 64.8,
+          "count": 81
+        },
+        {
+          "avg": 72.9,
+          "median": 71.7,
+          "count": 39
+        },
+        {
+          "avg": 70.2,
+          "median": 65.1,
+          "count": 34
+        },
+        {
+          "avg": 67.3,
+          "median": 65.8,
+          "count": 80
+        },
+        {
+          "avg": 73.1,
+          "median": 68.8,
+          "count": 56
+        },
+        {
+          "avg": 69.7,
+          "median": 66.4,
+          "count": 75
+        },
+        {
+          "avg": 68.9,
+          "median": 66.4,
+          "count": 82
+        },
+        {
+          "avg": 70.3,
+          "median": 64.5,
+          "count": 49
+        },
+        {
+          "avg": 66.3,
+          "median": 62.7,
+          "count": 50
+        },
+        {
+          "avg": 73.2,
+          "median": 71.3,
+          "count": 54
+        },
+        {
+          "avg": 67.9,
+          "median": 66.0,
+          "count": 61
+        },
+        {
+          "avg": 71.0,
+          "median": 67.5,
+          "count": 58
+        },
+        {
+          "avg": 72.6,
+          "median": 69.8,
+          "count": 68
+        },
+        {
+          "avg": 69.7,
+          "median": 67.6,
+          "count": 65
+        },
+        {
+          "avg": 70.2,
+          "median": 65.2,
+          "count": 43
+        },
+        {
+          "avg": 70.1,
+          "median": 68.2,
+          "count": 66
+        },
+        {
+          "avg": 70.3,
+          "median": 66.0,
+          "count": 68
+        },
+        {
+          "avg": 71.1,
+          "median": 66.9,
+          "count": 69
+        },
+        {
+          "avg": 67.0,
+          "median": 69.0,
+          "count": 53
+        },
+        {
+          "avg": 74.4,
+          "median": 69.5,
+          "count": 45
+        },
+        {
+          "avg": 70.0,
+          "median": 66.9,
+          "count": 54
+        },
+        {
+          "avg": 72.1,
+          "median": 65.4,
+          "count": 31
+        },
+        {
+          "avg": 63.1,
+          "median": 58.3,
+          "count": 13
+        }
+      ],
+      "北投區": [
+        {
+          "avg": 57.9,
+          "median": 55.8,
+          "count": 111
+        },
+        {
+          "avg": 59.0,
+          "median": 60.6,
+          "count": 103
+        },
+        {
+          "avg": 59.8,
+          "median": 60.0,
+          "count": 86
+        },
+        {
+          "avg": 58.1,
+          "median": 58.0,
+          "count": 80
+        },
+        {
+          "avg": 59.1,
+          "median": 58.6,
+          "count": 52
+        },
+        {
+          "avg": 59.4,
+          "median": 60.3,
+          "count": 78
+        },
+        {
+          "avg": 56.2,
+          "median": 54.9,
+          "count": 79
+        },
+        {
+          "avg": 59.1,
+          "median": 56.9,
+          "count": 52
+        },
+        {
+          "avg": 60.5,
+          "median": 58.6,
+          "count": 58
+        },
+        {
+          "avg": 57.8,
+          "median": 55.9,
+          "count": 84
+        },
+        {
+          "avg": 58.5,
+          "median": 55.6,
+          "count": 78
+        },
+        {
+          "avg": 62.2,
+          "median": 58.9,
+          "count": 83
+        },
+        {
+          "avg": 62.2,
+          "median": 61.1,
+          "count": 85
+        },
+        {
+          "avg": 57.7,
+          "median": 52.5,
+          "count": 78
+        },
+        {
+          "avg": 59.4,
+          "median": 57.1,
+          "count": 58
+        },
+        {
+          "avg": 55.0,
+          "median": 53.2,
+          "count": 51
+        },
+        {
+          "avg": 60.9,
+          "median": 58.9,
+          "count": 65
+        },
+        {
+          "avg": 59.1,
+          "median": 59.7,
+          "count": 68
+        },
+        {
+          "avg": 60.1,
+          "median": 57.9,
+          "count": 60
+        },
+        {
+          "avg": 57.6,
+          "median": 52.8,
+          "count": 59
+        },
+        {
+          "avg": 56.6,
+          "median": 53.8,
+          "count": 39
+        },
+        {
+          "avg": 58.5,
+          "median": 56.4,
+          "count": 62
+        },
+        {
+          "avg": 58.5,
+          "median": 57.1,
+          "count": 67
+        },
+        {
+          "avg": 59.9,
+          "median": 57.7,
+          "count": 83
+        },
+        {
+          "avg": 63.4,
+          "median": 60.4,
+          "count": 69
+        },
+        {
+          "avg": 66.1,
+          "median": 62.7,
+          "count": 69
+        },
+        {
+          "avg": 62.1,
+          "median": 60.3,
+          "count": 50
+        },
+        {
+          "avg": 56.5,
+          "median": 56.2,
+          "count": 51
+        },
+        {
+          "avg": 51.5,
+          "median": 46.2,
+          "count": 17
+        }
+      ],
+      "內湖區": [
+        {
+          "avg": 71.3,
+          "median": 69.7,
+          "count": 151
+        },
+        {
+          "avg": 75.9,
+          "median": 70.5,
+          "count": 142
+        },
+        {
+          "avg": 74.7,
+          "median": 73.0,
+          "count": 103
+        },
+        {
+          "avg": 72.3,
+          "median": 66.9,
+          "count": 80
+        },
+        {
+          "avg": 75.0,
+          "median": 72.9,
+          "count": 88
+        },
+        {
+          "avg": 73.0,
+          "median": 69.5,
+          "count": 79
+        },
+        {
+          "avg": 73.1,
+          "median": 72.8,
+          "count": 98
+        },
+        {
+          "avg": 71.4,
+          "median": 66.5,
+          "count": 83
+        },
+        {
+          "avg": 71.6,
+          "median": 69.8,
+          "count": 74
+        },
+        {
+          "avg": 72.2,
+          "median": 69.7,
+          "count": 117
+        },
+        {
+          "avg": 75.6,
+          "median": 74.9,
+          "count": 85
+        },
+        {
+          "avg": 71.2,
+          "median": 66.2,
+          "count": 99
+        },
+        {
+          "avg": 73.0,
+          "median": 71.7,
+          "count": 106
+        },
+        {
+          "avg": 74.7,
+          "median": 73.7,
+          "count": 77
+        },
+        {
+          "avg": 70.9,
+          "median": 70.0,
+          "count": 92
+        },
+        {
+          "avg": 75.7,
+          "median": 74.3,
+          "count": 70
+        },
+        {
+          "avg": 74.8,
+          "median": 72.8,
+          "count": 95
+        },
+        {
+          "avg": 74.4,
+          "median": 72.8,
+          "count": 101
+        },
+        {
+          "avg": 74.9,
+          "median": 74.6,
+          "count": 90
+        },
+        {
+          "avg": 73.5,
+          "median": 71.6,
+          "count": 95
+        },
+        {
+          "avg": 74.2,
+          "median": 71.5,
+          "count": 39
+        },
+        {
+          "avg": 71.8,
+          "median": 70.0,
+          "count": 104
+        },
+        {
+          "avg": 74.2,
+          "median": 70.1,
+          "count": 92
+        },
+        {
+          "avg": 77.0,
+          "median": 74.6,
+          "count": 83
+        },
+        {
+          "avg": 75.0,
+          "median": 75.7,
+          "count": 92
+        },
+        {
+          "avg": 74.8,
+          "median": 71.2,
+          "count": 93
+        },
+        {
+          "avg": 75.7,
+          "median": 74.2,
+          "count": 83
+        },
+        {
+          "avg": 77.9,
+          "median": 77.2,
+          "count": 58
+        },
+        {
+          "avg": 79.7,
+          "median": 82.7,
+          "count": 28
+        }
+      ],
+      "南港區": [
+        {
+          "avg": 81.5,
+          "median": 83.2,
+          "count": 62
+        },
+        {
+          "avg": 74.6,
+          "median": 74.0,
+          "count": 35
+        },
+        {
+          "avg": 75.5,
+          "median": 72.0,
+          "count": 31
+        },
+        {
+          "avg": 85.0,
+          "median": 81.0,
+          "count": 28
+        },
+        {
+          "avg": 79.8,
+          "median": 81.9,
+          "count": 24
+        },
+        {
+          "avg": 74.6,
+          "median": 74.7,
+          "count": 31
+        },
+        {
+          "avg": 79.6,
+          "median": 79.9,
+          "count": 25
+        },
+        {
+          "avg": 75.5,
+          "median": 75.9,
+          "count": 20
+        },
+        {
+          "avg": 72.8,
+          "median": 67.0,
+          "count": 27
+        },
+        {
+          "avg": 77.0,
+          "median": 79.9,
+          "count": 26
+        },
+        {
+          "avg": 78.3,
+          "median": 73.9,
+          "count": 21
+        },
+        {
+          "avg": 78.7,
+          "median": 77.7,
+          "count": 28
+        },
+        {
+          "avg": 74.7,
+          "median": 73.4,
+          "count": 27
+        },
+        {
+          "avg": 69.3,
+          "median": 65.3,
+          "count": 23
+        },
+        {
+          "avg": 74.6,
+          "median": 79.0,
+          "count": 32
+        },
+        {
+          "avg": 72.2,
+          "median": 71.7,
+          "count": 24
+        },
+        {
+          "avg": 73.2,
+          "median": 70.4,
+          "count": 26
+        },
+        {
+          "avg": 78.4,
+          "median": 82.5,
+          "count": 26
+        },
+        {
+          "avg": 75.6,
+          "median": 72.1,
+          "count": 36
+        },
+        {
+          "avg": 73.8,
+          "median": 68.0,
+          "count": 29
+        },
+        {
+          "avg": 71.4,
+          "median": 72.0,
+          "count": 28
+        },
+        {
+          "avg": 82.3,
+          "median": 80.3,
+          "count": 28
+        },
+        {
+          "avg": 71.1,
+          "median": 68.3,
+          "count": 29
+        },
+        {
+          "avg": 74.7,
+          "median": 73.2,
+          "count": 33
+        },
+        {
+          "avg": 83.3,
+          "median": 84.5,
+          "count": 23
+        },
+        {
+          "avg": 78.4,
+          "median": 79.5,
+          "count": 20
+        },
+        {
+          "avg": 80.2,
+          "median": 77.0,
+          "count": 20
+        },
+        {
+          "avg": 68.6,
+          "median": 63.9,
+          "count": 16
+        },
+        {
+          "avg": 93.8,
+          "median": 95.5,
+          "count": 9
+        }
+      ],
+      "文山區": [
+        {
+          "avg": 61.3,
+          "median": 58.7,
+          "count": 121
+        },
+        {
+          "avg": 64.0,
+          "median": 60.4,
+          "count": 127
+        },
+        {
+          "avg": 63.4,
+          "median": 62.0,
+          "count": 97
+        },
+        {
+          "avg": 59.7,
+          "median": 59.0,
+          "count": 74
+        },
+        {
+          "avg": 60.1,
+          "median": 58.2,
+          "count": 66
+        },
+        {
+          "avg": 62.3,
+          "median": 60.4,
+          "count": 65
+        },
+        {
+          "avg": 62.0,
+          "median": 59.2,
+          "count": 71
+        },
+        {
+          "avg": 60.1,
+          "median": 57.9,
+          "count": 58
+        },
+        {
+          "avg": 61.8,
+          "median": 60.4,
+          "count": 57
+        },
+        {
+          "avg": 62.5,
+          "median": 61.0,
+          "count": 101
+        },
+        {
+          "avg": 60.7,
+          "median": 60.7,
+          "count": 75
+        },
+        {
+          "avg": 60.5,
+          "median": 59.5,
+          "count": 90
+        },
+        {
+          "avg": 64.6,
+          "median": 65.1,
+          "count": 71
+        },
+        {
+          "avg": 62.1,
+          "median": 59.6,
+          "count": 65
+        },
+        {
+          "avg": 59.8,
+          "median": 57.8,
+          "count": 87
+        },
+        {
+          "avg": 58.9,
+          "median": 60.0,
+          "count": 70
+        },
+        {
+          "avg": 63.4,
+          "median": 62.4,
+          "count": 68
+        },
+        {
+          "avg": 65.4,
+          "median": 63.3,
+          "count": 75
+        },
+        {
+          "avg": 60.8,
+          "median": 59.3,
+          "count": 67
+        },
+        {
+          "avg": 63.7,
+          "median": 64.3,
+          "count": 70
+        },
+        {
+          "avg": 64.0,
+          "median": 60.6,
+          "count": 48
+        },
+        {
+          "avg": 63.4,
+          "median": 59.5,
+          "count": 80
+        },
+        {
+          "avg": 61.3,
+          "median": 61.3,
+          "count": 86
+        },
+        {
+          "avg": 65.6,
+          "median": 63.8,
+          "count": 81
+        },
+        {
+          "avg": 64.1,
+          "median": 63.1,
+          "count": 69
+        },
+        {
+          "avg": 58.9,
+          "median": 56.1,
+          "count": 53
+        },
+        {
+          "avg": 63.4,
+          "median": 59.8,
+          "count": 61
+        },
+        {
+          "avg": 62.9,
+          "median": 61.9,
+          "count": 57
+        },
+        {
+          "avg": 55.9,
+          "median": 54.3,
+          "count": 17
+        }
+      ]
+    },
+    "elevator_used": {
+      "中正區": [
+        {
+          "avg": 99.7,
+          "median": 98.9,
+          "count": 64
+        },
+        {
+          "avg": 104.3,
+          "median": 95.6,
+          "count": 44
+        },
+        {
+          "avg": 101.9,
+          "median": 95.0,
+          "count": 42
+        },
+        {
+          "avg": 96.9,
+          "median": 89.3,
+          "count": 38
+        },
+        {
+          "avg": 111.9,
+          "median": 106.6,
+          "count": 29
+        },
+        {
+          "avg": 96.7,
+          "median": 83.7,
+          "count": 38
+        },
+        {
+          "avg": 80.9,
+          "median": 76.0,
+          "count": 29
+        },
+        {
+          "avg": 99.2,
+          "median": 102.5,
+          "count": 33
+        },
+        {
+          "avg": 97.7,
+          "median": 87.2,
+          "count": 29
+        },
+        {
+          "avg": 99.6,
+          "median": 94.1,
+          "count": 33
+        },
+        {
+          "avg": 96.4,
+          "median": 95.0,
+          "count": 23
+        },
+        {
+          "avg": 103.4,
+          "median": 90.0,
+          "count": 29
+        },
+        {
+          "avg": 95.8,
+          "median": 89.8,
+          "count": 31
+        },
+        {
+          "avg": 100.4,
+          "median": 99.0,
+          "count": 37
+        },
+        {
+          "avg": 111.2,
+          "median": 97.9,
+          "count": 32
+        },
+        {
+          "avg": 101.3,
+          "median": 95.0,
+          "count": 33
+        },
+        {
+          "avg": 99.8,
+          "median": 94.0,
+          "count": 34
+        },
+        {
+          "avg": 95.9,
+          "median": 86.2,
+          "count": 37
+        },
+        {
+          "avg": 94.5,
+          "median": 87.8,
+          "count": 32
+        },
+        {
+          "avg": 94.8,
+          "median": 92.8,
+          "count": 25
+        },
+        {
+          "avg": 103.6,
+          "median": 103.1,
+          "count": 26
+        },
+        {
+          "avg": 114.1,
+          "median": 107.9,
+          "count": 28
+        },
+        {
+          "avg": 109.9,
+          "median": 94.8,
+          "count": 41
+        },
+        {
+          "avg": 101.3,
+          "median": 95.9,
+          "count": 36
+        },
+        {
+          "avg": 109.4,
+          "median": 105.2,
+          "count": 39
+        },
+        {
+          "avg": 102.7,
+          "median": 94.2,
+          "count": 36
+        },
+        {
+          "avg": 111.2,
+          "median": 102.9,
+          "count": 33
+        },
+        {
+          "avg": 105.4,
+          "median": 100.0,
+          "count": 27
+        },
+        {
+          "avg": 105.2,
+          "median": 85.5,
+          "count": 10
+        }
+      ],
+      "大同區": [
+        {
+          "avg": 77.9,
+          "median": 79.4,
+          "count": 37
+        },
+        {
+          "avg": 81.3,
+          "median": 74.2,
+          "count": 25
+        },
+        {
+          "avg": 80.7,
+          "median": 77.9,
+          "count": 26
+        },
+        {
+          "avg": 78.3,
+          "median": 73.1,
+          "count": 25
+        },
+        {
+          "avg": 83.1,
+          "median": 79.5,
+          "count": 16
+        },
+        {
+          "avg": 74.2,
+          "median": 69.1,
+          "count": 26
+        },
+        {
+          "avg": 75.3,
+          "median": 73.5,
+          "count": 22
+        },
+        {
+          "avg": 92.9,
+          "median": 74.8,
+          "count": 10
+        },
+        {
+          "avg": 75.9,
+          "median": 75.2,
+          "count": 15
+        },
+        {
+          "avg": 76.1,
+          "median": 72.3,
+          "count": 16
+        },
+        {
+          "avg": 64.7,
+          "median": 67.8,
+          "count": 16
+        },
+        {
+          "avg": 72.3,
+          "median": 73.5,
+          "count": 31
+        },
+        {
+          "avg": 80.5,
+          "median": 73.6,
+          "count": 22
+        },
+        {
+          "avg": 78.0,
+          "median": 76.1,
+          "count": 26
+        },
+        {
+          "avg": 78.4,
+          "median": 79.0,
+          "count": 21
+        },
+        {
+          "avg": 77.1,
+          "median": 74.9,
+          "count": 23
+        },
+        {
+          "avg": 83.3,
+          "median": 78.9,
+          "count": 27
+        },
+        {
+          "avg": 71.7,
+          "median": 71.0,
+          "count": 23
+        },
+        {
+          "avg": 77.2,
+          "median": 74.9,
+          "count": 13
+        },
+        {
+          "avg": 78.9,
+          "median": 81.7,
+          "count": 23
+        },
+        {
+          "avg": 72.4,
+          "median": 72.7,
+          "count": 9
+        },
+        {
+          "avg": 80.6,
+          "median": 80.6,
+          "count": 26
+        },
+        {
+          "avg": 79.6,
+          "median": 77.1,
+          "count": 28
+        },
+        {
+          "avg": 87.5,
+          "median": 85.9,
+          "count": 33
+        },
+        {
+          "avg": 81.0,
+          "median": 75.6,
+          "count": 22
+        },
+        {
+          "avg": 80.3,
+          "median": 82.2,
+          "count": 20
+        },
+        {
+          "avg": 88.3,
+          "median": 91.5,
+          "count": 10
+        },
+        {
+          "avg": 72.5,
+          "median": 66.7,
+          "count": 12
+        },
+        {
+          "avg": 79.6,
+          "median": 83.8,
+          "count": 13
+        }
+      ],
+      "中山區": [
+        {
+          "avg": 87.9,
+          "median": 82.3,
+          "count": 188
+        },
+        {
+          "avg": 87.7,
+          "median": 85.1,
+          "count": 184
+        },
+        {
+          "avg": 86.2,
+          "median": 83.0,
+          "count": 136
+        },
+        {
+          "avg": 87.1,
+          "median": 84.9,
+          "count": 129
+        },
+        {
+          "avg": 83.7,
+          "median": 83.8,
+          "count": 104
+        },
+        {
+          "avg": 84.1,
+          "median": 84.1,
+          "count": 113
+        },
+        {
+          "avg": 86.0,
+          "median": 82.5,
+          "count": 111
+        },
+        {
+          "avg": 83.7,
+          "median": 80.8,
+          "count": 104
+        },
+        {
+          "avg": 82.0,
+          "median": 82.4,
+          "count": 87
+        },
+        {
+          "avg": 84.6,
+          "median": 83.9,
+          "count": 145
+        },
+        {
+          "avg": 88.7,
+          "median": 83.8,
+          "count": 100
+        },
+        {
+          "avg": 85.8,
+          "median": 84.1,
+          "count": 101
+        },
+        {
+          "avg": 86.3,
+          "median": 83.6,
+          "count": 96
+        },
+        {
+          "avg": 85.4,
+          "median": 82.4,
+          "count": 104
+        },
+        {
+          "avg": 82.6,
+          "median": 79.0,
+          "count": 109
+        },
+        {
+          "avg": 87.1,
+          "median": 83.6,
+          "count": 103
+        },
+        {
+          "avg": 86.2,
+          "median": 82.4,
+          "count": 80
+        },
+        {
+          "avg": 85.8,
+          "median": 83.7,
+          "count": 99
+        },
+        {
+          "avg": 83.8,
+          "median": 83.0,
+          "count": 117
+        },
+        {
+          "avg": 84.4,
+          "median": 81.9,
+          "count": 120
+        },
+        {
+          "avg": 87.1,
+          "median": 85.3,
+          "count": 80
+        },
+        {
+          "avg": 87.5,
+          "median": 83.8,
+          "count": 98
+        },
+        {
+          "avg": 86.7,
+          "median": 85.0,
+          "count": 93
+        },
+        {
+          "avg": 87.1,
+          "median": 83.8,
+          "count": 104
+        },
+        {
+          "avg": 89.8,
+          "median": 89.3,
+          "count": 123
+        },
+        {
+          "avg": 87.7,
+          "median": 88.3,
+          "count": 107
+        },
+        {
+          "avg": 85.1,
+          "median": 80.3,
+          "count": 94
+        },
+        {
+          "avg": 83.6,
+          "median": 80.6,
+          "count": 62
+        },
+        {
+          "avg": 87.8,
+          "median": 84.2,
+          "count": 37
+        }
+      ],
+      "松山區": [
+        {
+          "avg": 91.2,
+          "median": 91.2,
+          "count": 56
+        },
+        {
+          "avg": 90.6,
+          "median": 90.9,
+          "count": 66
+        },
+        {
+          "avg": 87.9,
+          "median": 86.5,
+          "count": 46
+        },
+        {
+          "avg": 93.6,
+          "median": 90.6,
+          "count": 41
+        },
+        {
+          "avg": 87.9,
+          "median": 88.0,
+          "count": 38
+        },
+        {
+          "avg": 86.7,
+          "median": 87.6,
+          "count": 52
+        },
+        {
+          "avg": 91.3,
+          "median": 89.6,
+          "count": 62
+        },
+        {
+          "avg": 94.6,
+          "median": 88.0,
+          "count": 36
+        },
+        {
+          "avg": 92.6,
+          "median": 91.9,
+          "count": 42
+        },
+        {
+          "avg": 93.9,
+          "median": 88.6,
+          "count": 66
+        },
+        {
+          "avg": 87.7,
+          "median": 85.0,
+          "count": 48
+        },
+        {
+          "avg": 96.2,
+          "median": 92.8,
+          "count": 50
+        },
+        {
+          "avg": 91.4,
+          "median": 87.7,
+          "count": 60
+        },
+        {
+          "avg": 94.1,
+          "median": 90.5,
+          "count": 36
+        },
+        {
+          "avg": 90.7,
+          "median": 88.3,
+          "count": 48
+        },
+        {
+          "avg": 95.8,
+          "median": 92.9,
+          "count": 42
+        },
+        {
+          "avg": 96.7,
+          "median": 93.1,
+          "count": 39
+        },
+        {
+          "avg": 93.5,
+          "median": 90.0,
+          "count": 49
+        },
+        {
+          "avg": 93.8,
+          "median": 89.1,
+          "count": 47
+        },
+        {
+          "avg": 92.6,
+          "median": 88.1,
+          "count": 51
+        },
+        {
+          "avg": 89.8,
+          "median": 86.4,
+          "count": 28
+        },
+        {
+          "avg": 87.1,
+          "median": 87.1,
+          "count": 54
+        },
+        {
+          "avg": 94.3,
+          "median": 90.2,
+          "count": 55
+        },
+        {
+          "avg": 95.4,
+          "median": 91.3,
+          "count": 64
+        },
+        {
+          "avg": 98.4,
+          "median": 91.9,
+          "count": 51
+        },
+        {
+          "avg": 95.1,
+          "median": 93.9,
+          "count": 44
+        },
+        {
+          "avg": 94.3,
+          "median": 94.8,
+          "count": 40
+        },
+        {
+          "avg": 100.6,
+          "median": 96.2,
+          "count": 30
+        },
+        {
+          "avg": 109.0,
+          "median": 102.9,
+          "count": 11
+        }
+      ],
+      "大安區": [
+        {
+          "avg": 114.5,
+          "median": 110.8,
+          "count": 125
+        },
+        {
+          "avg": 111.9,
+          "median": 104.2,
+          "count": 101
+        },
+        {
+          "avg": 113.0,
+          "median": 109.8,
+          "count": 56
+        },
+        {
+          "avg": 110.3,
+          "median": 107.2,
+          "count": 72
+        },
+        {
+          "avg": 112.5,
+          "median": 108.2,
+          "count": 62
+        },
+        {
+          "avg": 110.8,
+          "median": 104.5,
+          "count": 54
+        },
+        {
+          "avg": 107.8,
+          "median": 107.6,
+          "count": 71
+        },
+        {
+          "avg": 112.6,
+          "median": 106.1,
+          "count": 56
+        },
+        {
+          "avg": 111.0,
+          "median": 106.8,
+          "count": 57
+        },
+        {
+          "avg": 110.5,
+          "median": 107.0,
+          "count": 89
+        },
+        {
+          "avg": 106.1,
+          "median": 105.3,
+          "count": 78
+        },
+        {
+          "avg": 110.6,
+          "median": 108.7,
+          "count": 86
+        },
+        {
+          "avg": 113.1,
+          "median": 105.0,
+          "count": 63
+        },
+        {
+          "avg": 106.9,
+          "median": 103.5,
+          "count": 76
+        },
+        {
+          "avg": 115.2,
+          "median": 106.1,
+          "count": 78
+        },
+        {
+          "avg": 106.4,
+          "median": 101.4,
+          "count": 82
+        },
+        {
+          "avg": 110.4,
+          "median": 103.4,
+          "count": 73
+        },
+        {
+          "avg": 112.2,
+          "median": 105.5,
+          "count": 78
+        },
+        {
+          "avg": 117.1,
+          "median": 111.5,
+          "count": 87
+        },
+        {
+          "avg": 107.8,
+          "median": 103.2,
+          "count": 69
+        },
+        {
+          "avg": 108.7,
+          "median": 104.7,
+          "count": 37
+        },
+        {
+          "avg": 112.0,
+          "median": 106.1,
+          "count": 76
+        },
+        {
+          "avg": 114.4,
+          "median": 105.7,
+          "count": 105
+        },
+        {
+          "avg": 113.1,
+          "median": 106.2,
+          "count": 77
+        },
+        {
+          "avg": 115.9,
+          "median": 109.2,
+          "count": 84
+        },
+        {
+          "avg": 109.8,
+          "median": 104.1,
+          "count": 69
+        },
+        {
+          "avg": 109.3,
+          "median": 99.9,
+          "count": 62
+        },
+        {
+          "avg": 112.3,
+          "median": 108.2,
+          "count": 46
+        },
+        {
+          "avg": 116.3,
+          "median": 109.2,
+          "count": 30
+        }
+      ],
+      "萬華區": [
+        {
+          "avg": 71.7,
+          "median": 71.4,
+          "count": 66
+        },
+        {
+          "avg": 68.4,
+          "median": 69.2,
+          "count": 57
+        },
+        {
+          "avg": 70.1,
+          "median": 68.5,
+          "count": 49
+        },
+        {
+          "avg": 68.5,
+          "median": 68.5,
+          "count": 22
+        },
+        {
+          "avg": 69.1,
+          "median": 71.3,
+          "count": 34
+        },
+        {
+          "avg": 65.4,
+          "median": 64.9,
+          "count": 37
+        },
+        {
+          "avg": 65.6,
+          "median": 61.8,
+          "count": 38
+        },
+        {
+          "avg": 66.0,
+          "median": 67.9,
+          "count": 20
+        },
+        {
+          "avg": 69.4,
+          "median": 65.9,
+          "count": 27
+        },
+        {
+          "avg": 68.7,
+          "median": 67.4,
+          "count": 41
+        },
+        {
+          "avg": 64.6,
+          "median": 66.3,
+          "count": 25
+        },
+        {
+          "avg": 67.7,
+          "median": 67.3,
+          "count": 39
+        },
+        {
+          "avg": 69.7,
+          "median": 68.6,
+          "count": 25
+        },
+        {
+          "avg": 69.4,
+          "median": 69.1,
+          "count": 25
+        },
+        {
+          "avg": 63.2,
+          "median": 62.6,
+          "count": 26
+        },
+        {
+          "avg": 65.2,
+          "median": 66.8,
+          "count": 19
+        },
+        {
+          "avg": 67.9,
+          "median": 67.5,
+          "count": 28
+        },
+        {
+          "avg": 68.8,
+          "median": 64.6,
+          "count": 25
+        },
+        {
+          "avg": 71.1,
+          "median": 71.8,
+          "count": 26
+        },
+        {
+          "avg": 61.3,
+          "median": 62.3,
+          "count": 32
+        },
+        {
+          "avg": 64.2,
+          "median": 67.7,
+          "count": 14
+        },
+        {
+          "avg": 69.3,
+          "median": 72.2,
+          "count": 27
+        },
+        {
+          "avg": 64.4,
+          "median": 66.9,
+          "count": 39
+        },
+        {
+          "avg": 69.3,
+          "median": 69.6,
+          "count": 35
+        },
+        {
+          "avg": 71.4,
+          "median": 70.7,
+          "count": 37
+        },
+        {
+          "avg": 71.1,
+          "median": 67.4,
+          "count": 31
+        },
+        {
+          "avg": 69.7,
+          "median": 68.1,
+          "count": 34
+        },
+        {
+          "avg": 69.4,
+          "median": 75.3,
+          "count": 15
+        },
+        {
+          "avg": 64.0,
+          "median": 63.0,
+          "count": 15
+        }
+      ],
+      "信義區": [
+        {
+          "avg": 100.6,
+          "median": 94.0,
+          "count": 70
+        },
+        {
+          "avg": 91.0,
+          "median": 86.5,
+          "count": 58
+        },
+        {
+          "avg": 99.0,
+          "median": 94.9,
+          "count": 39
+        },
+        {
+          "avg": 98.4,
+          "median": 97.6,
+          "count": 35
+        },
+        {
+          "avg": 98.4,
+          "median": 94.8,
+          "count": 41
+        },
+        {
+          "avg": 102.4,
+          "median": 98.4,
+          "count": 39
+        },
+        {
+          "avg": 102.2,
+          "median": 96.8,
+          "count": 41
+        },
+        {
+          "avg": 103.9,
+          "median": 90.0,
+          "count": 33
+        },
+        {
+          "avg": 92.7,
+          "median": 89.4,
+          "count": 28
+        },
+        {
+          "avg": 95.0,
+          "median": 95.4,
+          "count": 51
+        },
+        {
+          "avg": 93.9,
+          "median": 95.9,
+          "count": 35
+        },
+        {
+          "avg": 99.6,
+          "median": 98.3,
+          "count": 33
+        },
+        {
+          "avg": 99.8,
+          "median": 92.0,
+          "count": 33
+        },
+        {
+          "avg": 104.5,
+          "median": 95.8,
+          "count": 28
+        },
+        {
+          "avg": 99.1,
+          "median": 91.1,
+          "count": 31
+        },
+        {
+          "avg": 99.5,
+          "median": 92.5,
+          "count": 41
+        },
+        {
+          "avg": 94.8,
+          "median": 94.8,
+          "count": 34
+        },
+        {
+          "avg": 89.3,
+          "median": 87.0,
+          "count": 45
+        },
+        {
+          "avg": 99.3,
+          "median": 94.0,
+          "count": 45
+        },
+        {
+          "avg": 90.0,
+          "median": 88.0,
+          "count": 34
+        },
+        {
+          "avg": 101.0,
+          "median": 98.5,
+          "count": 20
+        },
+        {
+          "avg": 96.5,
+          "median": 87.6,
+          "count": 31
+        },
+        {
+          "avg": 101.8,
+          "median": 88.3,
+          "count": 46
+        },
+        {
+          "avg": 109.9,
+          "median": 96.0,
+          "count": 50
+        },
+        {
+          "avg": 112.3,
+          "median": 96.5,
+          "count": 48
+        },
+        {
+          "avg": 111.8,
+          "median": 105.3,
+          "count": 37
+        },
+        {
+          "avg": 103.2,
+          "median": 93.0,
+          "count": 38
+        },
+        {
+          "avg": 87.9,
+          "median": 86.4,
+          "count": 25
+        },
+        {
+          "avg": 113.1,
+          "median": 105.5,
+          "count": 17
+        }
+      ],
+      "士林區": [
+        {
+          "avg": 81.8,
+          "median": 76.5,
+          "count": 65
+        },
+        {
+          "avg": 80.1,
+          "median": 77.7,
+          "count": 41
+        },
+        {
+          "avg": 79.0,
+          "median": 73.9,
+          "count": 39
+        },
+        {
+          "avg": 79.0,
+          "median": 72.1,
+          "count": 36
+        },
+        {
+          "avg": 76.7,
+          "median": 79.7,
+          "count": 29
+        },
+        {
+          "avg": 73.5,
+          "median": 70.9,
+          "count": 34
+        },
+        {
+          "avg": 78.0,
+          "median": 82.0,
+          "count": 29
+        },
+        {
+          "avg": 83.8,
+          "median": 82.7,
+          "count": 21
+        },
+        {
+          "avg": 81.5,
+          "median": 73.7,
+          "count": 18
+        },
+        {
+          "avg": 75.4,
+          "median": 71.7,
+          "count": 34
+        },
+        {
+          "avg": 77.7,
+          "median": 75.3,
+          "count": 33
+        },
+        {
+          "avg": 74.1,
+          "median": 70.8,
+          "count": 37
+        },
+        {
+          "avg": 74.8,
+          "median": 74.3,
+          "count": 42
+        },
+        {
+          "avg": 78.2,
+          "median": 74.4,
+          "count": 29
+        },
+        {
+          "avg": 72.6,
+          "median": 68.5,
+          "count": 23
+        },
+        {
+          "avg": 79.8,
+          "median": 80.0,
+          "count": 29
+        },
+        {
+          "avg": 77.9,
+          "median": 72.0,
+          "count": 31
+        },
+        {
+          "avg": 80.3,
+          "median": 73.3,
+          "count": 30
+        },
+        {
+          "avg": 76.3,
+          "median": 75.2,
+          "count": 40
+        },
+        {
+          "avg": 76.7,
+          "median": 72.6,
+          "count": 34
+        },
+        {
+          "avg": 74.0,
+          "median": 74.1,
+          "count": 27
+        },
+        {
+          "avg": 77.5,
+          "median": 76.9,
+          "count": 38
+        },
+        {
+          "avg": 81.8,
+          "median": 79.4,
+          "count": 36
+        },
+        {
+          "avg": 81.9,
+          "median": 78.2,
+          "count": 33
+        },
+        {
+          "avg": 80.2,
+          "median": 75.7,
+          "count": 25
+        },
+        {
+          "avg": 80.2,
+          "median": 78.1,
+          "count": 28
+        },
+        {
+          "avg": 75.1,
+          "median": 77.1,
+          "count": 33
+        },
+        {
+          "avg": 84.2,
+          "median": 79.9,
+          "count": 13
+        },
+        {
+          "avg": 82.2,
+          "median": 84.4,
+          "count": 5
+        }
+      ],
+      "北投區": [
+        {
+          "avg": 62.6,
+          "median": 59.1,
+          "count": 63
+        },
+        {
+          "avg": 60.3,
+          "median": 61.6,
+          "count": 64
+        },
+        {
+          "avg": 61.7,
+          "median": 61.2,
+          "count": 50
+        },
+        {
+          "avg": 58.8,
+          "median": 59.0,
+          "count": 51
+        },
+        {
+          "avg": 63.8,
+          "median": 63.2,
+          "count": 28
+        },
+        {
+          "avg": 61.2,
+          "median": 63.6,
+          "count": 48
+        },
+        {
+          "avg": 59.5,
+          "median": 57.8,
+          "count": 47
+        },
+        {
+          "avg": 60.9,
+          "median": 56.3,
+          "count": 31
+        },
+        {
+          "avg": 62.2,
+          "median": 59.2,
+          "count": 33
+        },
+        {
+          "avg": 60.3,
+          "median": 57.6,
+          "count": 60
+        },
+        {
+          "avg": 61.3,
+          "median": 57.5,
+          "count": 43
+        },
+        {
+          "avg": 64.8,
+          "median": 60.4,
+          "count": 46
+        },
+        {
+          "avg": 66.2,
+          "median": 63.4,
+          "count": 52
+        },
+        {
+          "avg": 61.9,
+          "median": 56.4,
+          "count": 35
+        },
+        {
+          "avg": 62.7,
+          "median": 61.0,
+          "count": 39
+        },
+        {
+          "avg": 56.4,
+          "median": 53.2,
+          "count": 29
+        },
+        {
+          "avg": 64.6,
+          "median": 64.9,
+          "count": 43
+        },
+        {
+          "avg": 60.5,
+          "median": 62.9,
+          "count": 40
+        },
+        {
+          "avg": 64.2,
+          "median": 61.2,
+          "count": 39
+        },
+        {
+          "avg": 60.0,
+          "median": 55.5,
+          "count": 37
+        },
+        {
+          "avg": 59.8,
+          "median": 57.6,
+          "count": 24
+        },
+        {
+          "avg": 63.3,
+          "median": 62.8,
+          "count": 32
+        },
+        {
+          "avg": 62.3,
+          "median": 61.8,
+          "count": 43
+        },
+        {
+          "avg": 64.5,
+          "median": 59.9,
+          "count": 52
+        },
+        {
+          "avg": 65.0,
+          "median": 60.7,
+          "count": 46
+        },
+        {
+          "avg": 67.0,
+          "median": 66.0,
+          "count": 47
+        },
+        {
+          "avg": 67.7,
+          "median": 64.4,
+          "count": 27
+        },
+        {
+          "avg": 57.3,
+          "median": 55.5,
+          "count": 31
+        },
+        {
+          "avg": 53.4,
+          "median": 46.2,
+          "count": 13
+        }
+      ],
+      "內湖區": [
+        {
+          "avg": 78.5,
+          "median": 77.9,
+          "count": 92
+        },
+        {
+          "avg": 84.1,
+          "median": 80.1,
+          "count": 87
+        },
+        {
+          "avg": 81.3,
+          "median": 81.4,
+          "count": 68
+        },
+        {
+          "avg": 81.1,
+          "median": 82.8,
+          "count": 48
+        },
+        {
+          "avg": 79.6,
+          "median": 81.0,
+          "count": 58
+        },
+        {
+          "avg": 77.4,
+          "median": 76.7,
+          "count": 52
+        },
+        {
+          "avg": 80.0,
+          "median": 79.9,
+          "count": 67
+        },
+        {
+          "avg": 78.3,
+          "median": 77.8,
+          "count": 55
+        },
+        {
+          "avg": 78.4,
+          "median": 77.5,
+          "count": 47
+        },
+        {
+          "avg": 76.3,
+          "median": 76.7,
+          "count": 82
+        },
+        {
+          "avg": 80.4,
+          "median": 78.6,
+          "count": 60
+        },
+        {
+          "avg": 79.0,
+          "median": 74.8,
+          "count": 61
+        },
+        {
+          "avg": 78.4,
+          "median": 80.0,
+          "count": 69
+        },
+        {
+          "avg": 80.6,
+          "median": 79.1,
+          "count": 54
+        },
+        {
+          "avg": 77.4,
+          "median": 76.5,
+          "count": 59
+        },
+        {
+          "avg": 79.4,
+          "median": 78.9,
+          "count": 49
+        },
+        {
+          "avg": 79.2,
+          "median": 79.2,
+          "count": 74
+        },
+        {
+          "avg": 78.7,
+          "median": 76.6,
+          "count": 70
+        },
+        {
+          "avg": 81.1,
+          "median": 79.8,
+          "count": 65
+        },
+        {
+          "avg": 80.0,
+          "median": 78.9,
+          "count": 69
+        },
+        {
+          "avg": 77.3,
+          "median": 76.8,
+          "count": 30
+        },
+        {
+          "avg": 78.6,
+          "median": 79.0,
+          "count": 72
+        },
+        {
+          "avg": 78.6,
+          "median": 78.5,
+          "count": 62
+        },
+        {
+          "avg": 82.4,
+          "median": 78.8,
+          "count": 60
+        },
+        {
+          "avg": 80.2,
+          "median": 78.1,
+          "count": 71
+        },
+        {
+          "avg": 81.4,
+          "median": 82.2,
+          "count": 59
+        },
+        {
+          "avg": 80.4,
+          "median": 79.1,
+          "count": 62
+        },
+        {
+          "avg": 87.6,
+          "median": 88.9,
+          "count": 40
+        },
+        {
+          "avg": 83.4,
+          "median": 84.1,
+          "count": 21
+        }
+      ],
+      "南港區": [
+        {
+          "avg": 87.6,
+          "median": 87.4,
+          "count": 39
+        },
+        {
+          "avg": 83.5,
+          "median": 82.3,
+          "count": 21
+        },
+        {
+          "avg": 76.3,
+          "median": 72.0,
+          "count": 21
+        },
+        {
+          "avg": 93.4,
+          "median": 91.8,
+          "count": 14
+        },
+        {
+          "avg": 79.7,
+          "median": 80.8,
+          "count": 19
+        },
+        {
+          "avg": 81.4,
+          "median": 80.6,
+          "count": 18
+        },
+        {
+          "avg": 81.2,
+          "median": 81.4,
+          "count": 22
+        },
+        {
+          "avg": 80.4,
+          "median": 80.8,
+          "count": 15
+        },
+        {
+          "avg": 77.8,
+          "median": 75.6,
+          "count": 17
+        },
+        {
+          "avg": 85.6,
+          "median": 86.3,
+          "count": 15
+        },
+        {
+          "avg": 80.5,
+          "median": 81.9,
+          "count": 11
+        },
+        {
+          "avg": 87.4,
+          "median": 90.9,
+          "count": 17
+        },
+        {
+          "avg": 80.4,
+          "median": 80.9,
+          "count": 18
+        },
+        {
+          "avg": 72.6,
+          "median": 69.7,
+          "count": 14
+        },
+        {
+          "avg": 79.0,
+          "median": 83.0,
+          "count": 21
+        },
+        {
+          "avg": 83.4,
+          "median": 85.9,
+          "count": 14
+        },
+        {
+          "avg": 81.0,
+          "median": 78.8,
+          "count": 15
+        },
+        {
+          "avg": 82.7,
+          "median": 84.9,
+          "count": 19
+        },
+        {
+          "avg": 80.8,
+          "median": 81.6,
+          "count": 24
+        },
+        {
+          "avg": 81.2,
+          "median": 84.2,
+          "count": 20
+        },
+        {
+          "avg": 74.6,
+          "median": 77.6,
+          "count": 20
+        },
+        {
+          "avg": 89.7,
+          "median": 90.6,
+          "count": 19
+        },
+        {
+          "avg": 75.4,
+          "median": 71.6,
+          "count": 21
+        },
+        {
+          "avg": 80.5,
+          "median": 82.9,
+          "count": 24
+        },
+        {
+          "avg": 93.3,
+          "median": 87.9,
+          "count": 15
+        },
+        {
+          "avg": 85.6,
+          "median": 84.7,
+          "count": 14
+        },
+        {
+          "avg": 86.4,
+          "median": 84.3,
+          "count": 12
+        },
+        {
+          "avg": 76.1,
+          "median": 83.9,
+          "count": 10
+        },
+        {
+          "avg": 100.4,
+          "median": 96.5,
+          "count": 7
+        }
+      ],
+      "文山區": [
+        {
+          "avg": 66.6,
+          "median": 66.1,
+          "count": 75
+        },
+        {
+          "avg": 68.6,
+          "median": 68.0,
+          "count": 76
+        },
+        {
+          "avg": 69.6,
+          "median": 68.8,
+          "count": 55
+        },
+        {
+          "avg": 61.8,
+          "median": 61.8,
+          "count": 44
+        },
+        {
+          "avg": 64.2,
+          "median": 63.8,
+          "count": 43
+        },
+        {
+          "avg": 64.2,
+          "median": 63.0,
+          "count": 40
+        },
+        {
+          "avg": 67.6,
+          "median": 66.5,
+          "count": 46
+        },
+        {
+          "avg": 63.2,
+          "median": 62.5,
+          "count": 43
+        },
+        {
+          "avg": 67.9,
+          "median": 64.7,
+          "count": 38
+        },
+        {
+          "avg": 68.1,
+          "median": 66.9,
+          "count": 62
+        },
+        {
+          "avg": 69.0,
+          "median": 72.2,
+          "count": 39
+        },
+        {
+          "avg": 68.7,
+          "median": 69.5,
+          "count": 52
+        },
+        {
+          "avg": 70.5,
+          "median": 70.6,
+          "count": 44
+        },
+        {
+          "avg": 67.3,
+          "median": 65.9,
+          "count": 42
+        },
+        {
+          "avg": 68.1,
+          "median": 65.5,
+          "count": 48
+        },
+        {
+          "avg": 62.7,
+          "median": 62.8,
+          "count": 44
+        },
+        {
+          "avg": 69.3,
+          "median": 71.1,
+          "count": 45
+        },
+        {
+          "avg": 72.1,
+          "median": 72.2,
+          "count": 49
+        },
+        {
+          "avg": 65.0,
+          "median": 62.8,
+          "count": 34
+        },
+        {
+          "avg": 69.8,
+          "median": 72.6,
+          "count": 43
+        },
+        {
+          "avg": 68.5,
+          "median": 63.4,
+          "count": 33
+        },
+        {
+          "avg": 69.8,
+          "median": 68.8,
+          "count": 53
+        },
+        {
+          "avg": 69.4,
+          "median": 69.2,
+          "count": 50
+        },
+        {
+          "avg": 69.7,
+          "median": 69.3,
+          "count": 52
+        },
+        {
+          "avg": 68.6,
+          "median": 68.9,
+          "count": 46
+        },
+        {
+          "avg": 62.2,
+          "median": 59.8,
+          "count": 34
+        },
+        {
+          "avg": 69.5,
+          "median": 69.3,
+          "count": 43
+        },
+        {
+          "avg": 66.9,
+          "median": 67.9,
+          "count": 38
+        },
+        {
+          "avg": 60.1,
+          "median": 56.8,
+          "count": 7
+        }
+      ]
+    }
+  },
+  "summary": {
+    "all_used": {
+      "中正區": {
+        "recent3mAvg": 103.8,
+        "recent3mMedian": 95.7,
+        "recent3mCount": 87,
+        "qoqPct": 3.9,
+        "yoyPct": 2.1
+      },
+      "大同區": {
+        "recent3mAvg": 77.4,
+        "recent3mMedian": 78.5,
+        "recent3mCount": 42,
+        "qoqPct": -0.8,
+        "yoyPct": 1.0
+      },
+      "中山區": {
+        "recent3mAvg": 83.7,
+        "recent3mMedian": 79.0,
+        "recent3mCount": 226,
+        "qoqPct": -3.3,
+        "yoyPct": 0.0
+      },
+      "松山區": {
+        "recent3mAvg": 94.2,
+        "recent3mMedian": 90.2,
+        "recent3mCount": 105,
+        "qoqPct": 0.4,
+        "yoyPct": 4.1
+      },
+      "大安區": {
+        "recent3mAvg": 107.8,
+        "recent3mMedian": 101.7,
+        "recent3mCount": 177,
+        "qoqPct": -1.0,
+        "yoyPct": -0.6
+      },
+      "萬華區": {
+        "recent3mAvg": 65.6,
+        "recent3mMedian": 64.9,
+        "recent3mCount": 86,
+        "qoqPct": -0.8,
+        "yoyPct": 10.8
+      },
+      "信義區": {
+        "recent3mAvg": 93.0,
+        "recent3mMedian": 85.8,
+        "recent3mCount": 121,
+        "qoqPct": -3.1,
+        "yoyPct": 6.2
+      },
+      "士林區": {
+        "recent3mAvg": 69.8,
+        "recent3mMedian": 65.5,
+        "recent3mCount": 98,
+        "qoqPct": -1.3,
+        "yoyPct": 1.0
+      },
+      "北投區": {
+        "recent3mAvg": 58.2,
+        "recent3mMedian": 58.1,
+        "recent3mCount": 118,
+        "qoqPct": -7.6,
+        "yoyPct": -0.9
+      },
+      "內湖區": {
+        "recent3mAvg": 77.1,
+        "recent3mMedian": 75.6,
+        "recent3mCount": 169,
+        "qoqPct": 2.1,
+        "yoyPct": 4.6
+      },
+      "南港區": {
+        "recent3mAvg": 78.8,
+        "recent3mMedian": 75.3,
+        "recent3mCount": 45,
+        "qoqPct": 0.6,
+        "yoyPct": 7.4
+      },
+      "文山區": {
+        "recent3mAvg": 62.2,
+        "recent3mMedian": 59.6,
+        "recent3mCount": 135,
+        "qoqPct": -1.7,
+        "yoyPct": 2.6
+      }
+    },
+    "elevator_used": {
+      "中正區": {
+        "recent3mAvg": 108.1,
+        "recent3mMedian": 100.5,
+        "recent3mCount": 70,
+        "qoqPct": 3.3,
+        "yoyPct": 3.9
+      },
+      "大同區": {
+        "recent3mAvg": 79.7,
+        "recent3mMedian": 82.6,
+        "recent3mCount": 35,
+        "qoqPct": -4.8,
+        "yoyPct": -0.3
+      },
+      "中山區": {
+        "recent3mAvg": 85.1,
+        "recent3mMedian": 81.9,
+        "recent3mCount": 193,
+        "qoqPct": -3.6,
+        "yoyPct": -0.1
+      },
+      "松山區": {
+        "recent3mAvg": 98.6,
+        "recent3mMedian": 96.9,
+        "recent3mCount": 81,
+        "qoqPct": 2.4,
+        "yoyPct": 4.7
+      },
+      "大安區": {
+        "recent3mAvg": 111.8,
+        "recent3mMedian": 105.6,
+        "recent3mCount": 138,
+        "qoqPct": -1.1,
+        "yoyPct": 1.1
+      },
+      "萬華區": {
+        "recent3mAvg": 68.3,
+        "recent3mMedian": 67.9,
+        "recent3mCount": 64,
+        "qoqPct": -3.3,
+        "yoyPct": 4.3
+      },
+      "信義區": {
+        "recent3mAvg": 100.5,
+        "recent3mMedian": 93.1,
+        "recent3mCount": 80,
+        "qoqPct": -9.7,
+        "yoyPct": 2.7
+      },
+      "士林區": {
+        "recent3mAvg": 78.1,
+        "recent3mMedian": 77.9,
+        "recent3mCount": 51,
+        "qoqPct": -3.3,
+        "yoyPct": 1.3
+      },
+      "北投區": {
+        "recent3mAvg": 60.5,
+        "recent3mMedian": 60.3,
+        "recent3mCount": 71,
+        "qoqPct": -7.6,
+        "yoyPct": -2.1
+      },
+      "內湖區": {
+        "recent3mAvg": 83.3,
+        "recent3mMedian": 83.4,
+        "recent3mCount": 123,
+        "qoqPct": 2.5,
+        "yoyPct": 5.8
+      },
+      "南港區": {
+        "recent3mAvg": 86.2,
+        "recent3mMedian": 86.9,
+        "recent3mCount": 29,
+        "qoqPct": 0.8,
+        "yoyPct": 6.7
+      },
+      "文山區": {
+        "recent3mAvg": 67.7,
+        "recent3mMedian": 67.3,
+        "recent3mCount": 88,
+        "qoqPct": 0.4,
+        "yoyPct": 1.5
+      }
+    }
+  }
+}

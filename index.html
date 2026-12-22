@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="台北看房追蹤">
+  <meta name="theme-color" content="#f8fafc">
+  <title>台北市中古屋房價趨勢 & 4區釋出物件追蹤</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='68' font-size='56' text-anchor='middle'>🏠</text></svg>">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --green: #059669;
+      --green-bg: #ecfdf5;
+      --red: #dc2626;
+      --red-bg: #fef2f2;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --blue-bg: #eff6ff;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: max(16px, env(safe-area-inset-top)) 16px max(36px, env(safe-area-inset-bottom));
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.38rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand .subtitle {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: #334155;
+    }
+
+    .pill.ok { background: var(--green-bg); color: #065f46; border-color: #a7f3d0; }
+    .pill.warn { background: var(--amber-bg); color: #92400e; border-color: #fde68a; }
+
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tab {
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: #475569;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-tab.active {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+
+    /* Controls & Chips */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 3px;
+      border-radius: 9px;
+      gap: 2px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .seg-btn.active {
+      background: #ffffff;
+      color: var(--text);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #334155;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-sm:hover { background: #e2e8f0; }
+
+    .district-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .d-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+
+    .d-chip.selected {
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .d-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 360px;
+      width: 100%;
+    }
+
+    /* 12 District Summary Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .d-card {
+      padding: 12px;
+      border-radius: 12px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+
+    .d-card:hover {
+      transform: translateY(-1px);
+      border-color: #94a3b8;
+    }
+
+    .d-card.focus {
+      background: #eff6ff;
+      border-color: #bfdbfe;
+    }
+
+    .d-card.inactive {
+      opacity: 0.58;
+    }
+
+    .d-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .d-card-price {
+      font-size: 1.24rem;
+      font-weight: 800;
+      margin: 4px 0 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .d-card-sub {
+      font-size: 0.74rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .up { color: var(--red); font-weight: 700; }
+    .down { color: var(--green); font-weight: 700; }
+
+    .note-box {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* Listing KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .kpi-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .kpi-val {
+      font-size: 1.32rem;
+      font-weight: 800;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Filter Panel */
+    .filter-panel {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      background: #ffffff;
+      color: var(--text);
+      font-family: inherit;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .price-range-inputs {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .budget-slider-bar {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .budget-slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.82rem;
+    }
+
+    .budget-slider-value {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 0.94rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .budget-slider-bar input[type="range"] {
+      width: 100%;
+      padding: 0;
+      border: none;
+      box-shadow: none;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .quick-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .toggle-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #475569;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-chip.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .list-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Listing Cards */
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .l-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .l-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+    }
+
+    .l-card.favorited {
+      border-color: #f59e0b;
+      box-shadow: 0 0 0 1px #fcd34d;
+    }
+
+    .l-card-top {
+      display: grid;
+      grid-template-columns: 142px 1fr;
+      gap: 12px;
+      padding: 12px;
+    }
+
+    .l-thumb {
+      width: 142px;
+      height: 112px;
+      border-radius: 10px;
+      background: #e2e8f0;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .l-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .l-thumb .src-tag {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .l-main {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-new { background: #dbeafe; color: #1d4ed8; }
+    .badge-drop { background: #fee2e2; color: #b91c1c; }
+    .badge-dist { background: #f1f5f9; color: #334155; }
+    .badge-type { background: #f3e8ff; color: #6b21a8; }
+    .badge-cheap { background: var(--green-bg); color: #065f46; border: 1px solid #a7f3d0; }
+    .badge-fair { background: #f1f5f9; color: #475569; }
+    .badge-high { background: var(--amber-bg); color: #92400e; border: 1px solid #fde68a; }
+    .badge-mrt { background: #ecfeff; color: #155e75; border: 1px solid #a5f3fc; }
+
+    .l-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .l-title:hover { color: var(--primary); text-decoration: underline; }
+
+    .l-addr {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .l-price-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .l-price {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--red);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .l-origin {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+
+    .l-unit {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .l-specs {
+      padding: 0 12px 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 0.8rem;
+      color: #334155;
+    }
+
+    .l-tags {
+      padding: 0 12px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .l-tag {
+      font-size: 0.72rem;
+      color: #475569;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+
+    .l-note-preview {
+      margin: 0 12px 10px;
+      padding: 6px 9px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      color: #78350f;
+    }
+
+    .l-footer {
+      margin-top: auto;
+      padding: 9px 12px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .l-footer-left {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .l-btn {
+      padding: 5px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: #334155;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .l-btn:hover { background: #f1f5f9; }
+    .l-btn.fav-on { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+    .l-btn.primary { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .l-btn.primary:hover { background: var(--primary-dark); }
+
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 18px;
+    }
+
+    .btn-load-more {
+      padding: 10px 24px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .btn-load-more:hover { background: #f1f5f9; }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(22px, env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Mobile RWD (iPhone) */
+    @media (max-width: 820px) {
+      .listings-grid { grid-template-columns: 1fr; }
+      .filter-grid { grid-template-columns: repeat(2, 1fr); }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 560px) {
+      body { padding: max(12px, env(safe-area-inset-top)) 10px max(28px, env(safe-area-inset-bottom)); }
+      input, select { font-size: 16px; }
+      .card { padding: 14px; border-radius: 14px; }
+      .chart-box { height: 290px; }
+      .filter-grid { grid-template-columns: 1fr; }
+      .l-card-top { grid-template-columns: 108px 1fr; gap: 10px; padding: 10px; }
+      .l-thumb { width: 108px; height: 96px; }
+      .l-price { font-size: 1.12rem; }
+      .summary-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- 頂部列 -->
+  <div class="top-bar">
+    <div class="brand">
+      <h1>🏠 台北市房價趨勢 &amp; 4 區釋出物件追蹤</h1>
+      <div class="subtitle">內政部實價登錄 12 區中古屋趨勢 × 中山 / 中正 / 松山 / 文山 電梯大樓・華廈 2 房以上</div>
+    </div>
+    <div class="meta-pills">
+      <span class="pill" id="moiUpdatedPill">實登載入中...</span>
+      <span class="pill" id="listUpdatedPill">物件載入中...</span>
+      <button class="btn-sm" onclick="exportUserPrefsCode()" title="複製收藏與隱藏清單到另一台裝置">📋 同步收藏碼</button>
+      <button class="btn-sm" onclick="importUserPrefsCode()" title="貼上從另一台裝置複製的收藏碼">📥 匯入收藏碼</button>
+    </div>
+  </div>
+
+  <!-- 快速錨點切換 -->
+  <div class="nav-tabs">
+    <a class="nav-tab active" href="#trendsSection" onclick="setActiveNav(this)">📈 台北市 12 區中古屋趨勢</a>
+    <a class="nav-tab" href="#listingsSection" onclick="setActiveNav(this)">🏢 4 區釋出物件（電梯大樓/華廈 2房+）</a>
+  </div>
+
+  <!-- 區塊 1：台北市 12 區中古屋平均成交單價趨勢 -->
+  <section class="card" id="trendsSection">
+    <div class="section-head">
+      <h2>📈 台北市 12 區中古屋成交單價趨勢（萬/坪）</h2>
+      <div class="controls-row" style="margin-bottom:0;">
+        <div class="seg-group" id="seriesToggle">
+          <button class="seg-btn active" data-val="elevator_used" onclick="setTrendSeries('elevator_used')">🏢 電梯大樓/華廈</button>
+          <button class="seg-btn" data-val="all_used" onclick="setTrendSeries('all_used')">🏘️ 全中古住宅</button>
+        </div>
+        <div class="seg-group" id="metricToggle">
+          <button class="seg-btn active" data-val="avg" onclick="setTrendMetric('avg')">平均單價</button>
+          <button class="seg-btn" data-val="median" onclick="setTrendMetric('median')">中位數單價</button>
+        </div>
+        <div class="seg-group" id="rangeToggle">
+          <button class="seg-btn" data-val="12" onclick="setTrendRange(12)">近12月</button>
+          <button class="seg-btn active" data-val="24" onclick="setTrendRange(24)">近24月</button>
+          <button class="seg-btn" data-val="999" onclick="setTrendRange(999)">全部</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-row">
+      <button class="btn-sm" onclick="selectFocusDistricts()">⭐ 只看關注 4 區（中山/中正/松山/文山）</button>
+      <button class="btn-sm" onclick="selectAllDistricts()">全選 12 區</button>
+      <button class="btn-sm" onclick="clearDistricts()">清除勾選</button>
+    </div>
+
+    <div class="district-chips" id="districtChips"></div>
+
+    <div class="chart-box">
+      <canvas id="trendChart"></canvas>
+    </div>
+
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-top:16px;">
+      <strong style="font-size:0.9rem;">台北市 12 區近期成交單價總覽（<span id="recentWindowLabel">近 3 個月</span>，點擊卡片可切換上方曲線）</strong>
+      <span style="font-size:0.78rem; color:var(--muted);">★ 標示為你關注的 4 個行政區</span>
+    </div>
+    <div class="summary-grid" id="districtSummaryGrid"></div>
+
+    <div class="note-box" id="moiMethodology">載入中...</div>
+  </section>
+
+  <!-- 區塊 2：4 區釋出物件清單 -->
+  <section class="card" id="listingsSection">
+    <div class="section-head">
+      <h2>🏢 中山 / 中正 / 松山 / 文山 釋出物件追蹤</h2>
+      <div id="sourceStatusBadges" style="display:flex; gap:6px; flex-wrap:wrap;"></div>
+    </div>
+
+    <!-- KPI 統計 -->
+    <div class="kpi-grid">
+      <div class="kpi-box">
+        <div class="kpi-label">符合目前篩選</div>
+        <div class="kpi-val" id="kpiMatched">0</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-label">🆕 近 3 日新上架</div>
+        <div class="kpi-val" style="color:var(--primary);" id="kpiNew">0</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-label">📉 有降價物件</div>
+        <div class="kpi-val" style="color:var(--red);" id="kpiDrop">0</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-label">⭐ 我的收藏 / 🙈 已隱藏</div>
+        <div class="kpi-val" style="font-size:1.15rem;" id="kpiFavHide">0 / 0</div>
+      </div>
+    </div>
+
+    <!-- 篩選器 -->
+    <div class="filter-panel">
+      <!-- 動態預算上限滑桿（即時過濾並自動記住偏好） -->
+      <div class="budget-slider-bar">
+        <div class="budget-slider-head">
+          <span>💰 <strong>動態預算上限</strong>（拖曳即刻篩選，系統會自動記住你的預算設定）</span>
+          <span class="budget-slider-value" id="budgetSliderLabel">不限（4,000 萬內）</span>
+        </div>
+        <input type="range" id="budgetSlider" min="800" max="4100" step="100" value="4100" oninput="onBudgetSliderInput(this.value)">
+        <div id="budgetSliderTicks" style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--muted);">
+          <span>800 萬</span>
+          <span>1,600 萬</span>
+          <span>2,400 萬</span>
+          <span>3,200 萬</span>
+          <span>4,000 萬(全部)</span>
+        </div>
+      </div>
+
+      <div class="filter-grid">
+        <div class="field">
+          <label for="fDistrict">行政區</label>
+          <select id="fDistrict" onchange="resetPageAndRenderListings()">
+            <option value="ALL">全部關注 4 區</option>
+            <option value="中山區">中山區</option>
+            <option value="中正區">中正區</option>
+            <option value="松山區">松山區</option>
+            <option value="文山區">文山區</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fType">建物類型</label>
+          <select id="fType" onchange="resetPageAndRenderListings()">
+            <option value="ALL">電梯大樓 + 電梯華廈</option>
+            <option value="電梯大樓">僅電梯大樓</option>
+            <option value="電梯華廈">僅電梯華廈</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fRooms">最少房數</label>
+          <select id="fRooms" onchange="resetPageAndRenderListings()">
+            <option value="2">2 房以上</option>
+            <option value="3">3 房以上</option>
+            <option value="4">4 房以上</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fAge">屋齡上限</label>
+          <select id="fAge" onchange="resetPageAndRenderListings()">
+            <option value="999">不限屋齡</option>
+            <option value="15">15 年以內</option>
+            <option value="25">25 年以內</option>
+            <option value="35">35 年以內</option>
+            <option value="45">45 年以內</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>總價區間（萬）</label>
+          <div class="price-range-inputs">
+            <input type="number" id="fMinPrice" placeholder="最低" min="0" inputmode="numeric" oninput="onPriceInputChange()">
+            <span style="color:var(--muted);">~</span>
+            <input type="number" id="fMaxPrice" placeholder="最高" min="0" inputmode="numeric" oninput="onPriceInputChange()">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fMinPing">最小建坪（坪）</label>
+          <input type="number" id="fMinPing" placeholder="例：20" min="0" inputmode="decimal" oninput="resetPageAndRenderListings()">
+        </div>
+
+        <div class="field">
+          <label for="fMrtDist">🚇 捷運站距離</label>
+          <select id="fMrtDist" onchange="onMrtDistChange()">
+            <option value="99999">不限距離</option>
+            <option value="300">300 公尺內（步行約 5 分）</option>
+            <option value="500">500 公尺內（步行約 8 分）</option>
+            <option value="800">800 公尺內（步行約 12 分）</option>
+            <option value="1000">1,000 公尺內（步行約 15 分）</option>
+            <option value="1500">1,500 公尺內</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fMrtStation">🚇 指定捷運站</label>
+          <select id="fMrtStation" onchange="resetPageAndRenderListings()">
+            <option value="ALL">全部捷運站</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fSource">來源平台</label>
+          <select id="fSource" onchange="resetPageAndRenderListings()">
+            <option value="ALL">全部平台</option>
+            <option value="yungching">永慶房仲網</option>
+            <option value="sinyi">信義房屋</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fKeyword">關鍵字搜尋（社區/路名/標籤）</label>
+          <input type="text" id="fKeyword" placeholder="例：捷運、平面車位、大直" oninput="resetPageAndRenderListings()">
+        </div>
+      </div>
+
+      <!-- 預算快選 + 特殊條件切換 -->
+      <div class="quick-toggles">
+        <span style="font-size:0.78rem; color:var(--muted); font-weight:600;">預算快選：</span>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(1500)">1500萬內</button>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(2000)">2000萬內</button>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(2500)">2500萬內</button>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(3000)">3000萬內</button>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(4000)">4000萬內</button>
+        <button type="button" class="btn-sm" onclick="setQuickBudget(null)">不限預算</button>
+
+        <button type="button" class="toggle-chip" id="chipMrt500" onclick="toggleQuickMrt500()">🚇 捷運 500m 內</button>
+        <button type="button" class="toggle-chip" id="chipOnlyNew" onclick="toggleQuickChip('onlyNew')">🆕 只看新上架</button>
+        <button type="button" class="toggle-chip" id="chipOnlyDrop" onclick="toggleQuickChip('onlyDrop')">📉 只看降價</button>
+        <button type="button" class="toggle-chip" id="chipBelowMoi" onclick="toggleQuickChip('belowMoi')">🏷️ 開價低於實登均價</button>
+        <button type="button" class="toggle-chip" id="chipOnlyFav" onclick="toggleQuickChip('onlyFav')">⭐ 只看收藏</button>
+        <button type="button" class="toggle-chip" id="chipShowHidden" onclick="toggleQuickChip('showHidden')">👁️ 顯示已隱藏</button>
+        <button type="button" class="btn-sm" style="margin-left:auto;" onclick="resetAllFilters()">重設篩選</button>
+      </div>
+    </div>
+
+    <!-- 排序與計數列 -->
+    <div class="list-toolbar">
+      <span id="listCountInfo">載入物件中...</span>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <label for="fSort" style="font-size:0.8rem; white-space:nowrap;">排序：</label>
+        <select id="fSort" onchange="resetPageAndRenderListings()" style="width:auto; min-width:190px;">
+          <option value="recommended">推薦（新上架 / 降價 / 折價優先）</option>
+          <option value="mrtAsc">捷運距離：由近到遠</option>
+          <option value="vsMoiAsc">相對同區實登（最划算優先）</option>
+          <option value="priceAsc">總價：由低到高</option>
+          <option value="priceDesc">總價：由高到低</option>
+          <option value="unitAsc">單價：由低到高</option>
+          <option value="ageAsc">屋齡：由新到舊</option>
+          <option value="pingDesc">建坪：由大到小</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="listings-grid" id="listingsGrid"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+      <button class="btn-load-more" onclick="loadMoreListings()">載入更多物件</button>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  const FOCUS_DISTRICTS = ['中山區', '中正區', '松山區', '文山區'];
+  const DISTRICT_COLORS = {
+    '大安區': '#ef4444',
+    '信義區': '#f97316',
+    '松山區': '#2563eb',
+    '中正區': '#7c3aed',
+    '中山區': '#059669',
+    '南港區': '#0891b2',
+    '內湖區': '#0284c7',
+    '士林區': '#65a30d',
+    '大同區': '#d97706',
+    '文山區': '#ec4899',
+    '北投區': '#6366f1',
+    '萬華區': '#64748b'
+  };
+
+  const PREFS_KEY = 'taipei_housing_user_prefs_v1';
+
+  function loadUserPrefs() {
+    try {
+      const raw = localStorage.getItem(PREFS_KEY);
+      const parsed = raw ? JSON.parse(raw) : {};
+      return {
+        favorites: Array.isArray(parsed.favorites) ? parsed.favorites : [],
+        hidden: Array.isArray(parsed.hidden) ? parsed.hidden : [],
+        notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
+        minBudgetWan: parsed.minBudgetWan ?? '',
+        maxBudgetWan: parsed.maxBudgetWan ?? '',
+        mrtMaxDist: parsed.mrtMaxDist ?? '99999'
+      };
+    } catch (_) {
+      return { favorites: [], hidden: [], notes: {}, minBudgetWan: '', maxBudgetWan: '', mrtMaxDist: '99999' };
+    }
+  }
+
+  let userPrefs = loadUserPrefs();
+  function saveUserPrefs() {
+    localStorage.setItem(PREFS_KEY, JSON.stringify(userPrefs));
+  }
+
+  let moiData = null;
+  let listingsData = null;
+  let trendChart = null;
+
+  let trendState = {
+    series: 'elevator_used',
+    metric: 'avg',
+    range: 24,
+    selectedDistricts: new Set(FOCUS_DISTRICTS)
+  };
+
+  let quickFlags = {
+    onlyNew: false,
+    onlyDrop: false,
+    belowMoi: false,
+    onlyFav: false,
+    showHidden: false
+  };
+
+  let visibleLimit = 36;
+
+  function escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function setActiveNav(el) {
+    document.querySelectorAll('.nav-tab').forEach(a => a.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  function formatDateTime(iso) {
+    if (!iso) return '未知';
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return iso;
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    const hh = String(d.getHours()).padStart(2, '0');
+    const mm = String(d.getMinutes()).padStart(2, '0');
+    return `${d.getFullYear()}/${m}/${day} ${hh}:${mm}`;
+  }
+
+  // ===== 趨勢圖控制 =====
+  function setTrendSeries(val) {
+    trendState.series = val;
+    document.querySelectorAll('#seriesToggle .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.val === val));
+    renderTrends();
+  }
+
+  function setTrendMetric(val) {
+    trendState.metric = val;
+    document.querySelectorAll('#metricToggle .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.val === val));
+    renderTrends();
+  }
+
+  function setTrendRange(val) {
+    trendState.range = val;
+    document.querySelectorAll('#rangeToggle .seg-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.val) === val));
+    renderTrends();
+  }
+
+  function toggleDistrict(d) {
+    if (trendState.selectedDistricts.has(d)) trendState.selectedDistricts.delete(d);
+    else trendState.selectedDistricts.add(d);
+    renderTrends();
+  }
+
+  function selectFocusDistricts() {
+    trendState.selectedDistricts = new Set(FOCUS_DISTRICTS);
+    renderTrends();
+  }
+
+  function selectAllDistricts() {
+    if (!moiData) return;
+    trendState.selectedDistricts = new Set(moiData.districts);
+    renderTrends();
+  }
+
+  function clearDistricts() {
+    trendState.selectedDistricts.clear();
+    renderTrends();
+  }
+
+  function renderTrends() {
+    if (!moiData) return;
+
+    const districts = moiData.districts || [];
+    const seriesMap = (moiData.series && moiData.series[trendState.series]) || {};
+    const summaryMap = (moiData.summary && moiData.summary[trendState.series]) || {};
+    const allMonths = moiData.months || [];
+
+    const sliceStart = trendState.range >= allMonths.length ? 0 : allMonths.length - trendState.range;
+    const months = allMonths.slice(sliceStart);
+
+    // 1. 區域選擇 Chips
+    const chipsEl = document.getElementById('districtChips');
+    chipsEl.innerHTML = districts.map(d => {
+      const active = trendState.selectedDistricts.has(d);
+      const color = DISTRICT_COLORS[d] || '#2563eb';
+      const star = FOCUS_DISTRICTS.includes(d) ? '★ ' : '';
+      return `
+        <button type="button"
+          class="d-chip ${active ? 'selected' : ''}"
+          style="${active ? `background:${color};` : ''}"
+          onclick="toggleDistrict('${escapeHtml(d)}')">
+          <span class="d-dot" style="background:${active ? '#ffffff' : color};"></span>
+          ${star}${escapeHtml(d)}
+        </button>
+      `;
+    }).join('');
+
+    // 2. Chart.js 折線圖
+    const datasets = [];
+    districts.forEach(d => {
+      if (!trendState.selectedDistricts.has(d)) return;
+      const color = DISTRICT_COLORS[d] || '#2563eb';
+      const rawPoints = (seriesMap[d] || []).slice(sliceStart);
+      const isFocus = FOCUS_DISTRICTS.includes(d);
+      datasets.push({
+        label: d,
+        data: rawPoints.map(pt => (pt ? pt[trendState.metric] : null)),
+        counts: rawPoints.map(pt => (pt ? pt.count : 0)),
+        borderColor: color,
+        backgroundColor: color,
+        borderWidth: isFocus ? 2.8 : 1.8,
+        pointRadius: months.length > 18 ? 2 : 3.2,
+        pointHoverRadius: 5,
+        spanGaps: true,
+        tension: 0.25
+      });
+    });
+
+    const ctx = document.getElementById('trendChart').getContext('2d');
+    if (trendChart) trendChart.destroy();
+    trendChart = new Chart(ctx, {
+      type: 'line',
+      data: { labels: months, datasets },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { usePointStyle: true, boxWidth: 10, font: { size: 12 } }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                const v = context.raw;
+                if (v === null || v === undefined) return `${context.dataset.label}: 無成交樣本`;
+                const cnt = context.dataset.counts ? context.dataset.counts[context.dataIndex] : 0;
+                return ` ${context.dataset.label}: ${v} 萬/坪（${cnt} 件）`;
+              }
+            }
+          }
+        },
+        scales: {
+          y: {
+            title: { display: true, text: '萬 / 坪', font: { size: 12, weight: 'bold' } },
+            grid: { color: '#f1f5f9' }
+          },
+          x: {
+            grid: { display: false }
+          }
+        }
+      }
+    });
+
+    // 3. 12 區近期均價卡片（依單價高到低排序）
+    document.getElementById('recentWindowLabel').textContent = `近 3 個月：${moiData.recentWindowLabel || ''}`;
+    const sortedDistricts = [...districts].sort((a, b) => {
+      const sa = summaryMap[a] || {};
+      const sb = summaryMap[b] || {};
+      const va = trendState.metric === 'avg' ? (sa.recent3mAvg || 0) : (sa.recent3mMedian || 0);
+      const vb = trendState.metric === 'avg' ? (sb.recent3mAvg || 0) : (sb.recent3mMedian || 0);
+      return vb - va;
+    });
+
+    const summaryEl = document.getElementById('districtSummaryGrid');
+    summaryEl.innerHTML = sortedDistricts.map(d => {
+      const st = summaryMap[d] || {};
+      const val = trendState.metric === 'avg' ? st.recent3mAvg : st.recent3mMedian;
+      const isFocus = FOCUS_DISTRICTS.includes(d);
+      const isSelected = trendState.selectedDistricts.has(d);
+      const color = DISTRICT_COLORS[d] || '#2563eb';
+      const yoy = st.yoyPct;
+      const yoyHtml = yoy === null || yoy === undefined
+        ? '<span>年變動 -</span>'
+        : `<span class="${yoy >= 0 ? 'up' : 'down'}">年 ${yoy >= 0 ? '+' : ''}${yoy}%</span>`;
+
+      return `
+        <div class="d-card ${isFocus ? 'focus' : ''} ${isSelected ? '' : 'inactive'}" onclick="toggleDistrict('${escapeHtml(d)}')">
+          <div class="d-card-top">
+            <span><span class="d-dot" style="background:${color}; margin-right:4px;"></span>${isFocus ? '★ ' : ''}${escapeHtml(d)}</span>
+            <span style="font-size:0.72rem; color:var(--muted);">${st.recent3mCount || 0} 件</span>
+          </div>
+          <div class="d-card-price">${val ? `${val} <span style="font-size:0.76rem; font-weight:600; color:var(--muted);">萬/坪</span>` : '--'}</div>
+          <div class="d-card-sub">
+            ${yoyHtml}
+            <span>${st.qoqPct !== null && st.qoqPct !== undefined ? `季 ${st.qoqPct >= 0 ? '+' : ''}${st.qoqPct}%` : ''}</span>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('moiMethodology').textContent =
+      `資料來源：${moiData.source} ｜ 統計口徑：${moiData.methodology}（有效交易樣本 ${(moiData.totalValidDeals || 0).toLocaleString()} 件）`;
+  }
+
+  // ===== 物件篩選與互動 =====
+  let sliderMaxCap = 4000;
+  let sliderUnlimitedVal = 4100;
+
+  function configureBudgetSliderCap(capWan) {
+    sliderMaxCap = capWan && capWan > 800 ? Number(capWan) : 10000;
+    sliderUnlimitedVal = sliderMaxCap + 100;
+    const slider = document.getElementById('budgetSlider');
+    slider.min = '800';
+    slider.max = String(sliderUnlimitedVal);
+    slider.step = '100';
+
+    const ticksEl = document.getElementById('budgetSliderTicks');
+    if (ticksEl) {
+      const span = sliderMaxCap - 800;
+      const t1 = 800;
+      const t2 = Math.round((800 + span * 0.25) / 100) * 100;
+      const t3 = Math.round((800 + span * 0.5) / 100) * 100;
+      const t4 = Math.round((800 + span * 0.75) / 100) * 100;
+      const lastLabel = capWan ? `${Number(capWan).toLocaleString()} 萬(全部)` : '不限';
+      ticksEl.innerHTML = `<span>${t1.toLocaleString()} 萬</span><span>${t2.toLocaleString()} 萬</span><span>${t3.toLocaleString()} 萬</span><span>${t4.toLocaleString()} 萬</span><span>${lastLabel}</span>`;
+    }
+  }
+
+  function syncBudgetControlsUI(maxValStr) {
+    const slider = document.getElementById('budgetSlider');
+    const label = document.getElementById('budgetSliderLabel');
+    const num = parseFloat(maxValStr);
+    const dataCap = listingsData && listingsData.filters && listingsData.filters.maxPriceWan;
+    if (!maxValStr || isNaN(num) || num <= 0) {
+      slider.value = sliderUnlimitedVal;
+      label.textContent = dataCap ? `全部（抓取上限 ${Number(dataCap).toLocaleString()} 萬）` : '不限預算';
+    } else {
+      slider.value = Math.min(sliderUnlimitedVal, Math.max(800, Math.round(num / 100) * 100));
+      label.textContent = `${Number(num).toLocaleString()} 萬以內`;
+    }
+  }
+
+  function onBudgetSliderInput(val) {
+    const num = Number(val);
+    const maxInput = document.getElementById('fMaxPrice');
+    if (num >= sliderUnlimitedVal) {
+      maxInput.value = '';
+      userPrefs.maxBudgetWan = '';
+    } else {
+      maxInput.value = String(num);
+      userPrefs.maxBudgetWan = String(num);
+    }
+    syncBudgetControlsUI(maxInput.value);
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function onPriceInputChange() {
+    const minVal = document.getElementById('fMinPrice').value.trim();
+    const maxVal = document.getElementById('fMaxPrice').value.trim();
+    userPrefs.minBudgetWan = minVal;
+    userPrefs.maxBudgetWan = maxVal;
+    syncBudgetControlsUI(maxVal);
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function setQuickBudget(maxWan) {
+    document.getElementById('fMinPrice').value = '';
+    document.getElementById('fMaxPrice').value = maxWan ? String(maxWan) : '';
+    userPrefs.minBudgetWan = '';
+    userPrefs.maxBudgetWan = maxWan ? String(maxWan) : '';
+    syncBudgetControlsUI(userPrefs.maxBudgetWan);
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function onMrtDistChange() {
+    const val = document.getElementById('fMrtDist').value;
+    userPrefs.mrtMaxDist = val;
+    document.getElementById('chipMrt500').classList.toggle('active', val === '500');
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function toggleQuickMrt500() {
+    const sel = document.getElementById('fMrtDist');
+    sel.value = sel.value === '500' ? '99999' : '500';
+    onMrtDistChange();
+  }
+
+  function populateMrtStationDropdown() {
+    if (!listingsData) return;
+    const counts = {};
+    (listingsData.listings || []).forEach(it => {
+      if (it.nearestMrt) counts[it.nearestMrt] = (counts[it.nearestMrt] || 0) + 1;
+    });
+    const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+    const sel = document.getElementById('fMrtStation');
+    const prev = sel.value || 'ALL';
+    sel.innerHTML = `<option value="ALL">全部捷運站</option>` +
+      sorted.map(([st, cnt]) => `<option value="${escapeHtml(st)}">捷運${escapeHtml(st)}站（${cnt}）</option>`).join('');
+    if (prev === 'ALL' || counts[prev]) sel.value = prev;
+  }
+
+  function toggleQuickChip(key) {
+    quickFlags[key] = !quickFlags[key];
+    const idMap = {
+      onlyNew: 'chipOnlyNew',
+      onlyDrop: 'chipOnlyDrop',
+      belowMoi: 'chipBelowMoi',
+      onlyFav: 'chipOnlyFav',
+      showHidden: 'chipShowHidden'
+    };
+    document.getElementById(idMap[key]).classList.toggle('active', quickFlags[key]);
+    resetPageAndRenderListings();
+  }
+
+  function resetAllFilters() {
+    document.getElementById('fDistrict').value = 'ALL';
+    document.getElementById('fType').value = 'ALL';
+    document.getElementById('fRooms').value = '2';
+    document.getElementById('fAge').value = '999';
+    document.getElementById('fMinPrice').value = '';
+    document.getElementById('fMaxPrice').value = '';
+    userPrefs.minBudgetWan = '';
+    userPrefs.maxBudgetWan = '';
+    syncBudgetControlsUI('');
+    saveUserPrefs();
+    document.getElementById('fMinPing').value = '';
+    document.getElementById('fMrtDist').value = '99999';
+    document.getElementById('fMrtStation').value = 'ALL';
+    userPrefs.mrtMaxDist = '99999';
+    document.getElementById('chipMrt500').classList.remove('active');
+    document.getElementById('fSource').value = 'ALL';
+    document.getElementById('fKeyword').value = '';
+    document.getElementById('fSort').value = 'recommended';
+    Object.keys(quickFlags).forEach(k => { quickFlags[k] = false; });
+    document.querySelectorAll('.toggle-chip').forEach(el => el.classList.remove('active'));
+    resetPageAndRenderListings();
+  }
+
+  function resetPageAndRenderListings() {
+    visibleLimit = 36;
+    renderListings();
+  }
+
+  function loadMoreListings() {
+    visibleLimit += 36;
+    renderListings();
+  }
+
+  function toggleFavorite(id) {
+    const idx = userPrefs.favorites.indexOf(id);
+    if (idx === -1) {
+      userPrefs.favorites.push(id);
+      showToast('已加入我的收藏');
+    } else {
+      userPrefs.favorites.splice(idx, 1);
+      showToast('已取消收藏');
+    }
+    saveUserPrefs();
+    renderListings();
+  }
+
+  function toggleHidden(id) {
+    const idx = userPrefs.hidden.indexOf(id);
+    if (idx === -1) {
+      userPrefs.hidden.push(id);
+      showToast('已隱藏此物件（可點「顯示已隱藏」找回）');
+    } else {
+      userPrefs.hidden.splice(idx, 1);
+      showToast('已恢復顯示此物件');
+    }
+    saveUserPrefs();
+    renderListings();
+  }
+
+  function editNote(id) {
+    const current = userPrefs.notes[id] || '';
+    const next = prompt('輸入看房筆記（留空可清除筆記）：', current);
+    if (next === null) return;
+    const trimmed = next.trim();
+    if (trimmed) userPrefs.notes[id] = trimmed;
+    else delete userPrefs.notes[id];
+    saveUserPrefs();
+    renderListings();
+    showToast(trimmed ? '已儲存筆記' : '已清除筆記');
+  }
+
+  async function exportUserPrefsCode() {
+    const code = 'HOUSE_PREFS:' + btoa(unescape(encodeURIComponent(JSON.stringify(userPrefs))));
+    try {
+      await navigator.clipboard.writeText(code);
+      showToast('已複製收藏/隱藏同步碼！到另一台裝置點「匯入收藏碼」即可');
+    } catch (_) {
+      prompt('請手動複製下方同步碼：', code);
+    }
+  }
+
+  async function importUserPrefsCode() {
+    let text = '';
+    try { text = await navigator.clipboard.readText(); } catch (_) {}
+    if (!text || !text.trim().startsWith('HOUSE_PREFS:')) {
+      text = prompt('請貼上從另一台裝置複製的同步碼（HOUSE_PREFS:...）：') || '';
+    }
+    text = text.trim();
+    if (!text.startsWith('HOUSE_PREFS:')) {
+      if (text) alert('同步碼格式不正確');
+      return;
+    }
+    try {
+      const parsed = JSON.parse(decodeURIComponent(escape(atob(text.slice('HOUSE_PREFS:'.length)))));
+      userPrefs = {
+        favorites: Array.from(new Set([...(userPrefs.favorites || []), ...(parsed.favorites || [])])),
+        hidden: Array.from(new Set([...(userPrefs.hidden || []), ...(parsed.hidden || [])])),
+        notes: { ...(userPrefs.notes || {}), ...(parsed.notes || {}) }
+      };
+      saveUserPrefs();
+      renderListings();
+      showToast('已合併匯入收藏、隱藏與筆記！');
+    } catch (_) {
+      alert('無法解析同步碼');
+    }
+  }
+
+  function renderListings() {
+    if (!listingsData) return;
+    const allItems = listingsData.listings || [];
+    const favSet = new Set(userPrefs.favorites);
+    const hideSet = new Set(userPrefs.hidden);
+
+    // 來源狀態徽章
+    const srcEl = document.getElementById('sourceStatusBadges');
+    const stObj = listingsData.sourceStatus || {};
+    srcEl.innerHTML = Object.values(stObj).map(s => {
+      const cls = s.status === 'ok' ? 'ok' : 'warn';
+      const icon = s.status === 'ok' ? '🟢' : (s.status === 'partial' ? '🟡' : '🟠');
+      return `<span class="pill ${cls}">${icon} ${escapeHtml(s.name)} ${s.count || 0} 筆</span>`;
+    }).join('');
+
+    const fDist = document.getElementById('fDistrict').value;
+    const fType = document.getElementById('fType').value;
+    const fRooms = Number(document.getElementById('fRooms').value) || 2;
+    const fAge = Number(document.getElementById('fAge').value) || 999;
+    const fMinPrice = parseFloat(document.getElementById('fMinPrice').value);
+    const fMaxPrice = parseFloat(document.getElementById('fMaxPrice').value);
+    const fMinPing = parseFloat(document.getElementById('fMinPing').value);
+    const fMrtDist = Number(document.getElementById('fMrtDist').value) || 99999;
+    const fMrtStation = document.getElementById('fMrtStation').value;
+    const fSource = document.getElementById('fSource').value;
+    const fKw = document.getElementById('fKeyword').value.trim().toLowerCase();
+    const fSort = document.getElementById('fSort').value;
+
+    let filtered = allItems.filter(item => {
+      const isHidden = hideSet.has(item.id);
+      if (isHidden && !quickFlags.showHidden) return false;
+      if (quickFlags.onlyFav && !favSet.has(item.id)) return false;
+      if (quickFlags.onlyNew && !item.isNew) return false;
+      if (quickFlags.onlyDrop && !(item.priceDropWan > 0)) return false;
+      if (quickFlags.belowMoi && !(item.vsMoiPct !== null && item.vsMoiPct <= 0)) return false;
+
+      if (fDist !== 'ALL' && item.district !== fDist) return false;
+      if (fType !== 'ALL' && item.buildingType !== fType) return false;
+      if (item.rooms !== null && item.rooms !== undefined && item.rooms < fRooms) return false;
+      if (fAge < 999 && item.ageYears !== null && item.ageYears !== undefined && item.ageYears > fAge) return false;
+      if (!isNaN(fMinPrice) && (item.priceWan || 0) < fMinPrice) return false;
+      if (!isNaN(fMaxPrice) && (item.priceWan || 0) > fMaxPrice) return false;
+      if (!isNaN(fMinPing) && (item.totalPing || 0) < fMinPing) return false;
+      if (fMrtDist < 99999 && (item.mrtDistanceM === null || item.mrtDistanceM === undefined || item.mrtDistanceM > fMrtDist)) return false;
+      if (fMrtStation !== 'ALL' && item.nearestMrt !== fMrtStation) return false;
+      if (fSource !== 'ALL' && item.sourceKey !== fSource) return false;
+
+      if (fKw) {
+        const hay = [
+          item.title, item.address, item.community, item.layout,
+          item.parking, item.nearestMrt ? `捷運${item.nearestMrt}站` : '', ...(item.tags || []), userPrefs.notes[item.id] || ''
+        ].join(' ').toLowerCase();
+        if (!hay.includes(fKw)) return false;
+      }
+      return true;
+    });
+
+    // 排序
+    filtered.sort((a, b) => {
+      if (fSort === 'priceAsc') return (a.priceWan || 1e9) - (b.priceWan || 1e9);
+      if (fSort === 'priceDesc') return (b.priceWan || 0) - (a.priceWan || 0);
+      if (fSort === 'unitAsc') return (a.unitPriceWan || 1e9) - (b.unitPriceWan || 1e9);
+      if (fSort === 'ageAsc') return (a.ageYears ?? 999) - (b.ageYears ?? 999);
+      if (fSort === 'pingDesc') return (b.totalPing || 0) - (a.totalPing || 0);
+      if (fSort === 'mrtAsc') return (a.mrtDistanceM ?? 999999) - (b.mrtDistanceM ?? 999999);
+      if (fSort === 'vsMoiAsc') return (a.vsMoiPct ?? 999) - (b.vsMoiPct ?? 999);
+      // recommended
+      const aNew = a.isNew ? 0 : 1;
+      const bNew = b.isNew ? 0 : 1;
+      if (aNew !== bNew) return aNew - bNew;
+      const aDrop = (a.priceDropWan || 0) > 0 ? 0 : 1;
+      const bDrop = (b.priceDropWan || 0) > 0 ? 0 : 1;
+      if (aDrop !== bDrop) return aDrop - bDrop;
+      return (a.vsMoiPct ?? 999) - (b.vsMoiPct ?? 999);
+    });
+
+    // KPI 更新
+    document.getElementById('kpiMatched').textContent = filtered.length.toLocaleString();
+    document.getElementById('kpiNew').textContent = filtered.filter(x => x.isNew).length.toLocaleString();
+    document.getElementById('kpiDrop').textContent = filtered.filter(x => x.priceDropWan > 0).length.toLocaleString();
+    document.getElementById('kpiFavHide').textContent = `${userPrefs.favorites.length} / ${userPrefs.hidden.length}`;
+
+    const shown = filtered.slice(0, visibleLimit);
+    document.getElementById('listCountInfo').textContent =
+      `顯示 ${shown.length} / 共 ${filtered.length} 筆符合條件（總收錄 ${allItems.length} 筆）`;
+
+    const grid = document.getElementById('listingsGrid');
+    if (shown.length === 0) {
+      grid.innerHTML = `<div class="empty-state">找不到符合目前篩選條件的物件，試著放寬總價、屋齡或清除關鍵字看看。</div>`;
+      document.getElementById('loadMoreWrap').style.display = 'none';
+      return;
+    }
+
+    grid.innerHTML = shown.map(item => {
+      const isFav = favSet.has(item.id);
+      const isHidden = hideSet.has(item.id);
+      const note = userPrefs.notes[item.id] || '';
+      const safeId = escapeHtml(item.id);
+
+      // 溢折價徽章
+      let moiBadge = '';
+      if (item.vsMoiPct !== null && item.vsMoiPct !== undefined && item.districtMoiAvg) {
+        const pct = item.vsMoiPct;
+        const cls = pct <= 0 ? 'badge-cheap' : (pct <= 10 ? 'badge-fair' : 'badge-high');
+        const label = pct <= 0
+          ? `低於${item.district}實登 ${pct}%`
+          : `高於${item.district}實登 +${pct}%`;
+        moiBadge = `<span class="badge ${cls}" title="開價 ${item.unitPriceWan} 萬/坪 vs ${item.district}近期電梯實登均價 ${item.districtMoiAvg} 萬/坪">${escapeHtml(label)}</span>`;
+      }
+
+      const dropBadge = item.priceDropWan > 0
+        ? `<span class="badge badge-drop">📉 降 ${Number(item.priceDropWan).toLocaleString()} 萬</span>`
+        : '';
+
+      const newBadge = item.isNew ? `<span class="badge badge-new">🆕 NEW</span>` : '';
+
+      let mrtBadge = '';
+      if (item.nearestMrt && item.mrtDistanceM !== null && item.mrtDistanceM !== undefined) {
+        const precText = item.mrtPrecision === 'exact' ? '建物座標精算' : (item.mrtPrecision === 'road' ? '路段中心估算' : '原站近捷運標籤');
+        const distLabel = item.mrtDistanceM >= 1000
+          ? `${(item.mrtDistanceM / 1000).toFixed(2)}km`
+          : `${item.mrtDistanceM}m`;
+        mrtBadge = `<span class="badge badge-mrt" title="${precText}｜路線：${escapeHtml((item.nearestMrtLines || []).join('/'))}">🚇 ${escapeHtml(item.nearestMrt)} ${distLabel}${item.mrtWalkMin ? `・約${item.mrtWalkMin}分` : ''}</span>`;
+      }
+
+      const originPrice = item.siteOriginPriceWan && item.siteOriginPriceWan > (item.priceWan || 0)
+        ? `<span class="l-origin">${Number(item.siteOriginPriceWan).toLocaleString()}萬</span>`
+        : '';
+
+      const specs = [
+        item.layout ? `🛏️ ${escapeHtml(item.layout)}` : '',
+        item.totalPing ? `📐 建坪 ${item.totalPing} 坪` : '',
+        item.mainPing ? `🏠 主+陽 ${item.mainPing} 坪` : '',
+        item.ageYears !== null && item.ageYears !== undefined ? `🗓️ ${item.ageYears} 年` : '',
+        item.floor ? `⬆️ ${escapeHtml(item.floor)}` : '',
+        item.parking ? `🚗 ${escapeHtml(item.parking)}` : ''
+      ].filter(Boolean);
+
+      const tagsHtml = (item.tags && item.tags.length > 0)
+        ? `<div class="l-tags">${item.tags.map(t => `<span class="l-tag">${escapeHtml(t)}</span>`).join('')}</div>`
+        : '';
+
+      const noteHtml = note
+        ? `<div class="l-note-preview">📝 ${escapeHtml(note)}</div>`
+        : '';
+
+      const imgHtml = item.image
+        ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`
+        : '';
+
+      return `
+        <article class="l-card ${isFav ? 'favorited' : ''}" style="${isHidden ? 'opacity:0.6;' : ''}">
+          <div class="l-card-top">
+            <div class="l-thumb">
+              ${imgHtml}
+              <span class="src-tag">${escapeHtml(item.source)}</span>
+            </div>
+            <div class="l-main">
+              <div class="badges-row">
+                <span class="badge badge-dist">${escapeHtml(item.district)}</span>
+                <span class="badge badge-type">${escapeHtml(item.buildingType)}</span>
+                ${newBadge}
+                ${dropBadge}
+                ${mrtBadge}
+                ${moiBadge}
+              </div>
+              <a class="l-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || '未命名物件')}</a>
+              <div class="l-addr">${escapeHtml(item.address)}${item.community ? ` ・ ${escapeHtml(item.community)}` : ''}</div>
+              <div class="l-price-row">
+                <span class="l-price">${item.priceWan ? Number(item.priceWan).toLocaleString() : '--'} 萬</span>
+                ${originPrice}
+                ${item.unitPriceWan ? `<span class="l-unit">${item.unitPriceWan} 萬/坪</span>` : ''}
+                ${item.districtMoiAvg ? `<span style="font-size:0.74rem; color:var(--muted);">(同區實登 ${item.districtMoiAvg})</span>` : ''}
+              </div>
+            </div>
+          </div>
+
+          <div class="l-specs">${specs.map(s => `<span>${s}</span>`).join('')}</div>
+          ${tagsHtml}
+          ${noteHtml}
+
+          <div class="l-footer">
+            <div class="l-footer-left">
+              <button type="button" class="l-btn ${isFav ? 'fav-on' : ''}" onclick="toggleFavorite('${safeId}')">${isFav ? '★ 已收藏' : '☆ 收藏'}</button>
+              <button type="button" class="l-btn" onclick="editNote('${safeId}')">📝 筆記</button>
+              <button type="button" class="l-btn" onclick="toggleHidden('${safeId}')">${isHidden ? '👁️ 取消隱藏' : '🙈 隱藏'}</button>
+            </div>
+            <a class="l-btn primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">原站詳情 ↗</a>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    const loadMoreWrap = document.getElementById('loadMoreWrap');
+    if (filtered.length > visibleLimit) {
+      loadMoreWrap.style.display = 'block';
+      loadMoreWrap.querySelector('button').textContent = `載入更多物件（尚有 ${filtered.length - visibleLimit} 筆）`;
+    } else {
+      loadMoreWrap.style.display = 'none';
+    }
+  }
+
+  // ===== 初始化載入 JSON =====
+  async function init() {
+    const ts = Date.now();
+    try {
+      const [moiRes, listRes] = await Promise.all([
+        fetch(`./data/price_trends.json?t=${ts}`),
+        fetch(`./data/listings.json?t=${ts}`)
+      ]);
+
+      if (!moiRes.ok) throw new Error('找不到 data/price_trends.json（請先執行 python3 scripts/update_data.py）');
+      if (!listRes.ok) throw new Error('找不到 data/listings.json（請先執行 python3 scripts/update_data.py）');
+
+      moiData = await moiRes.json();
+      listingsData = await listRes.json();
+
+      document.getElementById('moiUpdatedPill').textContent = `📊 實登更新：${formatDateTime(moiData.updatedAt)}`;
+      document.getElementById('moiUpdatedPill').classList.add('ok');
+      document.getElementById('listUpdatedPill').textContent = `🏢 物件更新：${formatDateTime(listingsData.updatedAt)}`;
+      document.getElementById('listUpdatedPill').classList.add('ok');
+
+      configureBudgetSliderCap(listingsData.filters && listingsData.filters.maxPriceWan);
+      document.getElementById('fMinPrice').value = userPrefs.minBudgetWan || '';
+      document.getElementById('fMaxPrice').value = userPrefs.maxBudgetWan || '';
+      syncBudgetControlsUI(userPrefs.maxBudgetWan || '');
+      document.getElementById('fMrtDist').value = userPrefs.mrtMaxDist || '99999';
+      document.getElementById('chipMrt500').classList.toggle('active', userPrefs.mrtMaxDist === '500');
+      populateMrtStationDropdown();
+
+      renderTrends();
+      renderListings();
+    } catch (err) {
+      console.error(err);
+      document.getElementById('moiMethodology').innerHTML =
+        `<span style="color:var(--red); font-weight:700;">資料載入失敗：${escapeHtml(err.message)}</span><br>` +
+        `💡 若是在 Mac 本機直接雙擊 HTML，瀏覽器會因 CORS 限制擋住 fetch 本機 JSON；請部署至 GitHub Pages，或在資料夾內執行 <code>python3 -m http.server 8080</code> 後開 <code>http://localhost:8080</code> 檢視。`;
+      document.getElementById('listingsGrid').innerHTML =
+        `<div class="empty-state">尚未載入物件資料。若在本機測試，請執行 <code>python3 -m http.server 8080</code> 後開啟 <code>http://localhost:8080</code>。</div>`;
+    }
+  }
+
+  init();
+</script>
+</body>
+</html>
