@@ -1,331 +1,987 @@
 {
   "sy_2967WG": {
     "lat": 24.981116,
-    "lng": 121.561964
+    "lng": 121.561964,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 11.22,
+    "mainPing": 33.83,
+    "floor": "2/8樓",
+    "siteUniPrice": null
   },
   "sy_9893PJ": {
     "lat": 25.033999,
-    "lng": 121.507784
+    "lng": 121.507784,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.24,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_7400BF": {
     "lat": 25.024811,
-    "lng": 121.509951
+    "lng": 121.509951,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.72,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_1135FX": {
     "lat": 24.987718,
-    "lng": 121.586639
+    "lng": 121.586639,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 13.3,
+    "mainPing": 23.95,
+    "floor": "1/5樓",
+    "siteUniPrice": null
   },
   "sy_6871HN": {
     "lat": 24.98555,
-    "lng": 121.587975
+    "lng": 121.587975,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：160萬)",
+    "carPriceWan": 160.0,
+    "carPing": 4.52,
+    "mainPing": 34.69,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_1765WK": {
     "lat": 24.981874,
-    "lng": 121.580716
+    "lng": 121.580716,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械、1個其他，詳情請洽經紀人員(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 10.76,
+    "mainPing": 28.61,
+    "floor": "3/10樓",
+    "siteUniPrice": null
   },
   "sy_4191GN": {
     "lat": 25.056211207495,
-    "lng": 121.56985767361
+    "lng": 121.56985767361,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：350萬)",
+    "carPriceWan": 350.0,
+    "carPing": null,
+    "mainPing": 32.36,
+    "floor": "2/4樓",
+    "siteUniPrice": null
   },
   "sy_7574KT": {
     "lat": 24.983986,
-    "lng": 121.579165
+    "lng": 121.579165,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 40.51,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_5149VK": {
     "lat": 25.023889,
-    "lng": 121.516157
+    "lng": 121.516157,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 2.55,
+    "mainPing": 17.74,
+    "floor": "5/6樓",
+    "siteUniPrice": null
   },
   "sy_38716A": {
     "lat": 24.990505631145,
-    "lng": 121.54789344953
+    "lng": 121.54789344953,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 11.49,
+    "floor": "B1-1/7樓",
+    "siteUniPrice": null
   },
   "sy_6192KL": {
     "lat": 25.082196,
-    "lng": 121.548528
+    "lng": 121.548528,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 8.48,
+    "mainPing": 36.27,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_4682AB": {
     "lat": 25.067872,
-    "lng": 121.523794
+    "lng": 121.523794,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 50.04,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_1608GS": {
     "lat": 24.977315,
-    "lng": 121.555043
+    "lng": 121.555043,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 12.85,
+    "mainPing": 42.24,
+    "floor": "8-9/9樓",
+    "siteUniPrice": null
   },
   "sy_5089JX": {
     "lat": 25.004607,
-    "lng": 121.549606
+    "lng": 121.549606,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.23,
+    "floor": "-1/5樓",
+    "siteUniPrice": null
   },
   "sy_4515WQ": {
     "lat": 24.984483,
-    "lng": 121.545753
+    "lng": 121.545753,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "3個坡道機械(車位總價：450萬)",
+    "carPriceWan": 450.0,
+    "carPing": 19.68,
+    "mainPing": 39.58,
+    "floor": "7-8/8樓",
+    "siteUniPrice": null
   },
   "sy_7664VB": {
     "lat": 25.02769,
-    "lng": 121.513645
+    "lng": 121.513645,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.91,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_8513VG": {
     "lat": 25.064914,
-    "lng": 121.545862
+    "lng": 121.545862,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.01,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_5677VN": {
     "lat": 24.987779,
-    "lng": 121.586715
+    "lng": 121.586715,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.45,
+    "mainPing": 17.04,
+    "floor": "1/5樓",
+    "siteUniPrice": null
   },
   "sy_3411KU": {
     "lat": 25.063917,
-    "lng": 121.534788
+    "lng": 121.534788,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 45.82,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_0480GZ": {
     "lat": 25.014965,
-    "lng": 121.532732
+    "lng": 121.532732,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.1,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_7152TY": {
     "lat": 24.977423800311,
-    "lng": 121.55509579993
+    "lng": 121.55509579993,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.94,
+    "floor": "B1-1/9樓",
+    "siteUniPrice": null
   },
   "sy_0538KL": {
     "lat": 24.996196,
-    "lng": 121.541568
+    "lng": 121.541568,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個坡道機械(車位總價：400萬)",
+    "carPriceWan": 400.0,
+    "carPing": 13.56,
+    "mainPing": 43.86,
+    "floor": "3/10樓",
+    "siteUniPrice": null
   },
   "sy_0226HB": {
     "lat": 25.062925,
-    "lng": 121.546128
+    "lng": 121.546128,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 27.15,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_7216MG": {
     "lat": 25.067546,
-    "lng": 121.524947
+    "lng": 121.524947,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.76,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_4884UU": {
     "lat": 25.064126,
-    "lng": 121.534822
+    "lng": 121.534822,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.03,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_3090KT": {
     "lat": 24.988752701746,
-    "lng": 121.58753758586
+    "lng": 121.58753758586,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.73,
+    "floor": "1/9樓",
+    "siteUniPrice": null
   },
   "sy_3078TM": {
     "lat": 25.058575,
-    "lng": 121.561111
+    "lng": 121.561111,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 38.11,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_1764ZZ": {
     "lat": 25.023781,
-    "lng": 121.523945
+    "lng": 121.523945,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 7.85,
+    "mainPing": 17.9,
+    "floor": "3-4/8樓",
+    "siteUniPrice": null
   },
   "sy_4262GR": {
     "lat": 25.059795,
-    "lng": 121.541
+    "lng": 121.541,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：350萬)",
+    "carPriceWan": 350.0,
+    "carPing": 9.74,
+    "mainPing": 41.46,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_1553QN": {
     "lat": 24.987653,
-    "lng": 121.586702
+    "lng": 121.586702,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 4.99,
+    "mainPing": 28.26,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_2503FF": {
     "lat": 24.988043,
-    "lng": 121.582539
+    "lng": 121.582539,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": 10.21,
+    "mainPing": 40.42,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_2819DL": {
     "lat": 25.034147,
-    "lng": 121.507182
+    "lng": 121.507182,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.98,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_7399LQ": {
     "lat": 25.05001,
-    "lng": 121.5665
+    "lng": 121.5665,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.06,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_6923VL": {
     "lat": 25.065646,
-    "lng": 121.538048
+    "lng": 121.538048,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.67,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_6018YW": {
     "lat": 24.993939,
-    "lng": 121.57105
+    "lng": 121.57105,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.89,
+    "mainPing": 17.24,
+    "floor": "8/10樓",
+    "siteUniPrice": null
   },
   "sy_7428GC": {
     "lat": 25.005382,
-    "lng": 121.549031
+    "lng": 121.549031,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.94,
+    "mainPing": 22.56,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_1579RK": {
     "lat": 25.064874,
-    "lng": 121.523
+    "lng": 121.523,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 38.58,
+    "floor": "6/9樓",
+    "siteUniPrice": null
   },
   "sy_4305YC": {
     "lat": 25.007323,
-    "lng": 121.550658
+    "lng": 121.550658,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：220萬)",
+    "carPriceWan": 220.0,
+    "carPing": 12.09,
+    "mainPing": 26.43,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_7024JP": {
     "lat": 25.001635,
-    "lng": 121.571428
+    "lng": 121.571428,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 19.46,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_9602WJ": {
     "lat": 25.050774,
-    "lng": 121.568285
+    "lng": 121.568285,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.63,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_6940VD": {
     "lat": 24.999195,
-    "lng": 121.574634
+    "lng": 121.574634,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.54,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_1656PP": {
     "lat": 24.987537,
-    "lng": 121.553599
+    "lng": 121.553599,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 6.05,
+    "mainPing": 20.63,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_5449DB": {
     "lat": 24.990628,
-    "lng": 121.560472
+    "lng": 121.560472,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：150萬)",
+    "carPriceWan": 150.0,
+    "carPing": 7.51,
+    "mainPing": 43.53,
+    "floor": "7/10樓",
+    "siteUniPrice": null
   },
   "sy_3971JK": {
     "lat": 25.045446,
-    "lng": 121.535176
+    "lng": 121.535176,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.35,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_1475XQ": {
     "lat": 24.999466,
-    "lng": 121.572614
+    "lng": 121.572614,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.62,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_4544ZW": {
     "lat": 24.989352,
-    "lng": 121.565956
+    "lng": 121.565956,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個塔式車位(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 7.94,
+    "mainPing": 17.97,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_2648RX": {
     "lat": 25.055824,
-    "lng": 121.526231
+    "lng": 121.526231,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.5,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_52472Z": {
     "lat": 25.024362,
-    "lng": 121.518771
+    "lng": 121.518771,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 27.25,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_1421MK": {
     "lat": 25.060627,
-    "lng": 121.540507
+    "lng": 121.540507,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 39.62,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_3105GZ": {
     "lat": 25.001632,
-    "lng": 121.554554
+    "lng": 121.554554,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.39,
+    "mainPing": 35.1,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_2128WT": {
     "lat": 24.987492,
-    "lng": 121.584267
+    "lng": 121.584267,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.18,
+    "mainPing": 26.79,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_9175ZK": {
     "lat": 25.050512,
-    "lng": 121.560283
+    "lng": 121.560283,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.3,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_0284VL": {
     "lat": 24.991834,
-    "lng": 121.569325
+    "lng": 121.569325,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：150萬)",
+    "carPriceWan": 150.0,
+    "carPing": null,
+    "mainPing": 22.3,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_4943MF": {
     "lat": 25.059958,
-    "lng": 121.546317
+    "lng": 121.546317,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.97,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_8842XJ": {
     "lat": 25.005586,
-    "lng": 121.542631
+    "lng": 121.542631,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個升降平面(車位總價：500萬)",
+    "carPriceWan": 500.0,
+    "carPing": 15.39,
+    "mainPing": 19.05,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_3416XV": {
     "lat": 25.005586,
-    "lng": 121.542631
+    "lng": 121.542631,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：230萬)",
+    "carPriceWan": 230.0,
+    "carPing": 7.7,
+    "mainPing": 15.57,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_2841KR": {
     "lat": 25.007353,
-    "lng": 121.55074
+    "lng": 121.55074,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.35,
+    "mainPing": 26.43,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_7134KU": {
     "lat": 24.984942,
-    "lng": 121.546453
+    "lng": 121.546453,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": 2.27,
+    "mainPing": 22.86,
+    "floor": "4/6樓",
+    "siteUniPrice": null
   },
   "sy_6440KY": {
     "lat": 25.047706,
-    "lng": 121.528533
+    "lng": 121.528533,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.89,
+    "floor": "5/6樓",
+    "siteUniPrice": null
   },
   "sy_8742SD": {
     "lat": 25.085984,
-    "lng": 121.554661
+    "lng": 121.554661,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": 2.9,
+    "mainPing": 16.23,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_6459DL": {
     "lat": 25.057452,
-    "lng": 121.526802
+    "lng": 121.526802,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：230萬)",
+    "carPriceWan": 230.0,
+    "carPing": 9.56,
+    "mainPing": 17.87,
+    "floor": "3/10樓",
+    "siteUniPrice": null
   },
   "sy_4943TJ": {
     "lat": 25.000879,
-    "lng": 121.573593
+    "lng": 121.573593,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：280萬)",
+    "carPriceWan": 280.0,
+    "carPing": 11.72,
+    "mainPing": 29.54,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_6272CD": {
     "lat": 25.078125,
-    "lng": 121.545585
+    "lng": 121.545585,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.68,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_7001JK": {
     "lat": 25.058093,
-    "lng": 121.551806
+    "lng": 121.551806,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.36,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_3777MD": {
     "lat": 25.059698,
-    "lng": 121.567676
+    "lng": 121.567676,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 18.41,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_8738AL": {
     "lat": 25.050509,
-    "lng": 121.560456
+    "lng": 121.560456,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.3,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_7396SP": {
     "lat": 25.049254,
-    "lng": 121.526627
+    "lng": 121.526627,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 12.95,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_1414QJ": {
     "lat": 25.000454,
-    "lng": 121.545918
+    "lng": 121.545918,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.44,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_3851WS": {
     "lat": 24.99772,
-    "lng": 121.540476
+    "lng": 121.540476,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.06,
+    "floor": "6/10樓",
+    "siteUniPrice": null
   },
   "sy_0095ZZ": {
     "lat": 24.989334,
-    "lng": 121.565501
+    "lng": 121.565501,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：140萬)",
+    "carPriceWan": 140.0,
+    "carPing": 2.55,
+    "mainPing": 14.55,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_9664NW": {
     "lat": 25.059754,
-    "lng": 121.540612
+    "lng": 121.540612,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.42,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_3095FK": {
     "lat": 25.004676,
-    "lng": 121.535387
+    "lng": 121.535387,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.65,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_7897HZ": {
     "lat": 24.997495,
-    "lng": 121.546653
+    "lng": 121.546653,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.81,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_9622GC": {
     "lat": 25.048013,
-    "lng": 121.534819
+    "lng": 121.534819,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 6.5,
+    "mainPing": 13.95,
+    "floor": "3/9樓",
+    "siteUniPrice": null
   },
   "sy_9020JZ": {
     "lat": 24.980868,
-    "lng": 121.559055
+    "lng": 121.559055,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.59,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_0779KF": {
     "lat": 25.083793,
-    "lng": 121.549746
+    "lng": 121.549746,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.43,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_7186NT": {
     "lat": 25.05002,
-    "lng": 121.525935
+    "lng": 121.525935,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 14.02,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_1743YC": {
     "lat": 25.046201,
-    "lng": 121.558986
+    "lng": 121.558986,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 27.31,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_9560HS": {
     "lat": 25.00943,
-    "lng": 121.560334
+    "lng": 121.560334,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": 1.37,
+    "mainPing": 14.66,
+    "floor": "5/8樓",
+    "siteUniPrice": null
   },
   "sy_5869KT": {
     "lat": 25.061707,
-    "lng": 121.53433
+    "lng": 121.53433,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.37,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_3708JW": {
     "lat": 25.001276,
-    "lng": 121.536768
+    "lng": 121.536768,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.7,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_2000PY": {
     "lat": 25.048013,
-    "lng": 121.534819
+    "lng": 121.534819,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.95,
+    "floor": "3/9樓",
+    "siteUniPrice": null
   },
   "sy_1796AP": {
     "lat": 25.07795,
@@ -333,958 +989,4046 @@
   },
   "sy_9587SX": {
     "lat": 25.054463,
-    "lng": 121.534716
+    "lng": 121.534716,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.64,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_2871BU": {
     "lat": 25.08357,
-    "lng": 121.538694
+    "lng": 121.538694,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.81,
+    "floor": "5/8樓",
+    "siteUniPrice": null
   },
   "sy_4707WV": {
     "lat": 25.083929,
-    "lng": 121.5384
+    "lng": 121.5384,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.48,
+    "floor": "4/9樓",
+    "siteUniPrice": null
   },
   "sy_4158JT": {
     "lat": 25.021632,
-    "lng": 121.517472
+    "lng": 121.517472,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.74,
+    "floor": "4/10樓",
+    "siteUniPrice": null
   },
   "sy_3647BM": {
     "lat": 25.047252,
-    "lng": 121.550327
+    "lng": 121.550327,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 52.76,
+    "floor": "-1/7樓",
+    "siteUniPrice": null
   },
   "sy_3154KM": {
     "lat": 25.045853,
-    "lng": 121.552913
+    "lng": 121.552913,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.44,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_7173VS": {
     "lat": 24.984231,
-    "lng": 121.561646
+    "lng": 121.561646,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.52,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_8835ZD": {
     "lat": 25.067011,
-    "lng": 121.532557
+    "lng": 121.532557,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 56.14,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_2048UG": {
     "lat": 24.986716,
-    "lng": 121.586771
+    "lng": 121.586771,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 40.28,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_6925AF": {
     "lat": 25.049081,
-    "lng": 121.559679
+    "lng": 121.559679,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.44,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_9908BX": {
     "lat": 25.027047,
-    "lng": 121.51382
+    "lng": 121.51382,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.89,
+    "floor": "4/6樓",
+    "siteUniPrice": null
   },
   "sy_4087AF": {
     "lat": 25.063734,
-    "lng": 121.548238
+    "lng": 121.548238,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 39.1,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_3607HB": {
     "lat": 25.005561,
-    "lng": 121.547152
+    "lng": 121.547152,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 10.56,
+    "mainPing": 16.47,
+    "floor": "6/9樓",
+    "siteUniPrice": null
   },
   "sy_9647GR": {
     "lat": 25.064416,
-    "lng": 121.546859
+    "lng": 121.546859,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.59,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_3631XG": {
     "lat": 24.9857,
-    "lng": 121.584356
+    "lng": 121.584356,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.19,
+    "mainPing": 35.99,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_2551MW": {
     "lat": 25.065076,
-    "lng": 121.546004
+    "lng": 121.546004,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.53,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_6417GC": {
     "lat": 24.997848,
-    "lng": 121.553105
+    "lng": 121.553105,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 26.69,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_1501KJ": {
     "lat": 25.050995,
-    "lng": 121.568614
+    "lng": 121.568614,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 6.53,
+    "mainPing": 30.68,
+    "floor": "4/10樓",
+    "siteUniPrice": null
   },
   "sy_2435HU": {
     "lat": 25.05516,
-    "lng": 121.540287
+    "lng": 121.540287,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.23,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_8346PB": {
     "lat": 24.994274,
-    "lng": 121.570956
+    "lng": 121.570956,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.29,
+    "mainPing": 17.25,
+    "floor": "2/10樓",
+    "siteUniPrice": null
   },
   "sy_2858CY": {
     "lat": 25.066103,
-    "lng": 121.538093
+    "lng": 121.538093,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 41.24,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_9553HH": {
     "lat": 25.002735,
-    "lng": 121.554119
+    "lng": 121.554119,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個坡道機械(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": null,
+    "mainPing": 28.78,
+    "floor": "4/9樓",
+    "siteUniPrice": null
   },
   "sy_0385YX": {
     "lat": 25.053775,
-    "lng": 121.563565
+    "lng": 121.563565,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.31,
+    "floor": "6/8樓",
+    "siteUniPrice": null
   },
   "sy_8019JB": {
     "lat": 24.990382,
-    "lng": 121.540915
+    "lng": 121.540915,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個升降平面(車位總價：400萬)",
+    "carPriceWan": 400.0,
+    "carPing": 26.03,
+    "mainPing": 29.07,
+    "floor": "9/10樓",
+    "siteUniPrice": null
   },
   "sy_1562VH": {
     "lat": 25.028424,
-    "lng": 121.512027
+    "lng": 121.512027,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 4.63,
+    "mainPing": 16.42,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_3948QG": {
     "lat": 25.079567,
-    "lng": 121.55698
+    "lng": 121.55698,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.93,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_8564MM": {
     "lat": 25.027866,
-    "lng": 121.513594
+    "lng": 121.513594,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.39,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_5310GK": {
     "lat": 25.00646,
-    "lng": 121.549223
+    "lng": 121.549223,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.25,
+    "mainPing": 14.69,
+    "floor": "8/8樓",
+    "siteUniPrice": null
   },
   "sy_4169AG": {
     "lat": 25.049636,
-    "lng": 121.528035
+    "lng": 121.528035,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 21.48,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_0473GS": {
     "lat": 25.049211,
-    "lng": 121.526983
+    "lng": 121.526983,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.67,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_0896AV": {
     "lat": 25.030988,
-    "lng": 121.51603
+    "lng": 121.51603,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.63,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_1061ST": {
     "lat": 25.05245,
-    "lng": 121.568989
+    "lng": 121.568989,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.35,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_9857PF": {
     "lat": 24.998374,
-    "lng": 121.552178
+    "lng": 121.552178,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員",
+    "carPriceWan": null,
+    "carPing": 1.87,
+    "mainPing": 27.32,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_6311YK": {
     "lat": 25.005382,
-    "lng": 121.549031
+    "lng": 121.549031,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.94,
+    "mainPing": 22.56,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_4912FR": {
     "lat": 25.067146,
-    "lng": 121.526481
+    "lng": 121.526481,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 11.94,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_7156UD": {
     "lat": 25.064986,
-    "lng": 121.527056
+    "lng": 121.527056,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.56,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_9123CX": {
     "lat": 25.054773,
-    "lng": 121.565008
+    "lng": 121.565008,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 27.37,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_0461RH": {
     "lat": 25.057258,
-    "lng": 121.529223
+    "lng": 121.529223,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.13,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_7252YR": {
     "lat": 25.067163,
-    "lng": 121.527396
+    "lng": 121.527396,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 18.52,
+    "floor": "5/8樓",
+    "siteUniPrice": null
   },
   "sy_1227NR": {
     "lat": 25.063675,
-    "lng": 121.534916
+    "lng": 121.534916,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.98,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_5235JG": {
     "lat": 25.054988513865,
-    "lng": 121.56197723714
+    "lng": 121.56197723714,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.03,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_2812KD": {
     "lat": 25.061171,
-    "lng": 121.526418
+    "lng": 121.526418,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.33,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_9849WZ": {
     "lat": 25.06134,
-    "lng": 121.538118
+    "lng": 121.538118,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.34,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_9927HN": {
     "lat": 25.065766,
-    "lng": 121.537127
+    "lng": 121.537127,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.57,
+    "floor": "7/8樓",
+    "siteUniPrice": null
   },
   "sy_3318ZK": {
     "lat": 25.002395,
-    "lng": 121.550301
+    "lng": 121.550301,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：270萬)",
+    "carPriceWan": 270.0,
+    "carPing": 8.74,
+    "mainPing": 15.87,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_6805KR": {
     "lat": 25.055907,
-    "lng": 121.523621
+    "lng": 121.523621,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.78,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_5036VD": {
     "lat": 25.055312,
-    "lng": 121.564222
+    "lng": 121.564222,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.91,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_0200BV": {
     "lat": 25.05936,
-    "lng": 121.568042
+    "lng": 121.568042,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.82,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_3205NJ": {
     "lat": 25.061171,
-    "lng": 121.526418
+    "lng": 121.526418,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 12.57,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_0082FC": {
     "lat": 25.067954,
-    "lng": 121.532741
+    "lng": 121.532741,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 12.9,
+    "floor": "3/6樓",
+    "siteUniPrice": null
   },
   "sy_0799HR": {
     "lat": 25.063924,
-    "lng": 121.534561
+    "lng": 121.534561,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.81,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_1692VX": {
     "lat": 25.067596,
-    "lng": 121.523717
+    "lng": 121.523717,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 19.51,
+    "floor": "6/8樓",
+    "siteUniPrice": null
   },
   "sy_1939VX": {
     "lat": 25.00251,
-    "lng": 121.553377
+    "lng": 121.553377,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.38,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_1913VJ": {
     "lat": 24.985081,
-    "lng": 121.548013
+    "lng": 121.548013,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.82,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_6026CN": {
     "lat": 24.982512,
-    "lng": 121.555143
+    "lng": 121.555143,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.82,
+    "floor": "6/6樓",
+    "siteUniPrice": null
   },
   "sy_4758FM": {
     "lat": 25.001007,
-    "lng": 121.545123
+    "lng": 121.545123,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械、1個其他，詳情請洽經紀人員(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 12.85,
+    "mainPing": 19.32,
+    "floor": "4/6樓",
+    "siteUniPrice": null
   },
   "sy_6680VH": {
     "lat": 25.006515,
-    "lng": 121.549352
+    "lng": 121.549352,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.04,
+    "floor": "7/8樓",
+    "siteUniPrice": null
   },
   "sy_6502XP": {
     "lat": 25.02122,
-    "lng": 121.521356
+    "lng": 121.521356,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": null,
+    "mainPing": 16.44,
+    "floor": "1/9樓",
+    "siteUniPrice": null
   },
   "sy_9319VS": {
     "lat": 25.066275987563,
-    "lng": 121.53350692566
+    "lng": 121.53350692566,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.76,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_6999LQ": {
     "lat": 25.047324,
-    "lng": 121.528716
+    "lng": 121.528716,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 9.93,
+    "mainPing": 16.52,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_2330QB": {
     "lat": 24.979707,
-    "lng": 121.555897
+    "lng": 121.555897,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": null,
+    "mainPing": 22.09,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_3375QP": {
     "lat": 25.022493,
-    "lng": 121.521019
+    "lng": 121.521019,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.49,
+    "floor": "5/10樓",
+    "siteUniPrice": null
   },
   "sy_4786YS": {
     "lat": 25.065348,
-    "lng": 121.530958
+    "lng": 121.530958,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 27.71,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_2303HG": {
     "lat": 24.982797,
-    "lng": 121.569515
+    "lng": 121.569515,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 22.45,
+    "floor": "6/6樓",
+    "siteUniPrice": null
   },
   "sy_7158DC": {
     "lat": 25.004125,
-    "lng": 121.556299
+    "lng": 121.556299,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面、1個坡道機械(車位總價：480萬)",
+    "carPriceWan": 480.0,
+    "carPing": 15.08,
+    "mainPing": 17.26,
+    "floor": "4/9樓",
+    "siteUniPrice": null
   },
   "sy_9457AS": {
     "lat": 24.982778,
-    "lng": 121.56946
+    "lng": 121.56946,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 22.45,
+    "floor": "6/6樓",
+    "siteUniPrice": null
   },
   "sy_3650YF": {
     "lat": 25.057068,
-    "lng": 121.531525
+    "lng": 121.531525,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.73,
+    "floor": "4/6樓",
+    "siteUniPrice": null
   },
   "sy_2787RW": {
     "lat": 24.988482,
-    "lng": 121.549559
+    "lng": 121.549559,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 5.0,
+    "mainPing": 14.73,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_2181VC": {
     "lat": 25.063566,
-    "lng": 121.520115
+    "lng": 121.520115,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 21.26,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_5086SL": {
     "lat": 25.078713,
-    "lng": 121.544971
+    "lng": 121.544971,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.26,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_9880MU": {
     "lat": 25.003601,
-    "lng": 121.545826
+    "lng": 121.545826,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 3.94,
+    "mainPing": 23.94,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_2336SG": {
     "lat": 25.051173,
-    "lng": 121.529335
+    "lng": 121.529335,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 9.24,
+    "mainPing": 17.62,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_3749HW": {
     "lat": 25.047319,
-    "lng": 121.554086
+    "lng": 121.554086,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.95,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_2686FR": {
     "lat": 25.085975,
-    "lng": 121.554709
+    "lng": 121.554709,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 2.9,
+    "mainPing": 17.81,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_3122DY": {
     "lat": 25.066628,
-    "lng": 121.524027
+    "lng": 121.524027,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 9.87,
+    "floor": "3/10樓",
+    "siteUniPrice": null
   },
   "sy_8532DU": {
     "lat": 24.996943,
-    "lng": 121.561487
+    "lng": 121.561487,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 4.08,
+    "mainPing": 16.92,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_2046PJ": {
     "lat": 25.049685,
-    "lng": 121.526583
+    "lng": 121.526583,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.98,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_8389CJ": {
     "lat": 25.059417,
-    "lng": 121.523715
+    "lng": 121.523715,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": null,
+    "mainPing": 24.61,
+    "floor": "6/9樓",
+    "siteUniPrice": null
   },
   "sy_1292VL": {
     "lat": 25.036417,
-    "lng": 121.507441
+    "lng": 121.507441,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個塔式車位(車位總價：360萬)",
+    "carPriceWan": 360.0,
+    "carPing": 5.7,
+    "mainPing": 15.26,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_0410PF": {
     "lat": 25.017341,
-    "lng": 121.530235
+    "lng": 121.530235,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 5.41,
+    "mainPing": 13.85,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_4466NR": {
     "lat": 25.064795,
-    "lng": 121.534921
+    "lng": 121.534921,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.39,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_8228CU": {
     "lat": 24.991851,
-    "lng": 121.568648
+    "lng": 121.568648,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：280萬)",
+    "carPriceWan": 280.0,
+    "carPing": 9.45,
+    "mainPing": 25.7,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_3507AV": {
     "lat": 25.036417,
-    "lng": 121.507441
+    "lng": 121.507441,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 2.85,
+    "mainPing": 16.2,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_7478WU": {
     "lat": 24.99545,
-    "lng": 121.541627
+    "lng": 121.541627,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.63,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_4604SR": {
     "lat": 25.055779,
-    "lng": 121.526058
+    "lng": 121.526058,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 4.4,
+    "mainPing": 15.89,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_9107SW": {
     "lat": 25.03876,
-    "lng": 121.525889
+    "lng": 121.525889,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 14.94,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_1084JF": {
     "lat": 25.050459092389,
-    "lng": 121.56712663561
+    "lng": 121.56712663561,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.57,
+    "floor": "5/6樓",
+    "siteUniPrice": null
   },
   "sy_8556KW": {
     "lat": 25.001103,
-    "lng": 121.537305
+    "lng": 121.537305,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": 1.71,
+    "mainPing": 22.65,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_7429YU": {
     "lat": 25.000308,
-    "lng": 121.56502
+    "lng": 121.56502,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.22,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_1299RR": {
     "lat": 25.05113,
-    "lng": 121.544788
+    "lng": 121.544788,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.45,
+    "floor": "8/10樓",
+    "siteUniPrice": null
   },
   "sy_5675RX": {
     "lat": 25.076936,
-    "lng": 121.62052
+    "lng": 121.62052,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 14.14,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_2081BG": {
     "lat": 25.07441,
-    "lng": 121.585466
+    "lng": 121.585466,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 0.76,
+    "mainPing": 19.83,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_9241CM": {
     "lat": 25.083205,
-    "lng": 121.579672
+    "lng": 121.579672,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 3.57,
+    "mainPing": 16.44,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_5700KF": {
     "lat": 25.089614434556,
-    "lng": 121.59956818493
+    "lng": 121.59956818493,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 9.39,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_9648NY": {
     "lat": 25.075645,
-    "lng": 121.621983
+    "lng": 121.621983,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.68,
+    "mainPing": 23.32,
+    "floor": "1/5樓",
+    "siteUniPrice": null
   },
   "sy_8828TQ": {
     "lat": 25.075994,
-    "lng": 121.621142
+    "lng": 121.621142,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.45,
+    "mainPing": 24.43,
+    "floor": "1/5樓",
+    "siteUniPrice": null
   },
   "sy_4526WH": {
     "lat": 25.077634,
-    "lng": 121.615973
+    "lng": 121.615973,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.29,
+    "mainPing": 35.12,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_1246CP": {
     "lat": 25.056222,
-    "lng": 121.577898
+    "lng": 121.577898,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.2,
+    "floor": "5/9樓",
+    "siteUniPrice": null
   },
   "sy_1941DG": {
     "lat": 25.075669,
-    "lng": 121.57982
+    "lng": 121.57982,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.81,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_1471MY": {
     "lat": 25.067534,
-    "lng": 121.599097
+    "lng": 121.599097,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.9,
+    "floor": "1/5樓",
+    "siteUniPrice": null
   },
   "sy_4131XV": {
     "lat": 25.088037,
-    "lng": 121.562759
+    "lng": 121.562759,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 9.95,
+    "mainPing": 31.32,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_9720RM": {
     "lat": 25.080368,
-    "lng": 121.59028
+    "lng": 121.59028,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 30.77,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_8679CF": {
     "lat": 25.082018,
-    "lng": 121.58086
+    "lng": 121.58086,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.67,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_6743WD": {
     "lat": 25.077338,
-    "lng": 121.616811
+    "lng": 121.616811,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.78,
+    "mainPing": 34.39,
+    "floor": "8/10樓",
+    "siteUniPrice": null
   },
   "sy_0759NQ": {
     "lat": 25.071071,
-    "lng": 121.619057
+    "lng": 121.619057,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 18.43,
+    "floor": "7/8樓",
+    "siteUniPrice": null
   },
   "sy_2443VG": {
     "lat": 25.055689,
-    "lng": 121.576333
+    "lng": 121.576333,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.2,
+    "floor": "1/8樓",
+    "siteUniPrice": null
   },
   "sy_5785HV": {
     "lat": 25.077338,
-    "lng": 121.616811
+    "lng": 121.616811,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.78,
+    "mainPing": 31.37,
+    "floor": "4/10樓",
+    "siteUniPrice": null
   },
   "sy_0272NB": {
     "lat": 25.074935186634,
-    "lng": 121.62241842824
+    "lng": 121.62241842824,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：220萬)",
+    "carPriceWan": 220.0,
+    "carPing": 9.6,
+    "mainPing": 39.58,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_6377AG": {
     "lat": 25.08235,
-    "lng": 121.591621
+    "lng": 121.591621,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.09,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_7243YF": {
     "lat": 25.071203,
-    "lng": 121.616499
+    "lng": 121.616499,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：220萬)",
+    "carPriceWan": 220.0,
+    "carPing": 9.42,
+    "mainPing": 28.33,
+    "floor": "1/6樓",
+    "siteUniPrice": null
   },
   "sy_9428JJ": {
     "lat": 25.056032,
-    "lng": 121.577849
+    "lng": 121.577849,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.2,
+    "floor": "1/9樓",
+    "siteUniPrice": null
   },
   "sy_18637Z": {
     "lat": 25.073293990024,
-    "lng": 121.61916711237
+    "lng": 121.61916711237,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：130萬)",
+    "carPriceWan": 130.0,
+    "carPing": null,
+    "mainPing": 26.92,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_0375VH": {
     "lat": 25.077228,
-    "lng": 121.612386
+    "lng": 121.612386,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.17,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_3958VD": {
     "lat": 25.091488,
-    "lng": 121.559856
+    "lng": 121.559856,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 7.53,
+    "mainPing": 19.37,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_3115YZ": {
     "lat": 25.055916,
-    "lng": 121.575028
+    "lng": 121.575028,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.96,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_3965RR": {
     "lat": 25.078441,
-    "lng": 121.578948
+    "lng": 121.578948,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.4,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_9530TV": {
     "lat": 25.056428,
-    "lng": 121.575864
+    "lng": 121.575864,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.56,
+    "floor": "4/9樓",
+    "siteUniPrice": null
   },
   "sy_7592VH": {
     "lat": 25.055615,
-    "lng": 121.581475
+    "lng": 121.581475,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個升降機械(車位總價：280萬)",
+    "carPriceWan": 280.0,
+    "carPing": 9.06,
+    "mainPing": 13.05,
+    "floor": "B1-1/6樓",
+    "siteUniPrice": null
   },
   "sy_8772BN": {
     "lat": 25.089157,
-    "lng": 121.562594
+    "lng": 121.562594,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 2.0,
+    "mainPing": 16.04,
+    "floor": "7/9樓",
+    "siteUniPrice": null
   },
   "sy_7092FS": {
     "lat": 25.088341,
-    "lng": 121.56064
+    "lng": 121.56064,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": null,
+    "mainPing": 31.01,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_2007QC": {
     "lat": 25.070995,
-    "lng": 121.615967
+    "lng": 121.615967,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 11.58,
+    "mainPing": 42.96,
+    "floor": "2-3/9樓",
+    "siteUniPrice": null
   },
   "sy_7861CV": {
     "lat": 25.067039,
-    "lng": 121.591198
+    "lng": 121.591198,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": null,
+    "mainPing": 11.75,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_4376SJ": {
     "lat": 25.075264,
-    "lng": 121.58597
+    "lng": 121.58597,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：150萬)",
+    "carPriceWan": 150.0,
+    "carPing": 0.76,
+    "mainPing": 12.2,
+    "floor": "3/3樓",
+    "siteUniPrice": null
   },
   "sy_4422HC": {
     "lat": 25.083514,
-    "lng": 121.573804
+    "lng": 121.573804,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 8.32,
+    "mainPing": 15.44,
+    "floor": "6/10樓",
+    "siteUniPrice": null
   },
   "sy_6204PZ": {
     "lat": 25.075883,
-    "lng": 121.62115
+    "lng": 121.62115,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 11.45,
+    "mainPing": 19.59,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_6367GT": {
     "lat": 25.075427,
-    "lng": 121.614009
+    "lng": 121.614009,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": null,
+    "mainPing": 20.86,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_6733NL": {
     "lat": 25.055627,
-    "lng": 121.575609
+    "lng": 121.575609,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.36,
+    "floor": "8/8樓",
+    "siteUniPrice": null
   },
   "sy_3595NN": {
     "lat": 25.077029,
-    "lng": 121.578104
+    "lng": 121.578104,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": null,
+    "mainPing": 17.38,
+    "floor": "5/8樓",
+    "siteUniPrice": null
   },
   "sy_9519BY": {
     "lat": 25.086729,
-    "lng": 121.563174
+    "lng": 121.563174,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": null,
+    "mainPing": 15.98,
+    "floor": "4/8樓",
+    "siteUniPrice": null
   },
   "sy_6247ZM": {
     "lat": 25.055264,
-    "lng": 121.576342
+    "lng": 121.576342,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.72,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_4294CH": {
     "lat": 25.079298,
-    "lng": 121.589008
+    "lng": 121.589008,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 5.43,
+    "mainPing": 20.28,
+    "floor": "9/10樓",
+    "siteUniPrice": null
   },
   "sy_7594GF": {
     "lat": 25.076743,
-    "lng": 121.612864
+    "lng": 121.612864,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.67,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_3407DB": {
     "lat": 25.055615,
-    "lng": 121.581475
+    "lng": 121.581475,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.05,
+    "floor": "B1-1/6樓",
+    "siteUniPrice": null
   },
   "sy_6295JS": {
     "lat": 25.079298,
-    "lng": 121.589008
+    "lng": 121.589008,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 5.43,
+    "mainPing": 20.28,
+    "floor": "9/10樓",
+    "siteUniPrice": null
   },
   "sy_3256GP": {
     "lat": 25.07927,
-    "lng": 121.597247
+    "lng": 121.597247,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 13.78,
+    "floor": "2/9樓",
+    "siteUniPrice": null
   },
   "sy_1012JR": {
     "lat": 25.056667,
-    "lng": 121.576674
+    "lng": 121.576674,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.56,
+    "floor": "9/10樓",
+    "siteUniPrice": null
   },
   "sy_7247NL": {
     "lat": 25.090903,
-    "lng": 121.560249
+    "lng": 121.560249,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 15.45,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_9683RL": {
     "lat": 25.074368,
-    "lng": 121.585696
+    "lng": 121.585696,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 0.76,
+    "mainPing": 19.46,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_3302HT": {
     "lat": 25.077075,
-    "lng": 121.611367
+    "lng": 121.611367,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.28,
+    "mainPing": 24.77,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_0811NP": {
     "lat": 25.037773,
-    "lng": 121.621264
+    "lng": 121.621264,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 5.21,
+    "mainPing": 17.95,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_6561GH": {
     "lat": 25.055336,
-    "lng": 121.576097
+    "lng": 121.576097,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.45,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_21625M": {
     "lat": 25.055205493484,
-    "lng": 121.59522023148
+    "lng": 121.59522023148,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：190萬)",
+    "carPriceWan": 190.0,
+    "carPing": null,
+    "mainPing": 13.63,
+    "floor": "2/9樓",
+    "siteUniPrice": null
   },
   "sy_1560CF": {
     "lat": 25.079891,
-    "lng": 121.577602
+    "lng": 121.577602,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.31,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_4231SP": {
     "lat": 25.056988,
-    "lng": 121.599138
+    "lng": 121.599138,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.29,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_2745XU": {
     "lat": 25.076502,
-    "lng": 121.622666
+    "lng": 121.622666,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 10.05,
+    "mainPing": 34.09,
+    "floor": "8/8樓",
+    "siteUniPrice": null
   },
   "sy_5292LX": {
     "lat": 25.061335,
-    "lng": 121.611831
+    "lng": 121.611831,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 5.5,
+    "mainPing": 17.76,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_1490LS": {
     "lat": 25.043834,
-    "lng": 121.583006
+    "lng": 121.583006,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.94,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_60778W": {
     "lat": 25.055205493484,
-    "lng": 121.59522023148
+    "lng": 121.59522023148,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員(車位總價：190萬)",
+    "carPriceWan": 190.0,
+    "carPing": null,
+    "mainPing": 13.38,
+    "floor": "8/9樓",
+    "siteUniPrice": null
   },
   "sy_5147NM": {
     "lat": 25.054296,
-    "lng": 121.601316
+    "lng": 121.601316,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 6.96,
+    "mainPing": 18.43,
+    "floor": "8/9樓",
+    "siteUniPrice": null
   },
   "sy_4634SU": {
     "lat": 25.037773,
-    "lng": 121.621264
+    "lng": 121.621264,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 5.21,
+    "mainPing": 22.96,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_9154YM": {
     "lat": 25.046593,
-    "lng": 121.5848
+    "lng": 121.5848,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.15,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_2284LN": {
     "lat": 25.046443,
-    "lng": 121.588552
+    "lng": 121.588552,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械",
+    "carPriceWan": null,
+    "carPing": 8.1,
+    "mainPing": 19.3,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_8494SB": {
     "lat": 25.04615,
-    "lng": 121.593504
+    "lng": 121.593504,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 9.78,
+    "mainPing": 16.93,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_9795WT": {
     "lat": 25.062124,
-    "lng": 121.61657
+    "lng": 121.61657,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 10.09,
+    "mainPing": 16.68,
+    "floor": "9/10樓",
+    "siteUniPrice": null
   },
   "sy_0773UP": {
     "lat": 25.046275,
-    "lng": 121.585593
+    "lng": 121.585593,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.28,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_9551TP": {
     "lat": 25.058211,
-    "lng": 121.596984
+    "lng": 121.596984,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：150萬)",
+    "carPriceWan": 150.0,
+    "carPing": 4.05,
+    "mainPing": 20.89,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_1987HB": {
     "lat": 25.05602,
-    "lng": 121.620223
+    "lng": 121.620223,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.59,
+    "floor": "7/10樓",
+    "siteUniPrice": null
   },
   "sy_6782HS": {
     "lat": 25.041543,
-    "lng": 121.619763
+    "lng": 121.619763,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "2個坡道機械(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 17.02,
+    "mainPing": 55.13,
+    "floor": "7-8/8樓",
+    "siteUniPrice": null
   },
   "sy_9819CG": {
     "lat": 25.061706,
-    "lng": 121.61255
+    "lng": 121.61255,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：330萬)",
+    "carPriceWan": 330.0,
+    "carPing": 15.5,
+    "mainPing": 16.74,
+    "floor": "4/9樓",
+    "siteUniPrice": null
   },
   "sy_2219PQ": {
     "lat": 25.036314,
-    "lng": 121.616248
+    "lng": 121.616248,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.4,
+    "floor": "6/9樓",
+    "siteUniPrice": null
   },
   "sy_3039NQ": {
     "lat": 25.051523,
-    "lng": 121.616362
+    "lng": 121.616362,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 3.01,
+    "mainPing": 25.72,
+    "floor": "2/10樓",
+    "siteUniPrice": null
   },
   "sy_0564LP": {
     "lat": 25.051523,
-    "lng": 121.616362
+    "lng": 121.616362,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.72,
+    "floor": "2/10樓",
+    "siteUniPrice": null
   },
   "sy_0589DM": {
     "lat": 25.054912,
-    "lng": 121.619682
+    "lng": 121.619682,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 15.56,
+    "floor": "7/9樓",
+    "siteUniPrice": null
   },
   "sy_1162TM": {
     "lat": 25.054912,
-    "lng": 121.619682
+    "lng": 121.619682,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位",
+    "carPriceWan": null,
+    "carPing": 4.09,
+    "mainPing": 16.49,
+    "floor": "7/9樓",
+    "siteUniPrice": null
   },
   "sy_9509AT": {
     "lat": 25.038164,
-    "lng": 121.623538
+    "lng": 121.623538,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.86,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_9794KR": {
     "lat": 25.043889,
-    "lng": 121.583044
+    "lng": 121.583044,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 38.47,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_0680RC": {
     "lat": 25.09841,
-    "lng": 121.524776
+    "lng": 121.524776,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 14.21,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_6086TF": {
     "lat": 25.06146,
-    "lng": 121.611936
+    "lng": 121.611936,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 5.0,
+    "mainPing": 17.76,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_3075ZC": {
     "lat": 25.035623,
-    "lng": 121.616997
+    "lng": 121.616997,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 13.29,
+    "mainPing": 17.05,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_1610UV": {
     "lat": 25.04539,
-    "lng": 121.586398
+    "lng": 121.586398,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 36.54,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_3973BQ": {
     "lat": 25.045985,
-    "lng": 121.585314
+    "lng": 121.585314,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.47,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_6976MG": {
     "lat": 25.128257,
-    "lng": 121.532871
+    "lng": 121.532871,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 9.27,
+    "mainPing": 38.96,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_2329XG": {
     "lat": 25.125817,
-    "lng": 121.535016
+    "lng": 121.535016,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 62.93,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_1765FG": {
     "lat": 25.122212,
-    "lng": 121.526528
+    "lng": 121.526528,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": null,
+    "mainPing": 44.17,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_3140CU": {
     "lat": 25.122292,
-    "lng": 121.535042
+    "lng": 121.535042,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 5.46,
+    "mainPing": 18.74,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_9925QS": {
     "lat": 25.091214,
-    "lng": 121.515511
+    "lng": 121.515511,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 12.6,
+    "mainPing": 41.43,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_0629VJ": {
     "lat": 25.127189,
-    "lng": 121.532442
+    "lng": 121.532442,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.71,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_6669WF": {
     "lat": 25.114674,
-    "lng": 121.530323
+    "lng": 121.530323,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.47,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_5279AQ": {
     "lat": 25.118777,
-    "lng": 121.527503
+    "lng": 121.527503,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 14.85,
+    "floor": "2/6樓",
+    "siteUniPrice": null
   },
   "sy_5206CP": {
     "lat": 25.122292,
-    "lng": 121.535042
+    "lng": 121.535042,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 5.46,
+    "mainPing": 18.74,
+    "floor": "4/5樓",
+    "siteUniPrice": null
   },
   "sy_57768E": {
     "lat": 25.139226,
-    "lng": 121.549042
+    "lng": 121.549042,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.33,
+    "mainPing": 43.72,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_5986DP": {
     "lat": 25.114674,
-    "lng": 121.530323
+    "lng": 121.530323,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.46,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_7381TR": {
     "lat": 25.114674,
-    "lng": 121.530323
+    "lng": 121.530323,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 15.46,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_0580CY": {
     "lat": 25.127275,
-    "lng": 121.53245
+    "lng": 121.53245,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：350萬)",
+    "carPriceWan": 350.0,
+    "carPing": 4.52,
+    "mainPing": 37.72,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_6379XX": {
     "lat": 25.139417,
-    "lng": 121.549457
+    "lng": 121.549457,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": 12.33,
+    "mainPing": 44.14,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_9447RX": {
     "lat": 25.119873,
-    "lng": 121.532638
+    "lng": 121.532638,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個其他，詳情請洽經紀人員、1個升降機械",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 45.21,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_8496BW": {
     "lat": 25.081593,
-    "lng": 121.512437
+    "lng": 121.512437,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.37,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_5007FB": {
     "lat": 25.12331,
-    "lng": 121.535712
+    "lng": 121.535712,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 52.35,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_4192QU": {
     "lat": 25.11867,
-    "lng": 121.526475
+    "lng": 121.526475,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 22.63,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_5760PX": {
     "lat": 25.114674,
-    "lng": 121.530323
+    "lng": 121.530323,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.46,
+    "floor": "2/5樓",
+    "siteUniPrice": null
   },
   "sy_5494LS": {
     "lat": 25.125588,
-    "lng": 121.535172
+    "lng": 121.535172,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 42.63,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_0793SV": {
     "lat": 25.080594,
-    "lng": 121.518407
+    "lng": 121.518407,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：220萬)",
+    "carPriceWan": 220.0,
+    "carPing": 9.23,
+    "mainPing": 15.11,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_1356UN": {
     "lat": 25.127984,
-    "lng": 121.532692
+    "lng": 121.532692,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 45.5,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_3149VM": {
     "lat": 25.13951,
-    "lng": 121.549595
+    "lng": 121.549595,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.33,
+    "mainPing": 43.72,
+    "floor": "3/5樓",
+    "siteUniPrice": null
   },
   "sy_1917AW": {
     "lat": 25.119311,
-    "lng": 121.532329
+    "lng": 121.532329,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 12.2,
+    "mainPing": 24.64,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   },
   "sy_5833LH": {
     "lat": 25.124877,
-    "lng": 121.53513
+    "lng": 121.53513,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 10.67,
+    "mainPing": 32.58,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_5384JY": {
     "lat": 25.127984,
-    "lng": 121.532692
+    "lng": 121.532692,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 45.5,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_1846JT": {
     "lat": 25.119509,
-    "lng": 121.533403
+    "lng": 121.533403,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.49,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_0953TH": {
     "lat": 25.142355,
-    "lng": 121.549004
+    "lng": 121.549004,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 20.21,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_1605KR": {
     "lat": 25.111927,
-    "lng": 121.528285
+    "lng": 121.528285,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.13,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_3199WX": {
     "lat": 25.111207,
-    "lng": 121.526943
+    "lng": 121.526943,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": null,
+    "mainPing": 23.87,
+    "floor": "3/8樓",
+    "siteUniPrice": null
   },
   "sy_7464RX": {
     "lat": 25.078044,
-    "lng": 121.52264
+    "lng": 121.52264,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 33.47,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_6011XC": {
     "lat": 25.125713,
-    "lng": 121.534575
+    "lng": 121.534575,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 42.39,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_0084PT": {
     "lat": 25.123643,
-    "lng": 121.53523
+    "lng": 121.53523,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 37.62,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_56314K": {
     "lat": 25.125911435266,
-    "lng": 121.53334419642
+    "lng": 121.53334419642,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 45.75,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_4335KV": {
     "lat": 25.139433,
-    "lng": 121.549786
+    "lng": 121.549786,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：250萬)",
+    "carPriceWan": 250.0,
+    "carPing": 12.33,
+    "mainPing": 36.78,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_2277XK": {
     "lat": 25.119733,
-    "lng": 121.526128
+    "lng": 121.526128,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.63,
+    "floor": "5/5樓",
+    "siteUniPrice": null
   },
   "sy_24594K": {
     "lat": 25.136955913868,
-    "lng": 121.54156504594
+    "lng": 121.54156504594,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.62,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_6356FD": {
     "lat": 25.119261,
-    "lng": 121.530547
+    "lng": 121.530547,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.61,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_5752GR": {
     "lat": 25.125192,
-    "lng": 121.534053
+    "lng": 121.534053,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 44.58,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_0078XZ": {
     "lat": 25.058094,
-    "lng": 121.512328
+    "lng": 121.512328,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 22.52,
+    "floor": "2/10樓",
+    "siteUniPrice": null
   },
   "sy_8200VZ": {
     "lat": 25.118846,
-    "lng": 121.531871
+    "lng": 121.531871,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 41.34,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_9975WU": {
     "lat": 25.113413,
-    "lng": 121.537986
+    "lng": 121.537986,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 15.97,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_8592WN": {
     "lat": 25.076032,
-    "lng": 121.51642
+    "lng": 121.51642,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 2.18,
+    "mainPing": 20.9,
+    "floor": "5/10樓",
+    "siteUniPrice": null
   },
   "sy_1534KW": {
     "lat": 25.068833,
-    "lng": 121.509924
+    "lng": 121.509924,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 41.56,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_5058KB": {
     "lat": 25.076824,
-    "lng": 121.510015
+    "lng": 121.510015,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.49,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_0869VL": {
     "lat": 25.076032,
-    "lng": 121.51642
+    "lng": 121.51642,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 2.18,
+    "mainPing": 20.77,
+    "floor": "8/10樓",
+    "siteUniPrice": null
   },
   "sy_4887DT": {
     "lat": 25.119425,
-    "lng": 121.532531
+    "lng": 121.532531,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 28.2,
+    "floor": "6/7樓",
+    "siteUniPrice": null
   },
   "sy_2013AF": {
     "lat": 25.066248,
-    "lng": 121.509382
+    "lng": 121.509382,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 32.59,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_6803UQ": {
     "lat": 25.066413,
-    "lng": 121.511508
+    "lng": 121.511508,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": 13.67,
+    "mainPing": 20.91,
+    "floor": "6/8樓",
+    "siteUniPrice": null
   },
   "sy_2234ZD": {
     "lat": 25.069799,
-    "lng": 121.512187
+    "lng": 121.512187,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 41.09,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_4821YV": {
     "lat": 25.076032,
-    "lng": 121.51642
+    "lng": 121.51642,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 2.18,
+    "mainPing": 20.77,
+    "floor": "6/10樓",
+    "siteUniPrice": null
   },
   "sy_4514SC": {
     "lat": 25.076032,
-    "lng": 121.51642
+    "lng": 121.51642,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 2.18,
+    "mainPing": 20.9,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_7098SU": {
     "lat": 25.069865,
-    "lng": 121.512484
+    "lng": 121.512484,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：280萬)",
+    "carPriceWan": 280.0,
+    "carPing": 9.85,
+    "mainPing": 25.57,
+    "floor": "2/10樓",
+    "siteUniPrice": null
   },
   "sy_6871BX": {
     "lat": 25.058022,
-    "lng": 121.51903
+    "lng": 121.51903,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個塔式車位",
+    "carPriceWan": null,
+    "carPing": 6.8,
+    "mainPing": 13.42,
+    "floor": "5/8樓",
+    "siteUniPrice": null
   },
   "sy_7250FK": {
     "lat": 25.068009,
-    "lng": 121.5167
+    "lng": 121.5167,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 38.3,
+    "floor": "5-6/6樓",
+    "siteUniPrice": null
   },
   "sy_4007ST": {
     "lat": 25.072758,
-    "lng": 121.513595
+    "lng": 121.513595,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 39.4,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_3209GC": {
     "lat": 25.06635,
-    "lng": 121.510896
+    "lng": 121.510896,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.37,
+    "floor": "2/7樓",
+    "siteUniPrice": null
   },
   "sy_5631UV": {
     "lat": 25.058325,
-    "lng": 121.515054
+    "lng": 121.515054,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 24.22,
+    "floor": "2/9樓",
+    "siteUniPrice": null
   },
   "sy_4384QX": {
     "lat": 25.051693,
-    "lng": 121.515673
+    "lng": 121.515673,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 25.75,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   },
   "sy_9646QB": {
     "lat": 25.071899,
-    "lng": 121.51512
+    "lng": 121.51512,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 29.84,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_9915BG": {
     "lat": 25.066222,
-    "lng": 121.509444
+    "lng": 121.509444,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.6,
+    "floor": "7/7樓",
+    "siteUniPrice": null
   },
   "sy_7015HJ": {
     "lat": 25.069533,
-    "lng": 121.512086
+    "lng": 121.512086,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 42.95,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_9157NS": {
     "lat": 25.05964,
-    "lng": 121.514358
+    "lng": 121.514358,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.71,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_8977FZ": {
     "lat": 25.060748,
-    "lng": 121.514132
+    "lng": 121.514132,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.73,
+    "floor": "9/9樓",
+    "siteUniPrice": null
   },
   "sy_4923QG": {
     "lat": 25.074712,
-    "lng": 121.517796
+    "lng": 121.517796,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 17.38,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   },
   "sy_8149DJ": {
     "lat": 25.070733,
-    "lng": 121.519192
+    "lng": 121.519192,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.38,
+    "floor": "5/7樓",
+    "siteUniPrice": null
   },
   "sy_0451JK": {
     "lat": 25.068197,
-    "lng": 121.515798
+    "lng": 121.515798,
+    "detailV2": true,
+    "isParking": true,
+    "parking": "1個升降機械(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 8.04,
+    "mainPing": 35.26,
+    "floor": "4/7樓",
+    "siteUniPrice": null
   },
   "sy_9179YG": {
     "lat": 25.061707,
-    "lng": 121.534423
+    "lng": 121.534423,
+    "detailV2": true,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 35.37,
+    "floor": "4/7樓",
+    "siteUniPrice": null
+  },
+  "yc_6965048": {
+    "detailV2": true,
+    "carPing": 12.51,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7557159": {
+    "detailV2": true,
+    "carPing": 8.93,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6786644": {
+    "detailV2": true,
+    "carPing": 13.3,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 63.47
+  },
+  "yc_7587553": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7593439": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7026250": {
+    "detailV2": true,
+    "carPing": 10.76,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7289283": {
+    "detailV2": true,
+    "carPing": 11.19,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 58.99
+  },
+  "yc_4798152": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7520543": {
+    "detailV2": true,
+    "carPing": 9.42,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 61.67
+  },
+  "yc_7608241": {
+    "detailV2": true,
+    "carPing": 3.33,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7511307": {
+    "detailV2": true,
+    "carPing": 12.13,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 67.98
+  },
+  "yc_6934836": {
+    "detailV2": true,
+    "carPing": 13.78,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 68.72
+  },
+  "yc_2762595": {
+    "detailV2": true,
+    "carPing": 10.03,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6768582": {
+    "detailV2": true,
+    "carPing": 12.25,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 76.63
+  },
+  "yc_6744968": {
+    "detailV2": true,
+    "carPing": 10.77,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7148464": {
+    "detailV2": true,
+    "carPing": 11.73,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 69.95
+  },
+  "yc_5805627": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7502895": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7179304": {
+    "detailV2": true,
+    "carPing": 1.87,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 62.36
+  },
+  "yc_6374858": {
+    "detailV2": true,
+    "carPing": 7.85,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6868223": {
+    "detailV2": true,
+    "carPing": 10.21,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 67.43
+  },
+  "yc_7348053": {
+    "detailV2": true,
+    "carPing": 7.51,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 69.2
+  },
+  "yc_7482631": {
+    "detailV2": true,
+    "carPing": 12.29,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 82.6
+  },
+  "yc_7607525": {
+    "detailV2": true,
+    "carPing": 10.01,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 79.88
+  },
+  "yc_7162006": {
+    "detailV2": true,
+    "carPing": 10.99,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 78.39
+  },
+  "yc_7136465": {
+    "detailV2": true,
+    "carPing": 6.05,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 72.47
+  },
+  "yc_7544170": {
+    "detailV2": true,
+    "carPing": 11.85,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 105.72
+  },
+  "yc_7532029": {
+    "detailV2": true,
+    "carPing": 10.18,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 77.69
+  },
+  "yc_7200221": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6607395": {
+    "detailV2": true,
+    "carPing": 6.35,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7473513": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7519265": {
+    "detailV2": true,
+    "carPing": 13.09,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 99.01
+  },
+  "yc_7547941": {
+    "detailV2": true,
+    "carPing": 7.54,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 127.25
+  },
+  "yc_6856995": {
+    "detailV2": true,
+    "carPing": 9.56,
+    "carPriceWan": 230.0,
+    "siteExParkUniPrice": 116.24
+  },
+  "yc_7374619": {
+    "detailV2": true,
+    "carPing": 9.96,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 85.01
+  },
+  "yc_7393245": {
+    "detailV2": true,
+    "carPing": 7.52,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7064307": {
+    "detailV2": true,
+    "carPing": 3.94,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 80.98
+  },
+  "yc_6789775": {
+    "detailV2": true,
+    "carPing": 2.9,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 86.42
+  },
+  "yc_7565093": {
+    "detailV2": true,
+    "carPing": 7.1,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 129.51
+  },
+  "yc_7091415": {
+    "detailV2": true,
+    "carPing": 6.71,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 105.65
+  },
+  "yc_6449520": {
+    "detailV2": true,
+    "carPing": 6.8,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6980244": {
+    "detailV2": true,
+    "carPing": 4.27,
+    "carPriceWan": 280.0,
+    "siteExParkUniPrice": 159.85
+  },
+  "yc_7636964": {
+    "detailV2": true,
+    "carPing": 2.55,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 82.91
+  },
+  "yc_7080217": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7607290": {
+    "detailV2": true,
+    "carPing": 10.51,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": null
+  },
+  "yc_7078001": {
+    "detailV2": true,
+    "carPing": 6.81,
+    "carPriceWan": 450.0,
+    "siteExParkUniPrice": 54.16
+  },
+  "yc_7444664": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7588155": {
+    "detailV2": true,
+    "carPing": 12.89,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 83.32
+  },
+  "yc_7615052": {
+    "detailV2": true,
+    "carPing": 10.26,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 63.6
+  },
+  "yc_6934777": {
+    "detailV2": true,
+    "carPing": 17.21,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 79.43
+  },
+  "yc_7579986": {
+    "detailV2": true,
+    "carPing": 12.29,
+    "carPriceWan": 220.0,
+    "siteExParkUniPrice": 80.08
+  },
+  "yc_7623118": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7480531": {
+    "detailV2": true,
+    "carPing": 6.97,
+    "carPriceWan": 350.0,
+    "siteExParkUniPrice": 111.99
+  },
+  "yc_5425414": {
+    "detailV2": true,
+    "carPing": 26.03,
+    "carPriceWan": 400.0,
+    "siteExParkUniPrice": 88.12
+  },
+  "yc_7625311": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7595529": {
+    "detailV2": true,
+    "carPing": 12.47,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 103.55
+  },
+  "yc_7582708": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7558769": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7637071": {
+    "detailV2": true,
+    "carPing": 11.41,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 75.1
+  },
+  "yc_7579226": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7484188": {
+    "detailV2": true,
+    "carPing": 10.01,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 81.3
+  },
+  "yc_7635727": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7515789": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7158831": {
+    "detailV2": true,
+    "carPing": 15.39,
+    "carPriceWan": 460.0,
+    "siteExParkUniPrice": 84.06
+  },
+  "yc_7589359": {
+    "detailV2": true,
+    "carPing": 11.43,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 131.98
+  },
+  "yc_7627156": {
+    "detailV2": true,
+    "carPing": 9.16,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 79.76
+  },
+  "yc_7278051": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7244814": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7625313": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7527733": {
+    "detailV2": true,
+    "carPing": 9.93,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 119.54
+  },
+  "yc_7582212": {
+    "detailV2": true,
+    "carPing": 10.93,
+    "carPriceWan": 280.0,
+    "siteExParkUniPrice": 95.21
+  },
+  "yc_7638109": {
+    "detailV2": true,
+    "carPing": 10.62,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 104.33
+  },
+  "yc_7636934": {
+    "detailV2": true,
+    "carPing": 15.08,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7482387": {
+    "detailV2": true,
+    "carPing": 1.77,
+    "carPriceWan": 160.0,
+    "siteExParkUniPrice": 85.18
+  },
+  "yc_7610058": {
+    "detailV2": true,
+    "carPing": 10.76,
+    "carPriceWan": 260.0,
+    "siteExParkUniPrice": 95.18
+  },
+  "yc_7497709": {
+    "detailV2": true,
+    "carPing": 2.66,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 97.48
+  },
+  "yc_7596602": {
+    "detailV2": true,
+    "carPing": 5.33,
+    "carPriceWan": 240.0,
+    "siteExParkUniPrice": 129.56
+  },
+  "yc_7600831": {
+    "detailV2": true,
+    "carPing": 5.57,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 115.96
+  },
+  "yc_7579967": {
+    "detailV2": true,
+    "carPing": 5.9,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 114.19
+  },
+  "yc_7524539": {
+    "detailV2": true,
+    "carPing": 3.32,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 129.11
+  },
+  "yc_7526822": {
+    "detailV2": true,
+    "carPing": 7.38,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 56.81
+  },
+  "yc_7179305": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_5581653": {
+    "detailV2": true,
+    "carPing": 17.02,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7511322": {
+    "detailV2": true,
+    "carPing": 5.04,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 63.27
+  },
+  "yc_7162789": {
+    "detailV2": true,
+    "carPing": 9.79,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 60.69
+  },
+  "yc_6262505": {
+    "detailV2": true,
+    "carPing": 12.33,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7339115": {
+    "detailV2": true,
+    "carPing": 4.57,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 70.42
+  },
+  "yc_6303843": {
+    "detailV2": true,
+    "carPing": 9.27,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 57.3
+  },
+  "yc_7358246": {
+    "detailV2": true,
+    "carPing": 11.58,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": null
+  },
+  "yc_7330253": {
+    "detailV2": true,
+    "carPing": 9.84,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 79.95
+  },
+  "yc_6943045": {
+    "detailV2": true,
+    "carPing": 12.49,
+    "carPriceWan": 230.0,
+    "siteExParkUniPrice": 92.28
+  },
+  "yc_6441728": {
+    "detailV2": true,
+    "carPing": 8.61,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 70.95
+  },
+  "yc_6670295": {
+    "detailV2": true,
+    "carPing": 10.19,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6765084": {
+    "detailV2": true,
+    "carPing": 7.95,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 80.57
+  },
+  "yc_6369113": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7363211": {
+    "detailV2": true,
+    "carPing": 4.05,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 81.07
+  },
+  "yc_7154808": {
+    "detailV2": true,
+    "carPing": 4.05,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 81.07
+  },
+  "yc_7430038": {
+    "detailV2": true,
+    "carPing": 3.0,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 80.44
+  },
+  "yc_7534247": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6751798": {
+    "detailV2": true,
+    "carPing": 4.91,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 76.27
+  },
+  "yc_7575368": {
+    "detailV2": true,
+    "carPing": 12.24,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 87.79
+  },
+  "yc_7400047": {
+    "detailV2": true,
+    "carPing": 12.2,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 90.05
+  },
+  "yc_6902731": {
+    "detailV2": true,
+    "carPing": 6.27,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 80.7
+  },
+  "yc_7093496": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7619278": {
+    "detailV2": true,
+    "carPing": 9.44,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 104.11
+  },
+  "yc_7182426": {
+    "detailV2": true,
+    "carPing": 10.09,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 109.41
+  },
+  "yc_7607320": {
+    "detailV2": true,
+    "carPing": 7.51,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 91.51
+  },
+  "yc_7290819": {
+    "detailV2": true,
+    "carPing": 2.87,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 86.88
+  },
+  "yc_7129777": {
+    "detailV2": true,
+    "carPing": 7.46,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 87.98
+  },
+  "yc_7295787": {
+    "detailV2": true,
+    "carPing": 5.46,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 85.18
+  },
+  "yc_7350970": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7609694": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7436975": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6261633": {
+    "detailV2": true,
+    "carPing": 3.55,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7517110": {
+    "detailV2": true,
+    "carPing": 11.38,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 129.67
+  },
+  "yc_7464112": {
+    "detailV2": true,
+    "carPing": 3.78,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 97.83
+  },
+  "yc_5906120": {
+    "detailV2": true,
+    "carPing": 5.43,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7563968": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7231849": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_5929306": {
+    "detailV2": true,
+    "carPing": 5.43,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7444916": {
+    "detailV2": true,
+    "carPing": 5.66,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 124.36
+  },
+  "yc_7120356": {
+    "detailV2": true,
+    "carPing": 9.78,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 122.19
+  },
+  "yc_7242950": {
+    "detailV2": true,
+    "carPing": 9.32,
+    "carPriceWan": 350.0,
+    "siteExParkUniPrice": 96.76
+  },
+  "yc_7520398": {
+    "detailV2": true,
+    "carPing": 0.77,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 98.86
+  },
+  "yc_7582572": {
+    "detailV2": true,
+    "carPing": 4.41,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 129.07
+  },
+  "yc_7625867": {
+    "detailV2": true,
+    "carPing": 4.07,
+    "carPriceWan": 160.0,
+    "siteExParkUniPrice": 46.0
+  },
+  "yc_7438058": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7362296": {
+    "detailV2": true,
+    "carPing": 4.69,
+    "carPriceWan": 160.0,
+    "siteExParkUniPrice": 49.91
+  },
+  "yc_7460291": {
+    "detailV2": true,
+    "carPing": 4.07,
+    "carPriceWan": 160.0,
+    "siteExParkUniPrice": 53.74
+  },
+  "yc_7009039": {
+    "detailV2": true,
+    "carPing": 4.07,
+    "carPriceWan": 160.0,
+    "siteExParkUniPrice": 50.65
+  },
+  "yc_7486717": {
+    "detailV2": true,
+    "carPing": 12.29,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 65.27
+  },
+  "yc_7074634": {
+    "detailV2": true,
+    "carPing": 10.67,
+    "carPriceWan": 280.0,
+    "siteExParkUniPrice": 61.84
+  },
+  "yc_7637253": {
+    "detailV2": true,
+    "carPing": 11.41,
+    "carPriceWan": 220.0,
+    "siteExParkUniPrice": 68.67
+  },
+  "yc_7648196": {
+    "detailV2": true,
+    "carPing": 13.25,
+    "carPriceWan": 220.0,
+    "siteExParkUniPrice": 75.13
+  },
+  "yc_7430692": {
+    "detailV2": true,
+    "carPing": 13.82,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 70.83
+  },
+  "yc_7200346": {
+    "detailV2": true,
+    "carPing": 6.42,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 58.74
+  },
+  "yc_6909898": {
+    "detailV2": true,
+    "carPing": 7.53,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 75.94
+  },
+  "yc_7578277": {
+    "detailV2": true,
+    "carPing": 8.04,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 77.08
+  },
+  "yc_7629058": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7624879": {
+    "detailV2": true,
+    "carPing": 12.94,
+    "carPriceWan": 400.0,
+    "siteExParkUniPrice": 72.59
+  },
+  "yc_7637373": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7547850": {
+    "detailV2": true,
+    "carPing": 11.68,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 90.43
+  },
+  "yc_7628745": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7434690": {
+    "detailV2": true,
+    "carPing": 16.53,
+    "carPriceWan": 380.0,
+    "siteExParkUniPrice": 95.37
+  },
+  "yc_7648199": {
+    "detailV2": true,
+    "carPing": 5.21,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 86.98
+  },
+  "yc_7648197": {
+    "detailV2": true,
+    "carPing": 5.21,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 88.99
+  },
+  "yc_7541295": {
+    "detailV2": true,
+    "carPing": 5.21,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 87.84
+  },
+  "yc_7632100": {
+    "detailV2": true,
+    "carPing": 3.0,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 87.42
+  },
+  "yc_7429783": {
+    "detailV2": true,
+    "carPing": 9.95,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": null
+  },
+  "yc_7558477": {
+    "detailV2": true,
+    "carPing": 7.28,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 89.01
+  },
+  "yc_7589865": {
+    "detailV2": true,
+    "carPing": 12.03,
+    "carPriceWan": 280.0,
+    "siteExParkUniPrice": 106.26
+  },
+  "yc_7607952": {
+    "detailV2": true,
+    "carPing": 9.3,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 107.0
+  },
+  "yc_7497008": {
+    "detailV2": true,
+    "carPing": 9.23,
+    "carPriceWan": 220.0,
+    "siteExParkUniPrice": 98.18
+  },
+  "yc_7569250": {
+    "detailV2": true,
+    "carPing": 11.08,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 109.99
+  },
+  "yc_7571485": {
+    "detailV2": true,
+    "carPing": 10.0,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 116.36
+  },
+  "yc_7600311": {
+    "detailV2": true,
+    "carPing": 13.67,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 113.83
+  },
+  "yc_7437447": {
+    "detailV2": true,
+    "carPing": 12.29,
+    "carPriceWan": 350.0,
+    "siteExParkUniPrice": 136.73
+  },
+  "yc_7433069": {
+    "detailV2": true,
+    "carPing": 9.85,
+    "carPriceWan": 280.0,
+    "siteExParkUniPrice": 101.95
+  },
+  "yc_7558633": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7616122": {
+    "detailV2": true,
+    "carPing": 10.32,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 101.34
+  },
+  "yc_6676478": {
+    "detailV2": true,
+    "carPing": 8.1,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 118.8
+  },
+  "yc_7510679": {
+    "detailV2": true,
+    "carPing": 9.08,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 122.11
+  },
+  "yc_7622928": {
+    "detailV2": true,
+    "carPing": 2.45,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 99.26
+  },
+  "yc_7427253": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7497543": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7528008": {
+    "detailV2": true,
+    "carPing": 6.63,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 113.46
+  },
+  "yc_7610637": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7573139": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7413164": {
+    "detailV2": true,
+    "carPing": 11.44,
+    "carPriceWan": 350.0,
+    "siteExParkUniPrice": 119.75
+  },
+  "yc_7238364": {
+    "detailV2": true,
+    "carPing": 5.46,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 98.43
+  },
+  "yc_7612411": {
+    "detailV2": true,
+    "carPing": 10.13,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 134.85
+  },
+  "yc_7577794": {
+    "detailV2": true,
+    "carPing": 2.18,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 97.08
+  },
+  "yc_6237454": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7515165": {
+    "detailV2": true,
+    "carPing": 2.18,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 95.08
+  },
+  "yc_7460292": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7597932": {
+    "detailV2": true,
+    "carPing": 10.13,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 139.98
+  },
+  "yc_7515166": {
+    "detailV2": true,
+    "carPing": 2.18,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 97.99
+  },
+  "yc_5177814": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7406048": {
+    "detailV2": true,
+    "carPing": 8.54,
+    "carPriceWan": 320.0,
+    "siteExParkUniPrice": 128.68
+  },
+  "yc_7442297": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7288260": {
+    "detailV2": true,
+    "carPing": 3.5,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 119.67
+  },
+  "yc_7520306": {
+    "detailV2": true,
+    "carPing": 2.0,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 105.62
+  },
+  "yc_7623110": {
+    "detailV2": true,
+    "carPing": 4.41,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 117.39
+  },
+  "yc_7628547": {
+    "detailV2": true,
+    "carPing": 8.32,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 120.52
+  },
+  "yc_7058687": {
+    "detailV2": true,
+    "carPing": 5.9,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 145.34
+  },
+  "yc_7300843": {
+    "detailV2": true,
+    "carPing": 7.7,
+    "carPriceWan": 230.0,
+    "siteExParkUniPrice": 80.1
+  },
+  "yc_7512029": {
+    "detailV2": true,
+    "carPing": 4.63,
+    "carPriceWan": 190.0,
+    "siteExParkUniPrice": 82.56
+  },
+  "yc_7633683": {
+    "detailV2": true,
+    "carPing": 12.51,
+    "carPriceWan": 210.0,
+    "siteExParkUniPrice": 53.74
+  },
+  "yc_7584318": {
+    "detailV2": true,
+    "carPing": 4.75,
+    "carPriceWan": 150.0,
+    "siteExParkUniPrice": 101.55
+  },
+  "yc_7300991": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7443481": {
+    "detailV2": true,
+    "carPing": 9.08,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 95.98
+  },
+  "yc_7346652": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7037232": {
+    "detailV2": true,
+    "carPing": 11.45,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 72.05
+  },
+  "yc_7632157": {
+    "detailV2": true,
+    "carPing": 12.85,
+    "carPriceWan": 300.0,
+    "siteExParkUniPrice": 97.82
+  },
+  "yc_7480125": {
+    "detailV2": true,
+    "carPing": 10.75,
+    "carPriceWan": 360.0,
+    "siteExParkUniPrice": 86.59
+  },
+  "yc_7607863": {
+    "detailV2": true,
+    "carPing": 10.35,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 70.78
   }
 }

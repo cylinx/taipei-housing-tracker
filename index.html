@@ -587,6 +587,29 @@
       font-size: 0.8rem;
       font-weight: 700;
       color: #334155;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .unit-tag-ex {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+    }
+
+    .unit-tag-inc {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #fffbeb;
+      color: #92400e;
+      border: 1px solid #fde68a;
     }
 
     .l-specs {
@@ -906,6 +929,18 @@
         </div>
 
         <div class="field">
+          <label for="fParking">🚗 車位條件</label>
+          <select id="fParking" onchange="onParkingFilterChange()">
+            <option value="ALL">不限車位</option>
+            <option value="HAS">有車位（不限類型）</option>
+            <option value="NONE">無車位</option>
+            <option value="FLAT">坡道平面車位</option>
+            <option value="ANY_FLAT">平面車位（坡道/升降）</option>
+            <option value="MECH">機械 / 塔式車位</option>
+          </select>
+        </div>
+
+        <div class="field">
           <label for="fSource">來源平台</label>
           <select id="fSource" onchange="resetPageAndRenderListings()">
             <option value="ALL">全部平台</option>
@@ -931,6 +966,8 @@
         <button type="button" class="btn-sm" onclick="setQuickBudget(null)">不限預算</button>
 
         <button type="button" class="toggle-chip" id="chipMrt500" onclick="toggleQuickMrt500()">🚇 捷運 500m 內</button>
+        <button type="button" class="toggle-chip" id="chipHasPark" onclick="toggleQuickParking('HAS')">🚗 含車位</button>
+        <button type="button" class="toggle-chip" id="chipFlatPark" onclick="toggleQuickParking('FLAT')">🅿️ 坡道平面</button>
         <button type="button" class="toggle-chip" id="chipOnlyNew" onclick="toggleQuickChip('onlyNew')">🆕 只看新上架</button>
         <button type="button" class="toggle-chip" id="chipOnlyDrop" onclick="toggleQuickChip('onlyDrop')">📉 只看降價</button>
         <button type="button" class="toggle-chip" id="chipBelowMoi" onclick="toggleQuickChip('belowMoi')">🏷️ 開價低於實登均價</button>
@@ -996,10 +1033,11 @@
         notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
         minBudgetWan: parsed.minBudgetWan ?? '',
         maxBudgetWan: parsed.maxBudgetWan ?? '',
-        mrtMaxDist: parsed.mrtMaxDist ?? '99999'
+        mrtMaxDist: parsed.mrtMaxDist ?? '99999',
+        parkingFilter: parsed.parkingFilter ?? 'ALL'
       };
     } catch (_) {
-      return { favorites: [], hidden: [], notes: {}, minBudgetWan: '', maxBudgetWan: '', mrtMaxDist: '99999' };
+      return { favorites: [], hidden: [], notes: {}, minBudgetWan: '', maxBudgetWan: '', mrtMaxDist: '99999', parkingFilter: 'ALL' };
     }
   }
 
@@ -1318,6 +1356,25 @@
     onMrtDistChange();
   }
 
+  function syncParkingChips(val) {
+    document.getElementById('chipHasPark').classList.toggle('active', val === 'HAS');
+    document.getElementById('chipFlatPark').classList.toggle('active', val === 'FLAT');
+  }
+
+  function onParkingFilterChange() {
+    const val = document.getElementById('fParking').value;
+    userPrefs.parkingFilter = val;
+    syncParkingChips(val);
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function toggleQuickParking(mode) {
+    const sel = document.getElementById('fParking');
+    sel.value = sel.value === mode ? 'ALL' : mode;
+    onParkingFilterChange();
+  }
+
   function populateDistrictDropdown() {
     if (!listingsData) return;
     const configured = (listingsData.filters && listingsData.filters.districts) || [];
@@ -1391,8 +1448,11 @@
     document.getElementById('fMinPing').value = '';
     document.getElementById('fMrtDist').value = '99999';
     document.getElementById('fMrtStation').value = 'ALL';
+    document.getElementById('fParking').value = 'ALL';
     userPrefs.mrtMaxDist = '99999';
+    userPrefs.parkingFilter = 'ALL';
     document.getElementById('chipMrt500').classList.remove('active');
+    syncParkingChips('ALL');
     document.getElementById('fSource').value = 'ALL';
     document.getElementById('fKeyword').value = '';
     document.getElementById('fSort').value = 'recommended';
@@ -1509,6 +1569,7 @@
     const fMinPing = parseFloat(document.getElementById('fMinPing').value);
     const fMrtDist = Number(document.getElementById('fMrtDist').value) || 99999;
     const fMrtStation = document.getElementById('fMrtStation').value;
+    const fParking = document.getElementById('fParking').value;
     const fSource = document.getElementById('fSource').value;
     const fKw = document.getElementById('fKeyword').value.trim().toLowerCase();
     const fSort = document.getElementById('fSort').value;
@@ -1530,6 +1591,15 @@
       if (!isNaN(fMinPing) && (item.totalPing || 0) < fMinPing) return false;
       if (fMrtDist < 99999 && (item.mrtDistanceM === null || item.mrtDistanceM === undefined || item.mrtDistanceM > fMrtDist)) return false;
       if (fMrtStation !== 'ALL' && item.nearestMrt !== fMrtStation) return false;
+      if (fParking !== 'ALL') {
+        const hasP = Boolean(item.hasParking);
+        const pCat = item.parkingCategory || (hasP ? '其他車位' : '無車位');
+        if (fParking === 'HAS' && !hasP) return false;
+        if (fParking === 'NONE' && hasP) return false;
+        if (fParking === 'FLAT' && pCat !== '坡道平面') return false;
+        if (fParking === 'ANY_FLAT' && pCat !== '坡道平面' && pCat !== '升降平面') return false;
+        if (fParking === 'MECH' && pCat !== '坡道機械' && pCat !== '機械/塔式') return false;
+      }
       if (fSource !== 'ALL' && item.sourceKey !== fSource) return false;
 
       if (fKw) {
@@ -1614,13 +1684,35 @@
         ? `<span class="l-origin">${Number(item.siteOriginPriceWan).toLocaleString()}萬</span>`
         : '';
 
+      const parkDetailParts = [];
+      if (item.carPriceWan) parkDetailParts.push(`${item.carPriceWan}萬`);
+      if (item.carPing) parkDetailParts.push(`${item.carPing}坪`);
+      const parkSpec = item.hasParking
+        ? `🚗 ${escapeHtml(item.parkingCategory || item.parking || '有車位')}${parkDetailParts.length ? ` (${parkDetailParts.join('/')})` : ''}`
+        : '🚗 無車位';
+
+      let unitPriceHtml = '';
+      if (item.unitPriceWan) {
+        const noteTip = escapeHtml(item.unitPriceNote || '');
+        if (item.hasParking && item.unitPriceExcludesParking) {
+          const rawTip = item.rawUnitPriceWan && item.rawUnitPriceWan !== item.unitPriceWan
+            ? `｜未扣車位原單價 ${item.rawUnitPriceWan} 萬/坪`
+            : '';
+          unitPriceHtml = `<span class="l-unit" title="${noteTip}${rawTip}">${item.unitPriceWan} 萬/坪 <span class="unit-tag-ex">不含車位</span></span>`;
+        } else if (item.hasParking && item.unitPriceExcludesParking === false) {
+          unitPriceHtml = `<span class="l-unit" title="${noteTip}">${item.unitPriceWan} 萬/坪 <span class="unit-tag-inc">含車位未拆</span></span>`;
+        } else {
+          unitPriceHtml = `<span class="l-unit">${item.unitPriceWan} 萬/坪</span>`;
+        }
+      }
+
       const specs = [
         item.layout ? `🛏️ ${escapeHtml(item.layout)}` : '',
         item.totalPing ? `📐 建坪 ${item.totalPing} 坪` : '',
         item.mainPing ? `🏠 主+陽 ${item.mainPing} 坪` : '',
         item.ageYears !== null && item.ageYears !== undefined ? `🗓️ ${item.ageYears} 年` : '',
         item.floor ? `⬆️ ${escapeHtml(item.floor)}` : '',
-        item.parking ? `🚗 ${escapeHtml(item.parking)}` : ''
+        parkSpec
       ].filter(Boolean);
 
       const tagsHtml = (item.tags && item.tags.length > 0)
@@ -1656,7 +1748,7 @@
               <div class="l-price-row">
                 <span class="l-price">${item.priceWan ? Number(item.priceWan).toLocaleString() : '--'} 萬</span>
                 ${originPrice}
-                ${item.unitPriceWan ? `<span class="l-unit">${item.unitPriceWan} 萬/坪</span>` : ''}
+                ${unitPriceHtml}
                 ${item.districtMoiAvg ? `<span style="font-size:0.74rem; color:var(--muted);">(同區實登 ${item.districtMoiAvg})</span>` : ''}
               </div>
             </div>
@@ -1714,6 +1806,8 @@
       syncBudgetControlsUI(userPrefs.maxBudgetWan || '');
       document.getElementById('fMrtDist').value = userPrefs.mrtMaxDist || '99999';
       document.getElementById('chipMrt500').classList.toggle('active', userPrefs.mrtMaxDist === '500');
+      document.getElementById('fParking').value = userPrefs.parkingFilter || 'ALL';
+      syncParkingChips(userPrefs.parkingFilter || 'ALL');
       populateMrtStationDropdown();
 
       renderTrends();

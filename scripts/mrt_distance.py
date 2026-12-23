@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-台北市捷運站距離計算與快取模組：
+台北市捷運站距離 + 物件詳情（車位類型 / 車位價 / 車位坪數 / 不含車位單價）計算與快取模組：
 - 內建大台北已通車捷運站 WGS84 座標表（文湖/淡水信義/松山新店/中和新蘆/板南/環狀線）
-- 信義房屋：從物件詳情頁 __NEXT_DATA__ 取得精確建物經緯度（以物件 ID 快取於 data/mrt_cache.json）
-- 永慶房仲網：以路段地址透過 OpenStreetMap Nominatim 查詢經緯度（以路段快取於 data/geo_cache.json），
-  並搭配原站「近捷運XX站」標籤輔助驗證
-- 計算最近已通車捷運站名稱、直線距離（公尺）與預估步行時間（分鐘，依直線距離 × 1.25 ÷ 80m/分）
+- 信義房屋：從物件詳情頁 __NEXT_DATA__ 取得精確建物經緯度、車位類型/車位價、停車空間坪數、主+陽、樓層
+- 永慶房仲網：
+  * 含車位物件：從詳情頁取得「含車位坪數」與原站「扣除車位價/車位坪數」單價
+  * 捷運距離：以路段地址透過 OpenStreetMap Nominatim 查詢經緯度（快取於 data/geo_cache.json），並搭配近捷運標籤輔助
+- 物件詳情快取統一存於 data/mrt_cache.json（與既有 GitHub Actions 排程相容，日後每日只查新上架物件）
 """
 
 import json
@@ -148,8 +149,42 @@ def find_nearest_mrt(lat, lng):
     }
 
 
-def extract_sinyi_coords(url, ctx):
-    """從信義房屋詳情頁 __NEXT_DATA__ 取得該物件精確建物座標 (lat, lng)。"""
+def normalize_parking_category(parking_text, is_parking=False):
+    """將各平台車位描述標準化為統一分類，供前端篩選。"""
+    t = str(parking_text or "").strip()
+    if not t or t in ("無", "無車位", "沒有", "無停車位"):
+        return "其他車位" if is_parking else "無車位"
+    if "坡道平面" in t:
+        return "坡道平面"
+    if "昇降平面" in t or "升降平面" in t:
+        return "升降平面"
+    if "坡道機械" in t:
+        return "坡道機械"
+    if any(k in t for k in ("昇降機械", "升降機械", "塔式", "倉儲", "機械", "平移")):
+        return "機械/塔式"
+    if "平面" in t:
+        return "坡道平面"
+    return "其他車位"
+
+
+def _find_sinyi_house_obj(node):
+    if isinstance(node, dict):
+        if "parking" in node and ("areaBuilding" in node or "totalPrice" in node):
+            return node
+        for v in node.values():
+            r = _find_sinyi_house_obj(v)
+            if r is not None:
+                return r
+    elif isinstance(node, list):
+        for v in node:
+            r = _find_sinyi_house_obj(v)
+            if r is not None:
+                return r
+    return None
+
+
+def extract_sinyi_detail(url, ctx):
+    """從信義房屋詳情頁 __NEXT_DATA__ 取得座標、車位類型/車位價/車位坪數、主+陽、樓層。"""
     try:
         req = urllib.request.Request(url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=18, context=ctx) as resp:
@@ -157,23 +192,145 @@ def extract_sinyi_coords(url, ctx):
         m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
         if not m:
             return None
-        s = m.group(1)
-        m_lat = re.search(r'"latitude"\s*:\s*(25\.\d+|24\.\d+)', s)
-        m_lng = re.search(r'"longitude"\s*:\s*(121\.\d+)', s)
-        if m_lat and m_lng:
-            lat = float(m_lat.group(1))
-            lng = float(m_lng.group(1))
-            if 24.90 <= lat <= 25.25 and 121.40 <= lng <= 121.70:
-                return (lat, lng)
+        nd = json.loads(m.group(1))
+        obj = _find_sinyi_house_obj(nd)
+        if not obj:
+            return None
+
+        lat = obj.get("latitude")
+        lng = obj.get("longitude")
+        if lat is not None and lng is not None:
+            lat, lng = float(lat), float(lng)
+            if not (24.90 <= lat <= 25.25 and 121.40 <= lng <= 121.70):
+                lat, lng = None, None
+
+        is_parking = bool(obj.get("isParking"))
+        parking_raw = str(obj.get("parking") or "").strip()
+        if parking_raw in ("無", "無車位", "None"):
+            parking_raw = ""
+
+        # 解析信義車位價，例如「1個升降機械(車位總價：200萬)」或「車位總價：250萬」
+        car_price_wan = None
+        m_cp = re.search(r"車位(?:總)?價[：:\s]*([\d,]+(?:\.\d+)?)\s*萬", parking_raw)
+        if m_cp:
+            try:
+                car_price_wan = float(m_cp.group(1).replace(",", ""))
+            except ValueError:
+                car_price_wan = None
+
+        # 解析信義 areaInfo 中的停車空間坪數與主+陽
+        car_ping = None
+        main_ping = None
+        area_info = obj.get("areaInfo")
+        if isinstance(area_info, list):
+            for entry in area_info:
+                if not isinstance(entry, dict):
+                    continue
+                t = str(entry.get("title") or "")
+                a = entry.get("area")
+                if a is None:
+                    continue
+                try:
+                    a_val = float(a)
+                except (ValueError, TypeError):
+                    continue
+                if "停車" in t or "車位" in t:
+                    if a_val > 0:
+                        car_ping = round(a_val, 2)
+                elif t == "主+陽" and a_val > 0:
+                    main_ping = round(a_val, 2)
+
+        if main_ping is None and obj.get("pingUsed"):
+            try:
+                v = float(obj["pingUsed"])
+                if v > 0:
+                    main_ping = round(v, 2)
+            except (ValueError, TypeError):
+                pass
+
+        floor_text = ""
+        fl = str(obj.get("floor") or "").strip()
+        fls = str(obj.get("floors") or "").strip()
+        if fl and fls:
+            floor_text = f"{fl}/{fls}樓"
+        elif fl:
+            floor_text = f"{fl}樓"
+
+        site_uni_price = None
+        raw_uni = obj.get("uniPrice")
+        if isinstance(raw_uni, (int, float)) and 20 <= float(raw_uni) <= 350:
+            site_uni_price = round(float(raw_uni), 2)
+
+        return {
+            "detailV2": True,
+            "lat": lat,
+            "lng": lng,
+            "isParking": is_parking or bool(parking_raw),
+            "parking": parking_raw,
+            "carPriceWan": car_price_wan,
+            "carPing": car_ping,
+            "mainPing": main_ping,
+            "floor": floor_text,
+            "siteUniPrice": site_uni_price,
+        }
     except Exception:
-        pass
-    return None
+        return None
+
+
+def extract_yungching_parking_detail(url, ctx):
+    """從永慶房仲網詳情頁取得「含車位坪數」與原站「扣除車位價/車位坪數」單價。"""
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=18, context=ctx) as resp:
+            html = resp.read().decode("utf-8", errors="replace")
+
+        # 範例：(含車位13.30坪) 或 含車位 10.50 坪
+        car_ping = None
+        m_cping = re.search(r"含車位\s*([\d.]+)\s*坪", html)
+        if m_cping:
+            try:
+                v = float(m_cping.group(1))
+                if 0 < v < 40:
+                    car_ping = round(v, 2)
+            except ValueError:
+                pass
+
+        # 範例：含車位價250萬元
+        car_price_wan = None
+        m_cprice = re.search(r"含車位價\s*([\d,]+(?:\.\d+)?)\s*萬", html)
+        if m_cprice:
+            try:
+                v = float(m_cprice.group(1).replace(",", ""))
+                if 0 < v < 1500:
+                    car_price_wan = round(v, 1)
+            except ValueError:
+                pass
+
+        # 範例：單價63.47萬/坪 ... 扣除車位價/車位坪數
+        site_ex_park_uni = None
+        m_uni = re.search(r"單價\s*(?:<[^>]+>\s*)*([\d.]+)\s*萬/坪[\s\S]{0,160}?扣除車位價/車位坪數", html)
+        if m_uni:
+            try:
+                v = float(m_uni.group(1))
+                if 20 <= v <= 350:
+                    site_ex_park_uni = round(v, 2)
+            except ValueError:
+                pass
+
+        return {
+            "detailV2": True,
+            "carPing": car_ping,
+            "carPriceWan": car_price_wan,
+            "siteExParkUniPrice": site_ex_park_uni,
+        }
+    except Exception:
+        return None
 
 
 def geocode_nominatim(query, ctx):
     """使用 OpenStreetMap Nominatim 查詢台北市路段/社區座標（回傳 (lat, lng) 或 None）。"""
     q = str(query or "").strip()
-    if not q or len(q) <= 6:  # 跳過僅「台北市中山區」這種過粗地址
+    if not q or len(q) <= 6:
         return None
     url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=tw&q=" + urllib.parse.quote(q)
     try:
@@ -212,43 +369,132 @@ def load_json_safe(path, fallback):
         return fallback
 
 
-def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_sinyi=500, max_new_geo=300):
+def compute_ex_parking_unit_price(item, detail_entry=None):
     """
-    替每筆物件補上 nearestMrt / nearestMrtLines / mrtDistanceM / mrtWalkMin / mrtPrecision。
-    使用 mrt_cache.json（物件精確座標快取）與 geo_cache.json（路段座標快取），確保日後每日執行極速。
+    計算扣除車位價與車位坪數後的純建物單價（萬/坪），並標記是否已排除車位。
+    """
+    price = item.get("priceWan")
+    total_ping = item.get("totalPing")
+    raw_unit = round(price / total_ping, 1) if (price and total_ping and total_ping > 0) else None
+    item["rawUnitPriceWan"] = raw_unit
+
+    has_parking = bool(item.get("hasParking"))
+    car_price = item.get("carPriceWan")
+    car_ping = item.get("carPing")
+    site_ex_uni = detail_entry.get("siteExParkUniPrice") if detail_entry else None
+    site_sy_uni = detail_entry.get("siteUniPrice") if detail_entry else None
+
+    if not has_parking:
+        item["unitPriceWan"] = raw_unit
+        item["unitPriceExcludesParking"] = True
+        item["unitPriceNote"] = "無車位"
+        return
+
+    # 1. 有明確車位價 + 車位坪數：直接精算 (總價 - 車位價) / (建坪 - 車位坪)
+    if price and total_ping and car_price and car_price > 0 and car_ping and car_ping > 0:
+        net_price = price - car_price
+        net_ping = total_ping - car_ping
+        if net_price > 0 and net_ping >= 5:
+            calc = round(net_price / net_ping, 1)
+            if 15 <= calc <= 350:
+                item["unitPriceWan"] = calc
+                item["unitPriceExcludesParking"] = True
+                item["unitPriceNote"] = f"已扣車位 {car_price:g}萬 / {car_ping:g}坪"
+                return
+
+    # 2. 永慶原站已標示「扣除車位價/車位坪數」之單價
+    if site_ex_uni and 15 <= site_ex_uni <= 350:
+        item["unitPriceWan"] = round(site_ex_uni, 1)
+        item["unitPriceExcludesParking"] = True
+        item["unitPriceNote"] = "依原站扣除車位單價"
+        return
+
+    # 3. 信義原站數值型單價（僅在不含車位拆算字串時才為數字）
+    if site_sy_uni and 15 <= site_sy_uni <= 350:
+        item["unitPriceWan"] = round(site_sy_uni, 1)
+        item["unitPriceExcludesParking"] = True
+        item["unitPriceNote"] = "依原站建物單價"
+        return
+
+    # 4. 含車位但原站未拆列單獨車位價或車位坪數 → 誠實標示為「含車位單價」
+    item["unitPriceWan"] = raw_unit
+    item["unitPriceExcludesParking"] = False
+    if car_price and not car_ping:
+        item["unitPriceNote"] = f"含車位價 {car_price:g}萬（原站未揭露車位坪數）"
+    elif car_ping and not car_price:
+        item["unitPriceNote"] = f"含車位 {car_ping:g}坪（原站未揭露車位價）"
+    else:
+        item["unitPriceNote"] = "含車位未拆算"
+
+
+def enrich_listings_with_details_and_mrt(listings, mrt_cache_path, geo_cache_path, max_new_details=600, max_new_geo=300):
+    """
+    替每筆物件補上：
+    - 車位欄位：hasParking / parkingCategory / parking / carPriceWan / carPing
+    - 扣除車位單價：unitPriceWan / rawUnitPriceWan / unitPriceExcludesParking / unitPriceNote
+    - 捷運資訊：nearestMrt / nearestMrtLines / mrtDistanceM / mrtWalkMin / mrtPrecision
+    所有詳情與座標快取於 data/mrt_cache.json 與 data/geo_cache.json。
     """
     ctx = ssl.create_default_context()
     mrt_cache = load_json_safe(mrt_cache_path, {})
     geo_cache = load_json_safe(geo_cache_path, {})
 
-    # 1. 信義房屋：針對尚未快取的物件並行取得精確座標
+    # 1. 信義房屋：尚未取得 detailV2 的物件（並行抓詳情：座標 + 車位 + 坪數）
     sinyi_todo = [
         item for item in listings
-        if item.get("sourceKey") == "sinyi" and item["id"] not in mrt_cache
-    ][:max_new_sinyi]
+        if item.get("sourceKey") == "sinyi"
+        and not (isinstance(mrt_cache.get(item["id"]), dict) and mrt_cache[item["id"]].get("detailV2"))
+    ][:max_new_details]
 
     if sinyi_todo:
-        print(f"  [MRT] Resolving exact coordinates for {len(sinyi_todo)} new Sinyi listings...")
+        print(f"  [DETAIL] Fetching Sinyi detail (coords + parking/area) for {len(sinyi_todo)} listings...")
 
-        def worker(item):
-            coords = extract_sinyi_coords(item["url"], ctx)
-            return item["id"], coords
+        def sy_worker(item):
+            return item["id"], extract_sinyi_detail(item["url"], ctx)
 
         ok_cnt = 0
-        with ThreadPoolExecutor(max_workers=5) as ex:
-            futures = [ex.submit(worker, it) for it in sinyi_todo]
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futures = [ex.submit(sy_worker, it) for it in sinyi_todo]
             for fut in as_completed(futures):
-                uid, coords = fut.result()
-                if coords:
-                    mrt_cache[uid] = {"lat": coords[0], "lng": coords[1]}
+                uid, detail = fut.result()
+                if detail:
+                    prev = mrt_cache.get(uid) if isinstance(mrt_cache.get(uid), dict) else {}
+                    merged = dict(prev)
+                    merged.update({k: v for k, v in detail.items() if v is not None or k not in ("lat", "lng")})
+                    mrt_cache[uid] = merged
                     ok_cnt += 1
-        print(f"  [MRT] Sinyi exact coords resolved: {ok_cnt}/{len(sinyi_todo)}")
+        print(f"  [DETAIL] Sinyi details resolved: {ok_cnt}/{len(sinyi_todo)}")
 
-    # 2. 永慶（及其他缺少精確座標者）：針對尚未快取的唯一路段透過 Nominatim 查詢
+    # 2. 永慶房仲網：僅針對「有車位」且尚未取得 detailV2 的物件抓車位坪數與扣除車位單價
+    yc_park_todo = [
+        item for item in listings
+        if item.get("sourceKey") == "yungching"
+        and (bool(item.get("parking")) or bool(item.get("carPriceWan")))
+        and not (isinstance(mrt_cache.get(item["id"]), dict) and mrt_cache[item["id"]].get("detailV2"))
+    ][:max_new_details]
+
+    if yc_park_todo:
+        print(f"  [DETAIL] Fetching Yungching parking details (car ping & ex-parking price) for {len(yc_park_todo)} listings...")
+
+        def yc_worker(item):
+            return item["id"], extract_yungching_parking_detail(item["url"], ctx)
+
+        ok_cnt = 0
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futures = [ex.submit(yc_worker, it) for it in yc_park_todo]
+            for fut in as_completed(futures):
+                uid, detail = fut.result()
+                if detail:
+                    mrt_cache[uid] = detail
+                    ok_cnt += 1
+        print(f"  [DETAIL] Yungching parking details resolved: {ok_cnt}/{len(yc_park_todo)}")
+
+    # 3. 永慶（及其他缺少精確座標者）：查詢唯一路段座標
     unique_addrs_todo = []
     seen_q = set()
     for item in listings:
-        if item["id"] in mrt_cache:
+        c = mrt_cache.get(item["id"])
+        if isinstance(c, dict) and c.get("lat") and c.get("lng"):
             continue
         addr = str(item.get("address") or "").strip()
         if addr and len(addr) > 6 and addr not in geo_cache and addr not in seen_q:
@@ -267,37 +513,66 @@ def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_s
             else:
                 geo_cache[addr] = None
             if idx < len(unique_addrs_todo) - 1:
-                time.sleep(1.05)  # 遵守 Nominatim 1 req/sec 禮貌速率限制
+                time.sleep(1.05)
         print(f"  [MRT] Nominatim geocoded: {geo_ok}/{len(unique_addrs_todo)}")
 
-    # 3. 套用計算結果至每筆物件
-    resolved_exact = 0
-    resolved_road = 0
-    resolved_tag = 0
+    # 4. 套用車位、不含車位單價、捷運距離至每筆物件
+    stats = {"ex_park_deducted": 0, "has_park_unsplit": 0, "no_park": 0, "exact": 0, "road": 0, "tag": 0}
 
     for item in listings:
         uid = item["id"]
+        det = mrt_cache.get(uid) if isinstance(mrt_cache.get(uid), dict) else {}
+
+        # 合併詳情頁抓到的車位與面積資訊
+        if item.get("sourceKey") == "sinyi" and det.get("detailV2"):
+            if det.get("parking"):
+                item["parking"] = det["parking"]
+            elif not det.get("isParking"):
+                item["parking"] = ""
+            if det.get("carPriceWan"):
+                item["carPriceWan"] = det["carPriceWan"]
+            if det.get("carPing"):
+                item["carPing"] = det["carPing"]
+            if det.get("mainPing") and not item.get("mainPing"):
+                item["mainPing"] = det["mainPing"]
+            if det.get("floor") and not item.get("floor"):
+                item["floor"] = det["floor"]
+            is_park = bool(det.get("isParking") or item.get("parking") or item.get("carPriceWan") or item.get("carPing"))
+        else:
+            if det.get("carPing"):
+                item["carPing"] = det["carPing"]
+            if det.get("carPriceWan") and not item.get("carPriceWan"):
+                item["carPriceWan"] = det["carPriceWan"]
+            is_park = bool(item.get("parking") or item.get("carPriceWan") or item.get("carPing"))
+
+        item["hasParking"] = is_park
+        item["parkingCategory"] = normalize_parking_category(item.get("parking"), is_parking=is_park)
+
+        # 重算扣除車位單價
+        compute_ex_parking_unit_price(item, detail_entry=det)
+        if not item["hasParking"]:
+            stats["no_park"] += 1
+        elif item["unitPriceExcludesParking"]:
+            stats["ex_park_deducted"] += 1
+        else:
+            stats["has_park_unsplit"] += 1
+
+        # 捷運距離計算
         info = None
         precision = ""
-
-        # 優先 A：物件精確座標（信義）
-        if uid in mrt_cache and mrt_cache[uid]:
-            c = mrt_cache[uid]
-            info = find_nearest_mrt(c["lat"], c["lng"])
+        if det.get("lat") and det.get("lng"):
+            info = find_nearest_mrt(det["lat"], det["lng"])
             if info:
                 precision = "exact"
-                resolved_exact += 1
+                stats["exact"] += 1
 
-        # 優先 B：路段座標（永慶）
         if not info:
             addr = str(item.get("address") or "").strip()
             c = geo_cache.get(addr)
             if c:
-                # 若永慶本身標籤已指明某個已通車捷運站，檢查路段座標算出的距離
                 info = find_nearest_mrt(c["lat"], c["lng"])
                 tag_stations = extract_operational_mrt_from_tags(item.get("tags"))
                 if info and tag_stations:
-                    # 若原站標註近某已通車捷運站，且路段中心到該站距離 <= 1200m，可取較近者
                     best_tag_info = None
                     for st_name in tag_stations:
                         st = STATION_BY_NAME[st_name]
@@ -313,9 +588,8 @@ def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_s
                         info = best_tag_info
                 if info:
                     precision = "road"
-                    resolved_road += 1
+                    stats["road"] += 1
 
-        # 備援 C：若路段查無座標但永慶有「近捷運XX站」標籤
         if not info:
             tag_stations = extract_operational_mrt_from_tags(item.get("tags"))
             if tag_stations:
@@ -323,11 +597,11 @@ def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_s
                 info = {
                     "nearestMrt": st[0],
                     "nearestMrtLines": st[1],
-                    "mrtDistanceM": 550,  # 永慶「近捷運」標籤通常為 ~500-600m 內
+                    "mrtDistanceM": 550,
                     "mrtWalkMin": 8,
                 }
                 precision = "tag"
-                resolved_tag += 1
+                stats["tag"] += 1
 
         if info:
             item["nearestMrt"] = info["nearestMrt"]
@@ -342,12 +616,19 @@ def enrich_listings_with_mrt(listings, mrt_cache_path, geo_cache_path, max_new_s
             item["mrtWalkMin"] = None
             item["mrtPrecision"] = ""
 
-    # 儲存快取
     os.makedirs(os.path.dirname(mrt_cache_path), exist_ok=True)
     with open(mrt_cache_path, "w", encoding="utf-8") as f:
         json.dump(mrt_cache, f, ensure_ascii=False, indent=2)
     with open(geo_cache_path, "w", encoding="utf-8") as f:
         json.dump(geo_cache, f, ensure_ascii=False, indent=2)
 
-    print(f"  [MRT] Enriched listings: exact={resolved_exact}, road={resolved_road}, tag={resolved_tag} / total={len(listings)}")
+    print(
+        f"  [ENRICH] Parking unit price: no_park={stats['no_park']}, "
+        f"ex_park_deducted={stats['ex_park_deducted']}, unsplit={stats['has_park_unsplit']} | "
+        f"MRT: exact={stats['exact']}, road={stats['road']}, tag={stats['tag']}"
+    )
     return listings
+
+
+# 向下相容別名
+enrich_listings_with_mrt = enrich_listings_with_details_and_mrt

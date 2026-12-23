@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from bs4 import BeautifulSoup
-from mrt_distance import enrich_listings_with_mrt
+from mrt_distance import enrich_listings_with_details_and_mrt
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
 
@@ -505,13 +505,21 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
         })
         enriched.append(item_out)
 
-    # 3.5 補上最近捷運站與距離資訊（快取於 data/mrt_cache.json 與 data/geo_cache.json）
+    # 3.5 補上詳情（車位價/坪數/類型 + 扣除車位單價）與最近捷運站距離
     data_dir = os.path.dirname(output_path)
-    enrich_listings_with_mrt(
+    enrich_listings_with_details_and_mrt(
         enriched,
         os.path.join(data_dir, "mrt_cache.json"),
         os.path.join(data_dir, "geo_cache.json"),
     )
+
+    # 3.6 依據扣除車位後的純建物單價，重新計算與同區電梯實登均價的溢折價 %
+    for item_out in enriched:
+        bench_avg = item_out.get("districtMoiAvg")
+        if item_out.get("unitPriceWan") and bench_avg and bench_avg > 0:
+            item_out["vsMoiPct"] = round((item_out["unitPriceWan"] - bench_avg) / bench_avg * 100, 1)
+        else:
+            item_out["vsMoiPct"] = None
 
     # 依「新上架 > 有降價 > 相對實登折價幅度 > 總價由低到高」排序
     enriched.sort(key=lambda x: (
