@@ -3,7 +3,7 @@
     "firstSeen": "2026-12-23",
     "lastSeen": "2026-12-23",
     "initialPriceWan": 2688.0,
-    "lastPriceWan": 1588.0,
+    "lastPriceWan": 3500.0,
     "priceEvents": [
       {
         "date": "2026-12-23",
@@ -12,6 +12,10 @@
       {
         "date": "2026-12-23",
         "priceWan": 1588.0
+      },
+      {
+        "date": "2026-12-23",
+        "priceWan": 3500.0
       }
     ],
     "baselineOnly": true
@@ -9789,6 +9793,214 @@
       {
         "date": "2026-12-23",
         "priceWan": 2480.0
+      }
+    ]
+  },
+  "yc_7193831": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3980.0,
+    "lastPriceWan": 3980.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3980.0
+      }
+    ]
+  },
+  "yc_6931353": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3980.0,
+    "lastPriceWan": 3980.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3980.0
+      }
+    ]
+  },
+  "yc_7516469": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2998.0,
+    "lastPriceWan": 2998.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2998.0
+      }
+    ]
+  },
+  "yc_7650668": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2888.0,
+    "lastPriceWan": 2888.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2888.0
+      }
+    ]
+  },
+  "yc_7582579": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 1318.0,
+    "lastPriceWan": 1318.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 1318.0
+      }
+    ]
+  },
+  "yc_7633683": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2488.0,
+    "lastPriceWan": 2488.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2488.0
+      }
+    ]
+  },
+  "yc_7230099": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3480.0,
+    "lastPriceWan": 3480.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3480.0
+      }
+    ]
+  },
+  "yc_7300843": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2698.0,
+    "lastPriceWan": 2698.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2698.0
+      }
+    ]
+  },
+  "yc_7512029": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3788.0,
+    "lastPriceWan": 3788.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3788.0
+      }
+    ]
+  },
+  "yc_7480125": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3988.0,
+    "lastPriceWan": 3988.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3988.0
+      }
+    ]
+  },
+  "yc_7591743": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3480.0,
+    "lastPriceWan": 3480.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3480.0
+      }
+    ]
+  },
+  "yc_7488745": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 1398.0,
+    "lastPriceWan": 1398.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 1398.0
+      }
+    ]
+  },
+  "yc_7443481": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2468.0,
+    "lastPriceWan": 2468.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2468.0
+      }
+    ]
+  },
+  "yc_7619927": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 2838.0,
+    "lastPriceWan": 2838.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 2838.0
+      }
+    ]
+  },
+  "yc_7584318": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 1988.0,
+    "lastPriceWan": 1988.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 1988.0
+      }
+    ]
+  },
+  "sy_9179YG": {
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "initialPriceWan": 3500.0,
+    "lastPriceWan": 3500.0,
+    "baselineOnly": false,
+    "priceEvents": [
+      {
+        "date": "2026-12-23",
+        "priceWan": 3500.0
       }
     ]
   }
