@@ -5030,5 +5030,29 @@
     "carPing": 10.35,
     "carPriceWan": 250.0,
     "siteExParkUniPrice": 70.78
+  },
+  "sy_0517KF": {
+    "detailV2": true,
+    "lat": 25.026367,
+    "lng": 121.513743,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 34.12,
+    "floor": "6/7樓",
+    "siteUniPrice": null
+  },
+  "sy_9721TX": {
+    "detailV2": true,
+    "lat": 25.050943,
+    "lng": 121.528268,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 44.83,
+    "floor": "3/7樓",
+    "siteUniPrice": null
   }
 }
