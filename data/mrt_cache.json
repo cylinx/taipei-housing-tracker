@@ -5054,5 +5054,41 @@
     "mainPing": 44.83,
     "floor": "3/7樓",
     "siteUniPrice": null
+  },
+  "sy_3817LZ": {
+    "detailV2": true,
+    "lat": 25.090356,
+    "lng": 121.519811,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 16.44,
+    "floor": "2/8樓",
+    "siteUniPrice": null
+  },
+  "sy_8902TY": {
+    "detailV2": true,
+    "lat": 25.037773,
+    "lng": 121.621264,
+    "isParking": true,
+    "parking": "1個塔式車位(車位總價：180萬)",
+    "carPriceWan": 180.0,
+    "carPing": 5.21,
+    "mainPing": 22.96,
+    "floor": "5/5樓",
+    "siteUniPrice": null
+  },
+  "sy_6328SH": {
+    "detailV2": true,
+    "lat": 24.998985,
+    "lng": 121.570447,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 21.43,
+    "floor": "1/7樓",
+    "siteUniPrice": null
   }
 }
