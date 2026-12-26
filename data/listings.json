@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:50:04+08:00",
+  "updatedAt": "2026-12-26T14:31:10+08:00",
   "filters": {
     "districts": [
       "中山區",
@@ -19,8 +19,8 @@
     "maxPriceWan": 4000,
     "maxAgeYears": null
   },
-  "totalCount": 745,
-  "newCount": 21,
+  "totalCount": 743,
+  "newCount": 24,
   "priceDropCount": 340,
   "sourceStatus": {
     "yungching": {
@@ -42,9 +42,9 @@
     "sinyi": {
       "name": "信義房屋",
       "status": "ok",
-      "count": 323,
+      "count": 321,
       "errors": [],
-      "updatedAt": "2026-12-25T14:50:04+08:00"
+      "updatedAt": "2026-12-26T14:31:10+08:00"
     }
   },
   "listings": [
@@ -199,6 +199,56 @@
       "rawUnitPriceWan": 64.1,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "無車位"
+    },
+    {
+      "id": "sy_9871CY",
+      "source": "信義房屋",
+      "sourceKey": "sinyi",
+      "district": "文山區",
+      "title": "運動中心寧靜美宅",
+      "address": "台北市文山區興隆路三段",
+      "community": "奇妍雅居",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3088.0,
+      "siteOriginPriceWan": 3268.0,
+      "carPriceWan": null,
+      "totalPing": 43.03,
+      "mainPing": 31.22,
+      "unitPriceWan": 71.8,
+      "ageYears": 17.5,
+      "floor": "4/8樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "",
+      "tags": [],
+      "url": "https://www.sinyi.com.tw/buy/house/9871CY",
+      "image": "https://res.sinyi.com.tw/buy/9871CY/smallimg/A.JPG",
+      "firstSeen": "2026-12-26",
+      "isNew": true,
+      "priceDropWan": 180.0,
+      "priceDropSource": "site",
+      "priceHistory": [
+        {
+          "date": "2026-12-26",
+          "priceWan": 3088.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": 6.1,
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 71.8,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位",
+      "nearestMrt": "萬芳醫院",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 551,
+      "mrtWalkMin": 9,
+      "mrtPrecision": "exact"
     },
     {
       "id": "yc_7193831",
@@ -788,6 +838,59 @@
       "unitPriceNote": "無車位"
     },
     {
+      "id": "sy_0001DF",
+      "source": "信義房屋",
+      "sourceKey": "sinyi",
+      "district": "內湖區",
+      "title": "達永‧北歐質感‧三房車位",
+      "address": "台北市內湖區行善路",
+      "community": "",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3088.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 200.0,
+      "totalPing": 41.2,
+      "mainPing": 22.75,
+      "unitPriceWan": 92.4,
+      "ageYears": 20.3,
+      "floor": "6/6樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "1個坡道機械(車位總價：200萬)",
+      "tags": [
+        "含車位"
+      ],
+      "url": "https://www.sinyi.com.tw/buy/house/0001DF",
+      "image": "https://res.sinyi.com.tw/buy/0001DF/smallimg/A.JPG",
+      "firstSeen": "2026-12-26",
+      "isNew": true,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-26",
+          "priceWan": 3088.0
+        }
+      ],
+      "districtMoiAvg": 83.3,
+      "districtMoiMedian": 83.4,
+      "vsMoiPct": 10.9,
+      "carPing": 9.96,
+      "hasParking": true,
+      "parkingCategory": "坡道機械",
+      "rawUnitPriceWan": 75.0,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 200萬 / 9.96坪",
+      "nearestMrt": "松山",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 840,
+      "mrtWalkMin": 13,
+      "mrtPrecision": "exact"
+    },
+    {
       "id": "sy_9179YG",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -835,6 +938,58 @@
       ],
       "mrtDistanceM": 252,
       "mrtWalkMin": 4,
+      "mrtPrecision": "exact"
+    },
+    {
+      "id": "sy_4071CD",
+      "source": "信義房屋",
+      "sourceKey": "sinyi",
+      "district": "文山區",
+      "title": "力霸南京二期Ｂ",
+      "address": "台北市文山區羅斯福路六段",
+      "community": "力霸南京II",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3450.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 44.33,
+      "mainPing": 23.28,
+      "unitPriceWan": 77.8,
+      "ageYears": 30.8,
+      "floor": "10/10樓",
+      "layout": "2房1廳1衛",
+      "rooms": 2,
+      "parking": "1個坡道平面",
+      "tags": [
+        "含車位"
+      ],
+      "url": "https://www.sinyi.com.tw/buy/house/4071CD",
+      "image": "https://res.sinyi.com.tw/buy/4071CD/smallimg/A.JPG",
+      "firstSeen": "2026-12-26",
+      "isNew": true,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-26",
+          "priceWan": 3450.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": 14.9,
+      "hasParking": true,
+      "parkingCategory": "坡道平面",
+      "rawUnitPriceWan": 77.8,
+      "unitPriceExcludesParking": false,
+      "unitPriceNote": "含車位未拆算",
+      "nearestMrt": "萬隆",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 464,
+      "mrtWalkMin": 7,
       "mrtPrecision": "exact"
     },
     {
@@ -6135,7 +6290,7 @@
       "totalPing": 33.89,
       "mainPing": 25.28,
       "unitPriceWan": 75.2,
-      "ageYears": 42.4,
+      "ageYears": 42.5,
       "floor": "3/7樓",
       "layout": "3房2廳",
       "rooms": 3,
@@ -7304,7 +7459,7 @@
       "totalPing": 42.46,
       "mainPing": 39.4,
       "unitPriceWan": 72.0,
-      "ageYears": 36.9,
+      "ageYears": 37.0,
       "floor": "9/9樓",
       "layout": "3房2廳1衛",
       "rooms": 3,
@@ -11537,7 +11692,7 @@
       "totalPing": 36.31,
       "mainPing": 32.49,
       "unitPriceWan": 79.3,
-      "ageYears": 49.3,
+      "ageYears": 49.4,
       "floor": "7/7樓",
       "layout": "4房3廳3衛",
       "rooms": 4,
@@ -11700,7 +11855,7 @@
       "totalPing": 23.61,
       "mainPing": 18.43,
       "unitPriceWan": 84.6,
-      "ageYears": 32.6,
+      "ageYears": 32.7,
       "floor": "7/8樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -14248,65 +14403,11 @@
       "mrtPrecision": "exact"
     },
     {
-      "id": "sy_4305YC",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "文山區",
-      "title": "【希伯崙】光與綠的圓舞曲",
-      "address": "台北市文山區福興路",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3500.0,
-      "siteOriginPriceWan": 3600.0,
-      "carPriceWan": 220.0,
-      "totalPing": 55.47,
-      "mainPing": 26.43,
-      "unitPriceWan": 75.6,
-      "ageYears": 1.0,
-      "floor": "3/5樓",
-      "layout": "4房2廳2衛",
-      "rooms": 4,
-      "parking": "1個坡道平面(車位總價：220萬)",
-      "tags": [
-        "店長推薦",
-        "含車位"
-      ],
-      "url": "https://www.sinyi.com.tw/buy/house/4305YC",
-      "image": "https://res.sinyi.com.tw/buy/4305YC/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": false,
-      "priceDropWan": 100.0,
-      "priceDropSource": "site",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3500.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": 11.7,
-      "carPing": 12.09,
-      "hasParking": true,
-      "parkingCategory": "坡道平面",
-      "rawUnitPriceWan": 63.1,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 220萬 / 12.09坪",
-      "nearestMrt": "辛亥",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 682,
-      "mrtWalkMin": 11,
-      "mrtPrecision": "exact"
-    },
-    {
       "id": "sy_7396SP",
       "source": "信義房屋",
       "sourceKey": "sinyi",
       "district": "中山區",
-      "title": "１２／０４中午１２點開放",
+      "title": "１２／２８早上１０點開放",
       "address": "台北市中山區長安東路一段",
       "community": "",
       "buildingType": "電梯華廈",
@@ -14417,7 +14518,7 @@
       "totalPing": 34.0,
       "mainPing": 19.83,
       "unitPriceWan": 93.5,
-      "ageYears": 7.4,
+      "ageYears": 7.5,
       "floor": "4/5樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -26499,56 +26600,6 @@
       "unitPriceNote": "已扣車位 150萬 / 8.04坪"
     },
     {
-      "id": "sy_9428JJ",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "內湖區",
-      "title": "基河美妝一樓",
-      "address": "台北市內湖區行善路",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3166.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 39.28,
-      "mainPing": 25.2,
-      "unitPriceWan": 80.6,
-      "ageYears": 29.6,
-      "floor": "1/9樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "",
-      "tags": [],
-      "url": "https://www.sinyi.com.tw/buy/house/9428JJ",
-      "image": "https://res.sinyi.com.tw/buy/9428JJ/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": false,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3166.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": -3.2,
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 80.6,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位",
-      "nearestMrt": "松山",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 658,
-      "mrtWalkMin": 10,
-      "mrtPrecision": "exact"
-    },
-    {
       "id": "yc_7638294",
       "source": "永慶房仲網",
       "sourceKey": "yungching",
@@ -26878,7 +26929,7 @@
       "totalPing": 34.2,
       "mainPing": 25.47,
       "unitPriceWan": 84.2,
-      "ageYears": 42.4,
+      "ageYears": 42.5,
       "floor": "5/7樓",
       "layout": "3房2廳2衛",
       "rooms": 3,
@@ -29269,7 +29320,7 @@
       "totalPing": 28.83,
       "mainPing": 16.49,
       "unitPriceWan": 89.8,
-      "ageYears": 20.4,
+      "ageYears": 20.5,
       "floor": "7/9樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -29622,7 +29673,7 @@
       "source": "信義房屋",
       "sourceKey": "sinyi",
       "district": "中山區",
-      "title": "捷運行天宮２房２衛華廈",
+      "title": "捷運行天宮採光明亮華廈",
       "address": "台北市中山區吉林路",
       "community": "",
       "buildingType": "電梯華廈",
@@ -31754,7 +31805,7 @@
       "totalPing": 33.35,
       "mainPing": 19.46,
       "unitPriceWan": 93.8,
-      "ageYears": 7.4,
+      "ageYears": 7.5,
       "floor": "2/5樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -31807,7 +31858,7 @@
       "totalPing": 36.72,
       "mainPing": 19.3,
       "unitPriceWan": 97.5,
-      "ageYears": 16.7,
+      "ageYears": 16.8,
       "floor": "4/7樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -32166,56 +32217,6 @@
       "rawUnitPriceWan": 88.8,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "無車位"
-    },
-    {
-      "id": "sy_3650YF",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "中山區",
-      "title": "松江路捷運華廈３房２衛",
-      "address": "台北市中山區松江路",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3088.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 31.73,
-      "mainPing": 31.73,
-      "unitPriceWan": 97.3,
-      "ageYears": 49.9,
-      "floor": "4/6樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "",
-      "tags": [],
-      "url": "https://www.sinyi.com.tw/buy/house/3650YF",
-      "image": "https://res.sinyi.com.tw/buy/3650YF/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": false,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3088.0
-        }
-      ],
-      "districtMoiAvg": 85.1,
-      "districtMoiMedian": 81.9,
-      "vsMoiPct": 14.3,
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 97.3,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位",
-      "nearestMrt": "行天宮",
-      "nearestMrtLines": [
-        "中和新蘆線"
-      ],
-      "mrtDistanceM": 341,
-      "mrtWalkMin": 5,
-      "mrtPrecision": "exact"
     },
     {
       "id": "yc_6798054",
@@ -33195,7 +33196,7 @@
       "totalPing": 23.36,
       "mainPing": 15.56,
       "unitPriceWan": 102.2,
-      "ageYears": 20.4,
+      "ageYears": 20.5,
       "floor": "7/9樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -34651,7 +34652,7 @@
       "totalPing": 22.3,
       "mainPing": 12.2,
       "unitPriceWan": 103.5,
-      "ageYears": 7.4,
+      "ageYears": 7.5,
       "floor": "3/3樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -37055,59 +37056,6 @@
       "unitPriceNote": "無車位"
     },
     {
-      "id": "sy_8228CU",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "文山區",
-      "title": "全新落成樹語院四房車位",
-      "address": "台北市文山區秀明路一段",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3880.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 280.0,
-      "totalPing": 47.62,
-      "mainPing": 25.7,
-      "unitPriceWan": 94.3,
-      "ageYears": 1.0,
-      "floor": "3/5樓",
-      "layout": "4房2廳2衛",
-      "rooms": 4,
-      "parking": "1個坡道平面(車位總價：280萬)",
-      "tags": [
-        "含車位"
-      ],
-      "url": "https://www.sinyi.com.tw/buy/house/8228CU",
-      "image": "https://res.sinyi.com.tw/buy/8228CU/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": false,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3880.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": 39.3,
-      "carPing": 9.45,
-      "hasParking": true,
-      "parkingCategory": "坡道平面",
-      "rawUnitPriceWan": 81.5,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 280萬 / 9.45坪",
-      "nearestMrt": "萬芳社區",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 751,
-      "mrtWalkMin": 12,
-      "mrtPrecision": "exact"
-    },
-    {
       "id": "yc_7591998",
       "source": "永慶房仲網",
       "sourceKey": "yungching",
@@ -37927,60 +37875,6 @@
       "rawUnitPriceWan": 100.1,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "已扣車位 250萬 / 8.32坪"
-    },
-    {
-      "id": "sy_4422HC",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "內湖區",
-      "title": "美妝★景觀★麗山兩房車位",
-      "address": "台北市內湖區港華街",
-      "community": "MORE123",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3680.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 250.0,
-      "totalPing": 36.79,
-      "mainPing": 15.44,
-      "unitPriceWan": 120.5,
-      "ageYears": 14.6,
-      "floor": "6/10樓",
-      "layout": "2房2廳1衛",
-      "rooms": 2,
-      "parking": "1個升降平面(車位總價：250萬)",
-      "tags": [
-        "店長推薦",
-        "含車位"
-      ],
-      "url": "https://www.sinyi.com.tw/buy/house/4422HC",
-      "image": "https://res.sinyi.com.tw/buy/4422HC/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": false,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3680.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": 44.7,
-      "carPing": 8.32,
-      "hasParking": true,
-      "parkingCategory": "升降平面",
-      "rawUnitPriceWan": 100.0,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 250萬 / 8.32坪",
-      "nearestMrt": "港墘",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 408,
-      "mrtWalkMin": 6,
-      "mrtPrecision": "exact"
     },
     {
       "id": "yc_7355831",

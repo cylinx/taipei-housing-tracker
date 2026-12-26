@@ -5090,5 +5090,41 @@
     "mainPing": 21.43,
     "floor": "1/7樓",
     "siteUniPrice": null
+  },
+  "sy_0001DF": {
+    "detailV2": true,
+    "lat": 25.057431,
+    "lng": 121.579756,
+    "isParking": true,
+    "parking": "1個坡道機械(車位總價：200萬)",
+    "carPriceWan": 200.0,
+    "carPing": 9.96,
+    "mainPing": 22.75,
+    "floor": "6/6樓",
+    "siteUniPrice": null
+  },
+  "sy_9871CY": {
+    "detailV2": true,
+    "lat": 24.995673,
+    "lng": 121.554531,
+    "isParking": false,
+    "parking": "",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 31.22,
+    "floor": "4/8樓",
+    "siteUniPrice": null
+  },
+  "sy_4071CD": {
+    "detailV2": true,
+    "lat": 24.997683291973,
+    "lng": 121.53884408333,
+    "isParking": true,
+    "parking": "1個坡道平面",
+    "carPriceWan": null,
+    "carPing": null,
+    "mainPing": 23.28,
+    "floor": "10/10樓",
+    "siteUniPrice": null
   }
 }
