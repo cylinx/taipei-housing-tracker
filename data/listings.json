@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:31:10+08:00",
+  "updatedAt": "2026-12-27T14:22:01+08:00",
   "filters": {
     "districts": [
       "中山區",
@@ -20,7 +20,7 @@
     "maxAgeYears": null
   },
   "totalCount": 743,
-  "newCount": 24,
+  "newCount": 8,
   "priceDropCount": 340,
   "sourceStatus": {
     "yungching": {
@@ -44,60 +44,10 @@
       "status": "ok",
       "count": 321,
       "errors": [],
-      "updatedAt": "2026-12-26T14:31:10+08:00"
+      "updatedAt": "2026-12-27T14:22:01+08:00"
     }
   },
   "listings": [
-    {
-      "id": "yc_7230099",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "文山區",
-      "title": "樟新河堤大一樓",
-      "address": "台北市文山區樟新街",
-      "community": "正翔華廈",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3480.0,
-      "siteOriginPriceWan": 3688.0,
-      "carPriceWan": null,
-      "totalPing": 59.27,
-      "mainPing": 27.79,
-      "unitPriceWan": 58.7,
-      "ageYears": 35.5,
-      "floor": "B1~1/9樓",
-      "layout": "5房3廳3衛",
-      "rooms": 5,
-      "parking": "",
-      "tags": [],
-      "url": "https://buy.yungching.com.tw/house/7230099",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsrlp59fHVBWrN88w-DeJPUiAAU42jqBAT6ilD9N_AAY4YrCsz6pfVjqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 208.0,
-      "priceDropSource": "site",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3480.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": -13.3,
-      "nearestMrt": "七張",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 1314,
-      "mrtWalkMin": 21,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 58.7,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
     {
       "id": "sy_6328SH",
       "source": "信義房屋",
@@ -149,58 +99,6 @@
       "mrtPrecision": "exact"
     },
     {
-      "id": "yc_7582579",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "文山區",
-      "title": "首購高樓電梯兩房",
-      "address": "台北市文山區福興路",
-      "community": "仙綠",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 1318.0,
-      "siteOriginPriceWan": 1368.0,
-      "carPriceWan": null,
-      "totalPing": 20.56,
-      "mainPing": 15.72,
-      "unitPriceWan": 64.1,
-      "ageYears": 31.1,
-      "floor": "8/8樓",
-      "layout": "2房2廳1衛",
-      "rooms": 2,
-      "parking": "",
-      "tags": [
-        "近捷運辛亥站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7582579",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCttYaWz70IEM73XAk1R16CKsyYq3zHcca645SRVCnXS5hHsx53dTNO2qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 50.0,
-      "priceDropSource": "site",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 1318.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": -5.3,
-      "nearestMrt": "辛亥",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 748,
-      "mrtWalkMin": 12,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 64.1,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
-    {
       "id": "sy_9871CY",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -249,60 +147,6 @@
       "mrtDistanceM": 551,
       "mrtWalkMin": 9,
       "mrtPrecision": "exact"
-    },
-    {
-      "id": "yc_7193831",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "中山區",
-      "title": "近捷運｜近全聯｜電梯3房｜頂佳大空間｜8米巷",
-      "address": "台北市中山區松江路",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3980.0,
-      "siteOriginPriceWan": 4180.0,
-      "carPriceWan": null,
-      "totalPing": 37.03,
-      "mainPing": 35.37,
-      "unitPriceWan": 107.5,
-      "ageYears": 45.7,
-      "floor": "7/7樓",
-      "layout": "4房3廳3衛",
-      "rooms": 4,
-      "parking": "",
-      "tags": [
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運行天宮站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7193831",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvVm2glfDCYBvfSYwOIwdYbde0J7t6qybJ2cNTR_vCYTo8YNV3ZG4IjqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 200.0,
-      "priceDropSource": "site",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3980.0
-        }
-      ],
-      "districtMoiAvg": 85.1,
-      "districtMoiMedian": 81.9,
-      "vsMoiPct": 26.3,
-      "nearestMrt": "行天宮",
-      "nearestMrtLines": [
-        "中和新蘆線"
-      ],
-      "mrtDistanceM": 324,
-      "mrtWalkMin": 5,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 107.5,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
     },
     {
       "id": "sy_0517KF",
@@ -356,219 +200,6 @@
       "mrtPrecision": "exact"
     },
     {
-      "id": "yc_6931353",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "中正區",
-      "title": "小南門面寬店辦｜植物園文教靜巷｜稀有延平南路辦公",
-      "address": "台北市中正區延平南路",
-      "community": "中華大廈",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3980.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 51.98,
-      "mainPing": 28.61,
-      "unitPriceWan": 76.6,
-      "ageYears": 50.5,
-      "floor": "B1~1/7樓",
-      "layout": "2房1廳1衛",
-      "rooms": 2,
-      "parking": "",
-      "tags": [
-        "有天然瓦斯",
-        "正面大馬路",
-        "近捷運小南門站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/6931353",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtCZ6QQhbddWI31HTEPPLKwYM_ikZmY8MtFKXOywXelgpj9RHUfx0qcqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3980.0
-        }
-      ],
-      "districtMoiAvg": 108.1,
-      "districtMoiMedian": 100.5,
-      "vsMoiPct": -29.1,
-      "nearestMrt": "小南門",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 342,
-      "mrtWalkMin": 5,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 76.6,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
-    {
-      "id": "yc_7633683",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "文山區",
-      "title": "未來捷運明星學區綠野山莊美景平車",
-      "address": "台北市文山區萬壽路",
-      "community": "綠野山莊",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 2488.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 210.0,
-      "totalPing": 54.9,
-      "mainPing": 35.71,
-      "unitPriceWan": 53.7,
-      "ageYears": 31.0,
-      "floor": "9/15樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "坡道平面車位",
-      "tags": [
-        "新上"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7633683",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt2gv0XFEcGEA4tqbI3G03_JH12EIz8cUU5N7WgA3MhPxDCmyMxKlwiqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2488.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": -20.7,
-      "nearestMrt": "動物園",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 1009,
-      "mrtWalkMin": 16,
-      "mrtPrecision": "road",
-      "carPing": 12.51,
-      "hasParking": true,
-      "parkingCategory": "坡道平面",
-      "rawUnitPriceWan": 45.3,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 210萬 / 12.51坪"
-    },
-    {
-      "id": "yc_7619927",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "南港區",
-      "title": "南港花園電梯三房",
-      "address": "台北市南港區福德街",
-      "community": "南港國宅",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 2838.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 38.86,
-      "mainPing": 23.72,
-      "unitPriceWan": 73.0,
-      "ageYears": 28.6,
-      "floor": "8/19樓",
-      "layout": "3房2廳1衛",
-      "rooms": 3,
-      "parking": "",
-      "tags": [
-        "新上",
-        "有天然瓦斯"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7619927",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvukcTBkvKAiRjF6m9FLO771Uckk3H1BdgJRpmeUk1DMgjTfCP2pkF1qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2838.0
-        }
-      ],
-      "districtMoiAvg": 86.2,
-      "districtMoiMedian": 86.9,
-      "vsMoiPct": -15.3,
-      "nearestMrt": "後山埤",
-      "nearestMrtLines": [
-        "板南線"
-      ],
-      "mrtDistanceM": 930,
-      "mrtWalkMin": 15,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 73.0,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
-    {
-      "id": "yc_7650668",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "松山區",
-      "title": "興安高樓101",
-      "address": "台北市松山區復興北路",
-      "community": "興安國宅-東區",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 2888.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 31.41,
-      "mainPing": 24.77,
-      "unitPriceWan": 91.9,
-      "ageYears": 41.6,
-      "floor": "14/14樓",
-      "layout": "2房2廳1衛",
-      "rooms": 2,
-      "parking": "",
-      "tags": [
-        "新上"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7650668",
-      "image": "https://cdn.yungching.com.tw/yc/common/images/yc-processing.webp",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2888.0
-        }
-      ],
-      "districtMoiAvg": 98.6,
-      "districtMoiMedian": 96.9,
-      "vsMoiPct": -6.8,
-      "nearestMrt": "南京復興",
-      "nearestMrtLines": [
-        "松山新店線",
-        "文湖線"
-      ],
-      "mrtDistanceM": 424,
-      "mrtWalkMin": 7,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 91.9,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
-    {
       "id": "sy_9721TX",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -618,60 +249,6 @@
       "mrtDistanceM": 499,
       "mrtWalkMin": 8,
       "mrtPrecision": "exact"
-    },
-    {
-      "id": "yc_7516469",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "松山區",
-      "title": "南京三民朝南採光電梯三房空間",
-      "address": "台北市松山區南京東路五段",
-      "community": "嘉興華廈",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 2998.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 30.3,
-      "mainPing": 30.3,
-      "unitPriceWan": 98.9,
-      "ageYears": 45.9,
-      "floor": "2/7樓",
-      "layout": "2房2廳2衛",
-      "rooms": 2,
-      "parking": "",
-      "tags": [
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運南京三民站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7516469",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtWL5WLGbs1J3vGX3lIUCFMVZASWJrpGvLPU4eAEXkMARjuTSoibisaqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2998.0
-        }
-      ],
-      "districtMoiAvg": 98.6,
-      "districtMoiMedian": 96.9,
-      "vsMoiPct": 0.3,
-      "nearestMrt": "南京三民",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 259,
-      "mrtWalkMin": 4,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 98.9,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
     },
     {
       "id": "sy_8902TY",
@@ -728,116 +305,6 @@
       "mrtPrecision": "exact"
     },
     {
-      "id": "yc_7480125",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "內湖區",
-      "title": "東湖名宅｜禾碩星田裝潢三房｜車位可停休旅｜面綠意",
-      "address": "台北市內湖區康樂街",
-      "community": "禾碩星田",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 3988.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 360.0,
-      "totalPing": 52.65,
-      "mainPing": 25.33,
-      "unitPriceWan": 86.6,
-      "ageYears": 13.9,
-      "floor": "4/14樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "兩個以上車位",
-      "tags": [
-        "廁所有窗",
-        "有天然瓦斯",
-        "房間都有窗"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7480125",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsXEq4wILpnU3wLWfFRejPdED_9jM_erBgJA8HaEFC6T7l1jqqq413cqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3988.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": 4.0,
-      "nearestMrt": "東湖",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 717,
-      "mrtWalkMin": 11,
-      "mrtPrecision": "road",
-      "carPing": 10.75,
-      "hasParking": true,
-      "parkingCategory": "其他車位",
-      "rawUnitPriceWan": 75.7,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 360萬 / 10.75坪"
-    },
-    {
-      "id": "yc_7591743",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "內湖區",
-      "title": "雅曼尼莊園四房車",
-      "address": "台北市內湖區民權東路六段",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3480.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 37.75,
-      "mainPing": 34.9,
-      "unitPriceWan": 92.2,
-      "ageYears": 26.7,
-      "floor": "1/5樓",
-      "layout": "4房2廳2衛",
-      "rooms": 4,
-      "parking": "",
-      "tags": [
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運SB08站",
-        "近捷運SB09站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7591743",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCu3ztZ4H3ugsD8Zcr0fGTpfr98b-UwRXDGtlw2tqi1ZFjIM_dywfg3SqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3480.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": 10.7,
-      "nearestMrt": "葫洲",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 1007,
-      "mrtWalkMin": 16,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 92.2,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
-    },
-    {
       "id": "sy_0001DF",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -888,56 +355,6 @@
       ],
       "mrtDistanceM": 840,
       "mrtWalkMin": 13,
-      "mrtPrecision": "exact"
-    },
-    {
-      "id": "sy_9179YG",
-      "source": "信義房屋",
-      "sourceKey": "sinyi",
-      "district": "中山區",
-      "title": "福豐大樓近行天宮電梯三房",
-      "address": "台北市中山區松江路",
-      "community": "",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 3500.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 37.03,
-      "mainPing": 35.37,
-      "unitPriceWan": 94.5,
-      "ageYears": 45.7,
-      "floor": "4/7樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "",
-      "tags": [],
-      "url": "https://www.sinyi.com.tw/buy/house/9179YG",
-      "image": "https://res.sinyi.com.tw/buy/9179YG/smallimg/A.JPG",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3500.0
-        }
-      ],
-      "districtMoiAvg": 85.1,
-      "districtMoiMedian": 81.9,
-      "vsMoiPct": 11.0,
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 94.5,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位",
-      "nearestMrt": "行天宮",
-      "nearestMrtLines": [
-        "中和新蘆線"
-      ],
-      "mrtDistanceM": 252,
-      "mrtWalkMin": 4,
       "mrtPrecision": "exact"
     },
     {
@@ -993,173 +410,6 @@
       "mrtPrecision": "exact"
     },
     {
-      "id": "yc_7443481",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "內湖區",
-      "title": "獨家翔譽愛力｜近捷運松山站｜兩房平面車｜衛浴開窗",
-      "address": "台北市內湖區新明路",
-      "community": "翔譽愛力",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 2468.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 250.0,
-      "totalPing": 32.19,
-      "mainPing": 13.73,
-      "unitPriceWan": 96.0,
-      "ageYears": 7.6,
-      "floor": "4/20樓",
-      "layout": "2房1廳1衛",
-      "rooms": 2,
-      "parking": "坡道平面車位",
-      "tags": [
-        "廁所有窗",
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運松山站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7443481",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvVIUoqVH_wbyGLDyep9iKKrJ2zvwX4NhUB1TQDr3BCYWJJhiqyCxwMqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2468.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": 15.2,
-      "nearestMrt": "昆陽",
-      "nearestMrtLines": [
-        "板南線"
-      ],
-      "mrtDistanceM": 1034,
-      "mrtWalkMin": 16,
-      "mrtPrecision": "road",
-      "carPing": 9.08,
-      "hasParking": true,
-      "parkingCategory": "坡道平面",
-      "rawUnitPriceWan": 76.7,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 250萬 / 9.08坪"
-    },
-    {
-      "id": "yc_7300843",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "文山區",
-      "title": "台大羅斯福邊間挑高採光裝潢三房車",
-      "address": "台北市文山區萬盛街",
-      "community": "JR羅斯福",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 2698.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 230.0,
-      "totalPing": 38.51,
-      "mainPing": 15.57,
-      "unitPriceWan": 80.1,
-      "ageYears": 10.3,
-      "floor": "4/8樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "昇降平面車位",
-      "tags": [
-        "廁所有窗",
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運萬隆站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7300843",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCv31tJA5wtBsbq34JRlnjrLKYa0SeXhPIEYXO5G9xN22d360RxCczSMqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 2698.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": 18.3,
-      "nearestMrt": "萬隆",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 574,
-      "mrtWalkMin": 9,
-      "mrtPrecision": "road",
-      "carPing": 7.7,
-      "hasParking": true,
-      "parkingCategory": "升降平面",
-      "rawUnitPriceWan": 70.1,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 230萬 / 7.7坪"
-    },
-    {
-      "id": "yc_7512029",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "文山區",
-      "title": "靜心中小學,香榭月桂美妝景觀三房",
-      "address": "台北市文山區興隆路二段",
-      "community": "太平洋盛宴月桂莊園",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 3788.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 190.0,
-      "totalPing": 48.21,
-      "mainPing": 28.63,
-      "unitPriceWan": 82.6,
-      "ageYears": 12.3,
-      "floor": "8/13樓",
-      "layout": "3房2廳2衛",
-      "rooms": 3,
-      "parking": "平移/機械車位",
-      "tags": [
-        "廁所有窗",
-        "有天然瓦斯",
-        "房間都有窗"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7512029",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtYvRrI8Omp9vPsLtr_7Ucmh5Q37TrUb0jgBdciahDmzZNdztpx87I2qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQ7B1phpHz8Gf1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 3788.0
-        }
-      ],
-      "districtMoiAvg": 67.7,
-      "districtMoiMedian": 67.3,
-      "vsMoiPct": 22.0,
-      "nearestMrt": "萬隆",
-      "nearestMrtLines": [
-        "松山新店線"
-      ],
-      "mrtDistanceM": 785,
-      "mrtWalkMin": 12,
-      "mrtPrecision": "road",
-      "carPing": 4.63,
-      "hasParking": true,
-      "parkingCategory": "機械/塔式",
-      "rawUnitPriceWan": 78.6,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 190萬 / 4.63坪"
-    },
-    {
       "id": "sy_3817LZ",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -1208,116 +458,6 @@
       "mrtDistanceM": 737,
       "mrtWalkMin": 12,
       "mrtPrecision": "exact"
-    },
-    {
-      "id": "yc_7584318",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "大同區",
-      "title": "近中山捷運站平面兩房加車位",
-      "address": "台北市大同區寧夏路",
-      "community": "星光環",
-      "buildingType": "電梯大樓",
-      "rawType": "住宅大樓",
-      "priceWan": 1988.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": 150.0,
-      "totalPing": 22.85,
-      "mainPing": 10.74,
-      "unitPriceWan": 101.5,
-      "ageYears": 15.1,
-      "floor": "6/13樓",
-      "layout": "2房1廳1衛",
-      "rooms": 2,
-      "parking": "昇降機械車位",
-      "tags": [
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運中山站",
-        "近捷運SB01站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7584318",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsFKlpSlZMD4xJSYZlpf2ndgXq_3ac2hMKqAFn8EGLyImUTpg5eo2_3qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 1988.0
-        }
-      ],
-      "districtMoiAvg": 79.7,
-      "districtMoiMedian": 82.6,
-      "vsMoiPct": 27.4,
-      "nearestMrt": "大橋頭",
-      "nearestMrtLines": [
-        "中和新蘆線"
-      ],
-      "mrtDistanceM": 351,
-      "mrtWalkMin": 5,
-      "mrtPrecision": "road",
-      "carPing": 4.75,
-      "hasParking": true,
-      "parkingCategory": "機械/塔式",
-      "rawUnitPriceWan": 87.0,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "已扣車位 150萬 / 4.75坪"
-    },
-    {
-      "id": "yc_7488745",
-      "source": "永慶房仲網",
-      "sourceKey": "yungching",
-      "district": "內湖區",
-      "title": "大湖捷運站裝潢新拎包入住萬坪公園旁2房",
-      "address": "台北市內湖區大湖山莊街",
-      "community": "湖邦貴族",
-      "buildingType": "電梯華廈",
-      "rawType": "華廈",
-      "priceWan": 1398.0,
-      "siteOriginPriceWan": null,
-      "carPriceWan": null,
-      "totalPing": 12.67,
-      "mainPing": 9.39,
-      "unitPriceWan": 110.3,
-      "ageYears": 34.4,
-      "floor": "2/6樓",
-      "layout": "2房2廳1衛",
-      "rooms": 2,
-      "parking": "",
-      "tags": [
-        "有天然瓦斯",
-        "房間都有窗",
-        "近捷運大湖公園站"
-      ],
-      "url": "https://buy.yungching.com.tw/house/7488745",
-      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvOtqo4zCUDXt8xNOcpMpg8XmbLCfW6fX6CgDXOQlUz9DJ9VVDbRLORqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
-      "firstSeen": "2026-12-23",
-      "isNew": true,
-      "priceDropWan": 0,
-      "priceDropSource": "",
-      "priceHistory": [
-        {
-          "date": "2026-12-23",
-          "priceWan": 1398.0
-        }
-      ],
-      "districtMoiAvg": 83.3,
-      "districtMoiMedian": 83.4,
-      "vsMoiPct": 32.4,
-      "nearestMrt": "大湖公園",
-      "nearestMrtLines": [
-        "文湖線"
-      ],
-      "mrtDistanceM": 506,
-      "mrtWalkMin": 8,
-      "mrtPrecision": "road",
-      "hasParking": false,
-      "parkingCategory": "無車位",
-      "rawUnitPriceWan": 110.3,
-      "unitPriceExcludesParking": true,
-      "unitPriceNote": "無車位"
     },
     {
       "id": "yc_7402267",
@@ -1976,7 +1116,7 @@
       "totalPing": 69.61,
       "mainPing": 62.93,
       "unitPriceWan": 51.6,
-      "ageYears": 49.0,
+      "ageYears": 49.1,
       "floor": "2/7樓",
       "layout": "4房2廳2衛",
       "rooms": 4,
@@ -5282,7 +4422,7 @@
       "totalPing": 57.48,
       "mainPing": 28.61,
       "unitPriceWan": 57.7,
-      "ageYears": 19.2,
+      "ageYears": 19.3,
       "floor": "3/10樓",
       "layout": "3房2廳2衛",
       "rooms": 3,
@@ -6008,6 +5148,56 @@
       "mrtDistanceM": 2207,
       "mrtWalkMin": 34,
       "mrtPrecision": "exact"
+    },
+    {
+      "id": "yc_7230099",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "文山區",
+      "title": "樟新河堤大一樓",
+      "address": "台北市文山區樟新街",
+      "community": "正翔華廈",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3480.0,
+      "siteOriginPriceWan": 3688.0,
+      "carPriceWan": null,
+      "totalPing": 59.27,
+      "mainPing": 27.79,
+      "unitPriceWan": 58.7,
+      "ageYears": 35.5,
+      "floor": "B1~1/9樓",
+      "layout": "5房3廳3衛",
+      "rooms": 5,
+      "parking": "",
+      "tags": [],
+      "url": "https://buy.yungching.com.tw/house/7230099",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsrlp59fHVBWrN88w-DeJPUiAAU42jqBAT6ilD9N_AAY4YrCsz6pfVjqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 208.0,
+      "priceDropSource": "site",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3480.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": -13.3,
+      "nearestMrt": "七張",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 1314,
+      "mrtWalkMin": 21,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 58.7,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
     },
     {
       "id": "sy_7152TY",
@@ -9580,6 +8770,58 @@
       "hasParking": false,
       "parkingCategory": "無車位",
       "rawUnitPriceWan": 93.0,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
+      "id": "yc_7582579",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "文山區",
+      "title": "首購高樓電梯兩房",
+      "address": "台北市文山區福興路",
+      "community": "仙綠",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 1318.0,
+      "siteOriginPriceWan": 1368.0,
+      "carPriceWan": null,
+      "totalPing": 20.56,
+      "mainPing": 15.72,
+      "unitPriceWan": 64.1,
+      "ageYears": 31.1,
+      "floor": "8/8樓",
+      "layout": "2房2廳1衛",
+      "rooms": 2,
+      "parking": "",
+      "tags": [
+        "近捷運辛亥站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7582579",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCttYaWz70IEM73XAk1R16CKsyYq3zHcca645SRVCnXS5hHsx53dTNO2qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 50.0,
+      "priceDropSource": "site",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 1318.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": -5.3,
+      "nearestMrt": "辛亥",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 748,
+      "mrtWalkMin": 12,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 64.1,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "無車位"
     },
@@ -17228,6 +16470,60 @@
       "mrtPrecision": "exact"
     },
     {
+      "id": "yc_7193831",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "中山區",
+      "title": "近捷運｜近全聯｜電梯3房｜頂佳大空間｜8米巷",
+      "address": "台北市中山區松江路",
+      "community": "",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3980.0,
+      "siteOriginPriceWan": 4180.0,
+      "carPriceWan": null,
+      "totalPing": 37.03,
+      "mainPing": 35.37,
+      "unitPriceWan": 107.5,
+      "ageYears": 45.7,
+      "floor": "7/7樓",
+      "layout": "4房3廳3衛",
+      "rooms": 4,
+      "parking": "",
+      "tags": [
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運行天宮站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7193831",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvVm2glfDCYBvfSYwOIwdYbde0J7t6qybJ2cNTR_vCYTo8YNV3ZG4IjqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 200.0,
+      "priceDropSource": "site",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3980.0
+        }
+      ],
+      "districtMoiAvg": 85.1,
+      "districtMoiMedian": 81.9,
+      "vsMoiPct": 26.3,
+      "nearestMrt": "行天宮",
+      "nearestMrtLines": [
+        "中和新蘆線"
+      ],
+      "mrtDistanceM": 324,
+      "mrtWalkMin": 5,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 107.5,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
       "id": "sy_5869KT",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -18194,7 +17490,7 @@
       "source": "信義房屋",
       "sourceKey": "sinyi",
       "district": "中正區",
-      "title": "羅丹光亮角間美妝二房",
+      "title": "羅丹明美富居書卷二房",
       "address": "台北市中正區羅斯福路三段",
       "community": "羅丹",
       "buildingType": "電梯華廈",
@@ -20064,6 +19360,60 @@
       "mrtPrecision": "exact"
     },
     {
+      "id": "yc_6931353",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "中正區",
+      "title": "小南門面寬店辦｜植物園文教靜巷｜稀有延平南路辦公",
+      "address": "台北市中正區延平南路",
+      "community": "中華大廈",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3980.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 51.98,
+      "mainPing": 28.61,
+      "unitPriceWan": 76.6,
+      "ageYears": 50.5,
+      "floor": "B1~1/7樓",
+      "layout": "2房1廳1衛",
+      "rooms": 2,
+      "parking": "",
+      "tags": [
+        "有天然瓦斯",
+        "正面大馬路",
+        "近捷運小南門站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/6931353",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtCZ6QQhbddWI31HTEPPLKwYM_ikZmY8MtFKXOywXelgpj9RHUfx0qcqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3980.0
+        }
+      ],
+      "districtMoiAvg": 108.1,
+      "districtMoiMedian": 100.5,
+      "vsMoiPct": -29.1,
+      "nearestMrt": "小南門",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 342,
+      "mrtWalkMin": 5,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 76.6,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
       "id": "sy_1356UN",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -21286,7 +20636,7 @@
       "totalPing": 46.47,
       "mainPing": 42.63,
       "unitPriceWan": 59.8,
-      "ageYears": 49.0,
+      "ageYears": 49.1,
       "floor": "2/7樓",
       "layout": "3房2廳2衛",
       "rooms": 3,
@@ -21749,6 +21099,59 @@
       "rawUnitPriceWan": 54.2,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "已扣車位 280萬 / 10.67坪"
+    },
+    {
+      "id": "yc_7633683",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "文山區",
+      "title": "未來捷運明星學區綠野山莊美景平車",
+      "address": "台北市文山區萬壽路",
+      "community": "綠野山莊",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 2488.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 210.0,
+      "totalPing": 54.9,
+      "mainPing": 35.71,
+      "unitPriceWan": 53.7,
+      "ageYears": 31.0,
+      "floor": "9/15樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "坡道平面車位",
+      "tags": [
+        "新上"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7633683",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt2gv0XFEcGEA4tqbI3G03_JH12EIz8cUU5N7WgA3MhPxDCmyMxKlwiqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2488.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": -20.7,
+      "nearestMrt": "動物園",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 1009,
+      "mrtWalkMin": 16,
+      "mrtPrecision": "road",
+      "carPing": 12.51,
+      "hasParking": true,
+      "parkingCategory": "坡道平面",
+      "rawUnitPriceWan": 45.3,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 210萬 / 12.51坪"
     },
     {
       "id": "yc_7608093",
@@ -22917,6 +22320,59 @@
       "unitPriceNote": "無車位"
     },
     {
+      "id": "yc_7619927",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "南港區",
+      "title": "南港花園電梯三房",
+      "address": "台北市南港區福德街",
+      "community": "南港國宅",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 2838.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 38.86,
+      "mainPing": 23.72,
+      "unitPriceWan": 73.0,
+      "ageYears": 28.6,
+      "floor": "8/19樓",
+      "layout": "3房2廳1衛",
+      "rooms": 3,
+      "parking": "",
+      "tags": [
+        "新上",
+        "有天然瓦斯"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7619927",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvukcTBkvKAiRjF6m9FLO771Uckk3H1BdgJRpmeUk1DMgjTfCP2pkF1qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2838.0
+        }
+      ],
+      "districtMoiAvg": 86.2,
+      "districtMoiMedian": 86.9,
+      "vsMoiPct": -15.3,
+      "nearestMrt": "後山埤",
+      "nearestMrtLines": [
+        "板南線"
+      ],
+      "mrtDistanceM": 930,
+      "mrtWalkMin": 15,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 73.0,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
       "id": "sy_0375VH",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -24041,7 +23497,7 @@
       "totalPing": 44.93,
       "mainPing": 28.78,
       "unitPriceWan": 59.8,
-      "ageYears": 31.6,
+      "ageYears": 31.7,
       "floor": "4/9樓",
       "layout": "3房2廳2衛",
       "rooms": 3,
@@ -25594,6 +25050,59 @@
       "mrtDistanceM": 619,
       "mrtWalkMin": 10,
       "mrtPrecision": "exact"
+    },
+    {
+      "id": "yc_7650668",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "松山區",
+      "title": "興安高樓101",
+      "address": "台北市松山區復興北路",
+      "community": "興安國宅-東區",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 2888.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 31.41,
+      "mainPing": 24.77,
+      "unitPriceWan": 91.9,
+      "ageYears": 41.6,
+      "floor": "14/14樓",
+      "layout": "2房2廳1衛",
+      "rooms": 2,
+      "parking": "",
+      "tags": [
+        "新上"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7650668",
+      "image": "https://cdn.yungching.com.tw/yc/common/images/yc-processing.webp",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2888.0
+        }
+      ],
+      "districtMoiAvg": 98.6,
+      "districtMoiMedian": 96.9,
+      "vsMoiPct": -6.8,
+      "nearestMrt": "南京復興",
+      "nearestMrtLines": [
+        "松山新店線",
+        "文湖線"
+      ],
+      "mrtDistanceM": 424,
+      "mrtWalkMin": 7,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 91.9,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
     },
     {
       "id": "yc_7480600",
@@ -27969,6 +27478,60 @@
       "unitPriceNote": "已扣車位 200萬 / 10.51坪"
     },
     {
+      "id": "yc_7516469",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "松山區",
+      "title": "南京三民朝南採光電梯三房空間",
+      "address": "台北市松山區南京東路五段",
+      "community": "嘉興華廈",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 2998.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 30.3,
+      "mainPing": 30.3,
+      "unitPriceWan": 98.9,
+      "ageYears": 45.9,
+      "floor": "2/7樓",
+      "layout": "2房2廳2衛",
+      "rooms": 2,
+      "parking": "",
+      "tags": [
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運南京三民站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7516469",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtWL5WLGbs1J3vGX3lIUCFMVZASWJrpGvLPU4eAEXkMARjuTSoibisaqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2998.0
+        }
+      ],
+      "districtMoiAvg": 98.6,
+      "districtMoiMedian": 96.9,
+      "vsMoiPct": 0.3,
+      "nearestMrt": "南京三民",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 259,
+      "mrtWalkMin": 4,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 98.9,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
       "id": "yc_7630568",
       "source": "永慶房仲網",
       "sourceKey": "yungching",
@@ -29251,6 +28814,61 @@
       "mrtPrecision": "exact"
     },
     {
+      "id": "yc_7480125",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "內湖區",
+      "title": "東湖名宅｜禾碩星田裝潢三房｜車位可停休旅｜面綠意",
+      "address": "台北市內湖區康樂街",
+      "community": "禾碩星田",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 3988.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 360.0,
+      "totalPing": 52.65,
+      "mainPing": 25.33,
+      "unitPriceWan": 86.6,
+      "ageYears": 13.9,
+      "floor": "4/14樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "兩個以上車位",
+      "tags": [
+        "廁所有窗",
+        "有天然瓦斯",
+        "房間都有窗"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7480125",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsXEq4wILpnU3wLWfFRejPdED_9jM_erBgJA8HaEFC6T7l1jqqq413cqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3988.0
+        }
+      ],
+      "districtMoiAvg": 83.3,
+      "districtMoiMedian": 83.4,
+      "vsMoiPct": 4.0,
+      "nearestMrt": "東湖",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 717,
+      "mrtWalkMin": 11,
+      "mrtPrecision": "road",
+      "carPing": 10.75,
+      "hasParking": true,
+      "parkingCategory": "其他車位",
+      "rawUnitPriceWan": 75.7,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 360萬 / 10.75坪"
+    },
+    {
       "id": "yc_7569022",
       "source": "永慶房仲網",
       "sourceKey": "yungching",
@@ -29684,7 +29302,7 @@
       "totalPing": 29.21,
       "mainPing": 27.71,
       "unitPriceWan": 89.9,
-      "ageYears": 44.7,
+      "ageYears": 44.8,
       "floor": "2/7樓",
       "layout": "2房2廳2衛",
       "rooms": 2,
@@ -31212,6 +30830,61 @@
       "unitPriceNote": "無車位"
     },
     {
+      "id": "yc_7591743",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "內湖區",
+      "title": "雅曼尼莊園四房車",
+      "address": "台北市內湖區民權東路六段",
+      "community": "",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3480.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 37.75,
+      "mainPing": 34.9,
+      "unitPriceWan": 92.2,
+      "ageYears": 26.7,
+      "floor": "1/5樓",
+      "layout": "4房2廳2衛",
+      "rooms": 4,
+      "parking": "",
+      "tags": [
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運SB08站",
+        "近捷運SB09站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7591743",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCu3ztZ4H3ugsD8Zcr0fGTpfr98b-UwRXDGtlw2tqi1ZFjIM_dywfg3SqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3480.0
+        }
+      ],
+      "districtMoiAvg": 83.3,
+      "districtMoiMedian": 83.4,
+      "vsMoiPct": 10.7,
+      "nearestMrt": "葫洲",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 1007,
+      "mrtWalkMin": 16,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 92.2,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
+    },
+    {
       "id": "sy_1471MY",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -31426,6 +31099,56 @@
       ],
       "mrtDistanceM": 469,
       "mrtWalkMin": 7,
+      "mrtPrecision": "exact"
+    },
+    {
+      "id": "sy_9179YG",
+      "source": "信義房屋",
+      "sourceKey": "sinyi",
+      "district": "中山區",
+      "title": "福豐大樓近行天宮電梯三房",
+      "address": "台北市中山區松江路",
+      "community": "",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 3500.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 37.03,
+      "mainPing": 35.37,
+      "unitPriceWan": 94.5,
+      "ageYears": 45.7,
+      "floor": "4/7樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "",
+      "tags": [],
+      "url": "https://www.sinyi.com.tw/buy/house/9179YG",
+      "image": "https://res.sinyi.com.tw/buy/9179YG/smallimg/A.JPG",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3500.0
+        }
+      ],
+      "districtMoiAvg": 85.1,
+      "districtMoiMedian": 81.9,
+      "vsMoiPct": 11.0,
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 94.5,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位",
+      "nearestMrt": "行天宮",
+      "nearestMrtLines": [
+        "中和新蘆線"
+      ],
+      "mrtDistanceM": 252,
+      "mrtWalkMin": 4,
       "mrtPrecision": "exact"
     },
     {
@@ -32378,6 +32101,62 @@
       "unitPriceNote": "含車位未拆算"
     },
     {
+      "id": "yc_7443481",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "內湖區",
+      "title": "獨家翔譽愛力｜近捷運松山站｜兩房平面車｜衛浴開窗",
+      "address": "台北市內湖區新明路",
+      "community": "翔譽愛力",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 2468.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 250.0,
+      "totalPing": 32.19,
+      "mainPing": 13.73,
+      "unitPriceWan": 96.0,
+      "ageYears": 7.6,
+      "floor": "4/20樓",
+      "layout": "2房1廳1衛",
+      "rooms": 2,
+      "parking": "坡道平面車位",
+      "tags": [
+        "廁所有窗",
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運松山站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7443481",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvVIUoqVH_wbyGLDyep9iKKrJ2zvwX4NhUB1TQDr3BCYWJJhiqyCxwMqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2468.0
+        }
+      ],
+      "districtMoiAvg": 83.3,
+      "districtMoiMedian": 83.4,
+      "vsMoiPct": 15.2,
+      "nearestMrt": "昆陽",
+      "nearestMrtLines": [
+        "板南線"
+      ],
+      "mrtDistanceM": 1034,
+      "mrtWalkMin": 16,
+      "mrtPrecision": "road",
+      "carPing": 9.08,
+      "hasParking": true,
+      "parkingCategory": "坡道平面",
+      "rawUnitPriceWan": 76.7,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 250萬 / 9.08坪"
+    },
+    {
       "id": "sy_3302HT",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -32660,7 +32439,7 @@
       "totalPing": 30.56,
       "mainPing": 16.47,
       "unitPriceWan": 79.0,
-      "ageYears": 26.4,
+      "ageYears": 26.5,
       "floor": "6/9樓",
       "layout": "2房2廳1衛",
       "rooms": 2,
@@ -33126,6 +32905,62 @@
       "rawUnitPriceWan": 60.1,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "已扣車位 220萬 / 12.29坪"
+    },
+    {
+      "id": "yc_7300843",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "文山區",
+      "title": "台大羅斯福邊間挑高採光裝潢三房車",
+      "address": "台北市文山區萬盛街",
+      "community": "JR羅斯福",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 2698.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 230.0,
+      "totalPing": 38.51,
+      "mainPing": 15.57,
+      "unitPriceWan": 80.1,
+      "ageYears": 10.3,
+      "floor": "4/8樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "昇降平面車位",
+      "tags": [
+        "廁所有窗",
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運萬隆站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7300843",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCv31tJA5wtBsbq34JRlnjrLKYa0SeXhPIEYXO5G9xN22d360RxCczSMqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 2698.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": 18.3,
+      "nearestMrt": "萬隆",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 574,
+      "mrtWalkMin": 9,
+      "mrtPrecision": "road",
+      "carPing": 7.7,
+      "hasParking": true,
+      "parkingCategory": "升降平面",
+      "rawUnitPriceWan": 70.1,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 230萬 / 7.7坪"
     },
     {
       "id": "yc_7252089",
@@ -34365,6 +34200,61 @@
       "unitPriceNote": "已扣車位 200萬 / 2.18坪"
     },
     {
+      "id": "yc_7512029",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "文山區",
+      "title": "靜心中小學,香榭月桂美妝景觀三房",
+      "address": "台北市文山區興隆路二段",
+      "community": "太平洋盛宴月桂莊園",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 3788.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 190.0,
+      "totalPing": 48.21,
+      "mainPing": 28.63,
+      "unitPriceWan": 82.6,
+      "ageYears": 12.3,
+      "floor": "8/13樓",
+      "layout": "3房2廳2衛",
+      "rooms": 3,
+      "parking": "平移/機械車位",
+      "tags": [
+        "廁所有窗",
+        "有天然瓦斯",
+        "房間都有窗"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7512029",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtYvRrI8Omp9vPsLtr_7Ucmh5Q37TrUb0jgBdciahDmzZNdztpx87I2qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQ7B1phpHz8Gf1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 3788.0
+        }
+      ],
+      "districtMoiAvg": 67.7,
+      "districtMoiMedian": 67.3,
+      "vsMoiPct": 22.0,
+      "nearestMrt": "萬隆",
+      "nearestMrtLines": [
+        "松山新店線"
+      ],
+      "mrtDistanceM": 785,
+      "mrtWalkMin": 12,
+      "mrtPrecision": "road",
+      "carPing": 4.63,
+      "hasParking": true,
+      "parkingCategory": "機械/塔式",
+      "rawUnitPriceWan": 78.6,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 190萬 / 4.63坪"
+    },
+    {
       "id": "yc_6885003",
       "source": "永慶房仲網",
       "sourceKey": "yungching",
@@ -35390,6 +35280,62 @@
       "mrtPrecision": "exact"
     },
     {
+      "id": "yc_7584318",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "大同區",
+      "title": "近中山捷運站平面兩房加車位",
+      "address": "台北市大同區寧夏路",
+      "community": "星光環",
+      "buildingType": "電梯大樓",
+      "rawType": "住宅大樓",
+      "priceWan": 1988.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": 150.0,
+      "totalPing": 22.85,
+      "mainPing": 10.74,
+      "unitPriceWan": 101.5,
+      "ageYears": 15.1,
+      "floor": "6/13樓",
+      "layout": "2房1廳1衛",
+      "rooms": 2,
+      "parking": "昇降機械車位",
+      "tags": [
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運中山站",
+        "近捷運SB01站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7584318",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsFKlpSlZMD4xJSYZlpf2ndgXq_3ac2hMKqAFn8EGLyImUTpg5eo2_3qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 1988.0
+        }
+      ],
+      "districtMoiAvg": 79.7,
+      "districtMoiMedian": 82.6,
+      "vsMoiPct": 27.4,
+      "nearestMrt": "大橋頭",
+      "nearestMrtLines": [
+        "中和新蘆線"
+      ],
+      "mrtDistanceM": 351,
+      "mrtWalkMin": 5,
+      "mrtPrecision": "road",
+      "carPing": 4.75,
+      "hasParking": true,
+      "parkingCategory": "機械/塔式",
+      "rawUnitPriceWan": 87.0,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "已扣車位 150萬 / 4.75坪"
+    },
+    {
       "id": "sy_3199WX",
       "source": "信義房屋",
       "sourceKey": "sinyi",
@@ -36249,6 +36195,60 @@
       "rawUnitPriceWan": 97.9,
       "unitPriceExcludesParking": true,
       "unitPriceNote": "已扣車位 200萬 / 6.63坪"
+    },
+    {
+      "id": "yc_7488745",
+      "source": "永慶房仲網",
+      "sourceKey": "yungching",
+      "district": "內湖區",
+      "title": "大湖捷運站裝潢新拎包入住萬坪公園旁2房",
+      "address": "台北市內湖區大湖山莊街",
+      "community": "湖邦貴族",
+      "buildingType": "電梯華廈",
+      "rawType": "華廈",
+      "priceWan": 1398.0,
+      "siteOriginPriceWan": null,
+      "carPriceWan": null,
+      "totalPing": 12.67,
+      "mainPing": 9.39,
+      "unitPriceWan": 110.3,
+      "ageYears": 34.4,
+      "floor": "2/6樓",
+      "layout": "2房2廳1衛",
+      "rooms": 2,
+      "parking": "",
+      "tags": [
+        "有天然瓦斯",
+        "房間都有窗",
+        "近捷運大湖公園站"
+      ],
+      "url": "https://buy.yungching.com.tw/house/7488745",
+      "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvOtqo4zCUDXt8xNOcpMpg8XmbLCfW6fX6CgDXOQlUz9DJ9VVDbRLORqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=480&height=0",
+      "firstSeen": "2026-12-23",
+      "isNew": false,
+      "priceDropWan": 0,
+      "priceDropSource": "",
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "priceWan": 1398.0
+        }
+      ],
+      "districtMoiAvg": 83.3,
+      "districtMoiMedian": 83.4,
+      "vsMoiPct": 32.4,
+      "nearestMrt": "大湖公園",
+      "nearestMrtLines": [
+        "文湖線"
+      ],
+      "mrtDistanceM": 506,
+      "mrtWalkMin": 8,
+      "mrtPrecision": "road",
+      "hasParking": false,
+      "parkingCategory": "無車位",
+      "rawUnitPriceWan": 110.3,
+      "unitPriceExcludesParking": true,
+      "unitPriceNote": "無車位"
     },
     {
       "id": "sy_5700KF",
