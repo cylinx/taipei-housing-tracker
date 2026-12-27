@@ -5126,5 +5126,1343 @@
     "mainPing": 23.28,
     "floor": "10/10樓",
     "siteUniPrice": null
+  },
+  "yc_7607828": {
+    "detailV2": true,
+    "carPing": 4.08,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 85.58
+  },
+  "yc_7644269": {
+    "detailV2": true,
+    "carPing": 12.51,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 91.29
+  },
+  "yc_7532462": {
+    "detailV2": true,
+    "carPing": 9.01,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 73.45
+  },
+  "yc_7556483": {
+    "detailV2": true,
+    "carPing": 10.01,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 87.92
+  },
+  "yc_7647251": {
+    "detailV2": true,
+    "carPing": 20.77,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7281709": {
+    "detailV2": true,
+    "carPing": 7.01,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 112.85
+  },
+  "yc_7516900": {
+    "detailV2": true,
+    "carPing": 7.43,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 85.31
+  },
+  "yc_7653964": {
+    "detailV2": true,
+    "carPing": 6.75,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 102.69
+  },
+  "yc_7652761": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6671676": {
+    "detailV2": true,
+    "carPing": 12.35,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7653030": {
+    "detailV2": true,
+    "carPing": 13.56,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": 92.05
+  },
+  "yc_7630020": {
+    "detailV2": true,
+    "carPing": 13.11,
+    "carPriceWan": 340.0,
+    "siteExParkUniPrice": 122.21
+  },
+  "hb_WS93526": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 3.87,
+    "siteUniPrice": null
+  },
+  "hb_WS71954": {
+    "detailV2": true,
+    "parkingMethod": "倉儲式",
+    "carPing": 4.27,
+    "siteUniPrice": null
+  },
+  "hb_WS92895": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 7.97,
+    "siteUniPrice": null
+  },
+  "hb_WS70998": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.5,
+    "siteUniPrice": null
+  },
+  "hb_WS81177": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 7.34,
+    "siteUniPrice": null
+  },
+  "hb_WS82161": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 5.58,
+    "siteUniPrice": null
+  },
+  "hb_WS88173": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 7.34,
+    "siteUniPrice": null
+  },
+  "hb_WS68397": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 6.5,
+    "siteUniPrice": null
+  },
+  "hb_WS76613": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 5.3,
+    "siteUniPrice": null
+  },
+  "hb_WS63947": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 11.85,
+    "siteUniPrice": null
+  },
+  "hb_WS68465": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": null,
+    "siteUniPrice": 95.75
+  },
+  "hb_WS87418": {
+    "detailV2": true,
+    "parkingMethod": "機械平面",
+    "carPing": 10.5,
+    "siteUniPrice": null
+  },
+  "hb_WS82635": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 3.67,
+    "siteUniPrice": null
+  },
+  "hb_WS83443": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 4.27,
+    "siteUniPrice": null
+  },
+  "hb_WS87962": {
+    "detailV2": true,
+    "parkingMethod": "倉儲車位",
+    "carPing": 3.63,
+    "siteUniPrice": null
+  },
+  "hb_WS87540": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 5.9,
+    "siteUniPrice": null
+  },
+  "hb_WS86348": {
+    "detailV2": true,
+    "parkingMethod": "倉儲車位",
+    "carPing": 6.55,
+    "siteUniPrice": null
+  },
+  "hb_WS87192": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 9.93,
+    "siteUniPrice": null
+  },
+  "hb_WS93592": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 5.53,
+    "siteUniPrice": null
+  },
+  "hb_WS92948": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 5.7,
+    "siteUniPrice": null
+  },
+  "hb_WS91911": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 5.88,
+    "siteUniPrice": null
+  },
+  "hb_WS89236": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 3.04,
+    "siteUniPrice": null
+  },
+  "hb_YS208972": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 3.0,
+    "siteUniPrice": null
+  },
+  "hb_WS91200": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS201848": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 10.24,
+    "siteUniPrice": null
+  },
+  "hb_WS71446": {
+    "detailV2": true,
+    "parkingMethod": "倉儲",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS93285": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 2.85,
+    "siteUniPrice": null
+  },
+  "hb_YS205841": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 8.11,
+    "siteUniPrice": null
+  },
+  "hb_WS81480": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 5.41,
+    "siteUniPrice": null
+  },
+  "hb_YS203930": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_gZB03160": {
+    "detailV2": true,
+    "parkingMethod": "坡道+平面",
+    "carPing": 13.36,
+    "siteUniPrice": null
+  },
+  "hb_WS90176": {
+    "detailV2": true,
+    "parkingMethod": "機械",
+    "carPing": 3.04,
+    "siteUniPrice": null
+  },
+  "hb_WS93320": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 97.83
+  },
+  "hb_WS93370": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.29,
+    "siteUniPrice": null
+  },
+  "hb_WS92209": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 105.29
+  },
+  "hb_WS91658": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.45,
+    "siteUniPrice": null
+  },
+  "hb_XS125072": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.29,
+    "siteUniPrice": null
+  },
+  "hb_ZS206057": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 5.06,
+    "siteUniPrice": null
+  },
+  "hb_WS73963": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 89.4
+  },
+  "hb_WS90822": {
+    "detailV2": true,
+    "parkingMethod": "機械平面車位",
+    "carPing": null,
+    "siteUniPrice": 93.89
+  },
+  "hb_ZS176372": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 3.47,
+    "siteUniPrice": null
+  },
+  "hb_WS90828": {
+    "detailV2": true,
+    "parkingMethod": "機械平面車位",
+    "carPing": null,
+    "siteUniPrice": 94.84
+  },
+  "hb_WS82688": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 88.18
+  },
+  "hb_ZS204737": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 98.13
+  },
+  "hb_WS83296": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 17.65,
+    "siteUniPrice": null
+  },
+  "hb_WS92584": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.32,
+    "siteUniPrice": null
+  },
+  "hb_WS93081": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.18,
+    "siteUniPrice": null
+  },
+  "hb_WS92518": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.58,
+    "siteUniPrice": null
+  },
+  "hb_WS52145": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS91836": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.89,
+    "siteUniPrice": null
+  },
+  "hb_WS82225": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 5.75,
+    "siteUniPrice": null
+  },
+  "hb_WS91428": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.99,
+    "siteUniPrice": null
+  },
+  "hb_WS63768": {
+    "detailV2": true,
+    "parkingMethod": "平面-機械",
+    "carPing": 3.94,
+    "siteUniPrice": null
+  },
+  "hb_YS202477": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 7.01,
+    "siteUniPrice": null
+  },
+  "hb_WS88828": {
+    "detailV2": true,
+    "parkingMethod": "抽籤",
+    "carPing": null,
+    "siteUniPrice": 68.0
+  },
+  "hb_WS88679": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 15.06,
+    "siteUniPrice": null
+  },
+  "hb_YS208594": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_ZS206363": {
+    "detailV2": true,
+    "parkingMethod": "塔式",
+    "carPing": 6.05,
+    "siteUniPrice": null
+  },
+  "hb_WS73129": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.17,
+    "siteUniPrice": null
+  },
+  "hb_TS150588": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 10.0,
+    "siteUniPrice": null
+  },
+  "hb_WS91483": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.17,
+    "siteUniPrice": null
+  },
+  "hb_ZS179099": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.13,
+    "siteUniPrice": null
+  },
+  "hb_OS237151": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS92142": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面,坡道機械",
+    "carPing": 15.08,
+    "siteUniPrice": null
+  },
+  "hb_WS91974": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 11.06,
+    "siteUniPrice": null
+  },
+  "hb_WS89375": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 38.93
+  },
+  "hb_AS145920": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.28,
+    "siteUniPrice": null
+  },
+  "hb_ZS205752": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 16.92,
+    "siteUniPrice": null
+  },
+  "hb_WS91111": {
+    "detailV2": true,
+    "parkingMethod": "坡機",
+    "carPing": 12.97,
+    "siteUniPrice": null
+  },
+  "hb_YS208037": {
+    "detailV2": true,
+    "parkingMethod": "機械",
+    "carPing": 4.08,
+    "siteUniPrice": null
+  },
+  "hb_ZS197159": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 13.3,
+    "siteUniPrice": null
+  },
+  "hb_WS84962": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 9.31,
+    "siteUniPrice": null
+  },
+  "hb_YS207532": {
+    "detailV2": true,
+    "parkingMethod": "平面-機械",
+    "carPing": 5.57,
+    "siteUniPrice": null
+  },
+  "hb_ZS201189": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械子母車位",
+    "carPing": 10.75,
+    "siteUniPrice": null
+  },
+  "hb_WS68000": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS208541": {
+    "detailV2": true,
+    "parkingMethod": "平面",
+    "carPing": null,
+    "siteUniPrice": 83.17
+  },
+  "hb_ZS196408": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 56.23
+  },
+  "hb_ZS187805": {
+    "detailV2": true,
+    "parkingMethod": "機械平面車位",
+    "carPing": 26.03,
+    "siteUniPrice": null
+  },
+  "hb_WS67936": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.17,
+    "siteUniPrice": null
+  },
+  "hb_ZS183916": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 11.19,
+    "siteUniPrice": null
+  },
+  "hb_WS67485": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS68468": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 6.05,
+    "siteUniPrice": null
+  },
+  "hb_ZS103174": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 6.05,
+    "siteUniPrice": null
+  },
+  "hb_WS64688": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 17.21,
+    "siteUniPrice": null
+  },
+  "hb_WS71759": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 74.69
+  },
+  "hb_ZS203673": {
+    "detailV2": true,
+    "parkingMethod": "塔式機械車位",
+    "carPing": 2.0,
+    "siteUniPrice": null
+  },
+  "hb_WS75100": {
+    "detailV2": true,
+    "parkingMethod": "機平",
+    "carPing": 11.22,
+    "siteUniPrice": null
+  },
+  "hb_YS206882": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 67.62
+  },
+  "hb_WS89587": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 9.1,
+    "siteUniPrice": null
+  },
+  "hb_WS83045": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.78,
+    "siteUniPrice": null
+  },
+  "hb_WS89349": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.4,
+    "siteUniPrice": null
+  },
+  "hb_WS93657": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": 6.27,
+    "siteUniPrice": null
+  },
+  "hb_YS208881": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 75.56
+  },
+  "hb_TS150682": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 73.46
+  },
+  "hb_TS150050": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 2.45,
+    "siteUniPrice": null
+  },
+  "hb_ZS206401": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.26,
+    "siteUniPrice": null
+  },
+  "hb_ZS206400": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.26,
+    "siteUniPrice": null
+  },
+  "hb_WS93563": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.19,
+    "siteUniPrice": null
+  },
+  "hb_WS90381": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 3.78,
+    "siteUniPrice": null
+  },
+  "hb_WS62323": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 16.46,
+    "siteUniPrice": null
+  },
+  "hb_ZS206188": {
+    "detailV2": true,
+    "parkingMethod": "機械",
+    "carPing": 4.41,
+    "siteUniPrice": null
+  },
+  "hb_XS125027": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS90754": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 16.46,
+    "siteUniPrice": null
+  },
+  "hb_MS135732": {
+    "detailV2": true,
+    "parkingMethod": "平面車位",
+    "carPing": 9.18,
+    "siteUniPrice": null
+  },
+  "hb_YS205782": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.24,
+    "siteUniPrice": null
+  },
+  "hb_ZS195464": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS71761": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 9.58,
+    "siteUniPrice": null
+  },
+  "hb_ZS203329": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 78.83
+  },
+  "hb_ZS191042": {
+    "detailV2": true,
+    "parkingMethod": "平面機械",
+    "carPing": 4.31,
+    "siteUniPrice": null
+  },
+  "hb_XS123683": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.35,
+    "siteUniPrice": null
+  },
+  "hb_ZS204797": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 73.04
+  },
+  "hb_WS78761": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.29,
+    "siteUniPrice": null
+  },
+  "hb_ZS203087": {
+    "detailV2": true,
+    "parkingMethod": "雙車庫",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_OS237856": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_ZS192701": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 6.39,
+    "siteUniPrice": null
+  },
+  "hb_ZS202461": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 10.03,
+    "siteUniPrice": null
+  },
+  "hb_ZS204081": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 2.44,
+    "siteUniPrice": null
+  },
+  "hb_ZS204178": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 2.04,
+    "siteUniPrice": null
+  },
+  "hb_YS202648": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 5.43,
+    "siteUniPrice": null
+  },
+  "hb_YS202652": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 5.43,
+    "siteUniPrice": null
+  },
+  "hb_YS206663": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 9.5,
+    "siteUniPrice": null
+  },
+  "hb_gOB22725": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 10.03,
+    "siteUniPrice": null
+  },
+  "hb_gYB06021": {
+    "detailV2": true,
+    "parkingMethod": "坡道+平面",
+    "carPing": 12.68,
+    "siteUniPrice": null
+  },
+  "hb_gWB01604": {
+    "detailV2": true,
+    "parkingMethod": "坡道+平面",
+    "carPing": 9.5,
+    "siteUniPrice": null
+  },
+  "hb_WS87369": {
+    "detailV2": true,
+    "parkingMethod": "升降平面",
+    "carPing": 14.31,
+    "siteUniPrice": null
+  },
+  "hb_WS70429": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 77.72
+  },
+  "hb_WS78184": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 10.09,
+    "siteUniPrice": null
+  },
+  "hb_WS91637": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS91651": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 67.46
+  },
+  "hb_ZS205931": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_ZS204868": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_ZS194244": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 6.23,
+    "siteUniPrice": null
+  },
+  "hb_WS91127": {
+    "detailV2": true,
+    "parkingMethod": "停車塔",
+    "carPing": 6.63,
+    "siteUniPrice": null
+  },
+  "hb_WS72479": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 77.72
+  },
+  "hb_WS71312": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": null,
+    "siteUniPrice": 77.72
+  },
+  "hb_WS85549": {
+    "detailV2": true,
+    "parkingMethod": "坡平",
+    "carPing": null,
+    "siteUniPrice": 77.71
+  },
+  "hb_WS38173": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 5.0,
+    "siteUniPrice": null
+  },
+  "hb_ZS204331": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 11.43,
+    "siteUniPrice": null
+  },
+  "hb_WS85969": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 5.66,
+    "siteUniPrice": null
+  },
+  "hb_WS74995": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 3.01,
+    "siteUniPrice": null
+  },
+  "hb_YS205757": {
+    "detailV2": true,
+    "parkingMethod": "電腦塔式",
+    "carPing": 6.63,
+    "siteUniPrice": null
+  },
+  "hb_YS186663": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 5.46,
+    "siteUniPrice": null
+  },
+  "hb_YS180443": {
+    "detailV2": true,
+    "parkingMethod": "昇降機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS184917": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS206183": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 55.01
+  },
+  "hb_WS76931": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 8.8,
+    "siteUniPrice": null
+  },
+  "hb_YS208829": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 6.23,
+    "siteUniPrice": null
+  },
+  "hb_YS208463": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.33,
+    "siteUniPrice": null
+  },
+  "hb_WS92465": {
+    "detailV2": true,
+    "parkingMethod": "坡道倉儲",
+    "carPing": 5.73,
+    "siteUniPrice": null
+  },
+  "hb_YS208385": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": 19.11,
+    "siteUniPrice": null
+  },
+  "hb_YS193057": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_WS91572": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS71344": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.6,
+    "siteUniPrice": null
+  },
+  "hb_YS198641": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.6,
+    "siteUniPrice": null
+  },
+  "hb_WS39608": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 8.8,
+    "siteUniPrice": null
+  },
+  "hb_WS31795": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.27,
+    "siteUniPrice": null
+  },
+  "hb_WS50230": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": 4.52,
+    "siteUniPrice": null
+  },
+  "hb_QS43846": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_YS208306": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 19.73,
+    "siteUniPrice": null
+  },
+  "hb_YS193072": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_YS193372": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS63049": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_YS200024": {
+    "detailV2": true,
+    "parkingMethod": "車庫",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS203262": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS203745": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 81.74
+  },
+  "hb_YS198805": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS175174": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 8.8,
+    "siteUniPrice": null
+  },
+  "hb_WS63714": {
+    "detailV2": true,
+    "parkingMethod": "坡平",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_WS63289": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_ZS198184": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_OS217732": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": 12.21,
+    "siteUniPrice": null
+  },
+  "hb_TS145980": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 12.6,
+    "siteUniPrice": null
+  },
+  "hb_YS200094": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 5.46,
+    "siteUniPrice": null
+  },
+  "hb_WS79814": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.2,
+    "siteUniPrice": null
+  },
+  "hb_WS26431": {
+    "detailV2": true,
+    "parkingMethod": "機械/機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS26449": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 11.99,
+    "siteUniPrice": null
+  },
+  "hb_YS197292": {
+    "detailV2": true,
+    "parkingMethod": "機械平面",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS61286": {
+    "detailV2": true,
+    "parkingMethod": "機械平面、機械機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS180270": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 8.61,
+    "siteUniPrice": null
+  },
+  "hb_WS62739": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_YS198000": {
+    "detailV2": true,
+    "parkingMethod": "昇降平面",
+    "carPing": 10.32,
+    "siteUniPrice": null
+  },
+  "hb_WS77658": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 7.3,
+    "siteUniPrice": null
+  },
+  "hb_WS91360": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.67,
+    "siteUniPrice": null
+  },
+  "hb_WS90766": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 4.75,
+    "siteUniPrice": null
+  },
+  "hb_WS76477": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 14.6,
+    "siteUniPrice": null
+  },
+  "hb_WS72226": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 9.32,
+    "siteUniPrice": null
+  },
+  "hb_WS90408": {
+    "detailV2": true,
+    "parkingMethod": "塔式車位",
+    "carPing": 2.18,
+    "siteUniPrice": null
+  },
+  "hb_WS82316": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 11.44,
+    "siteUniPrice": null
+  },
+  "hb_WS83891": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 7.25,
+    "siteUniPrice": null
+  },
+  "hb_WS86010": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": 9.29,
+    "siteUniPrice": null
+  },
+  "hb_WS92967": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_WS89628": {
+    "detailV2": true,
+    "parkingMethod": "倉儲車位",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_WS92215": {
+    "detailV2": true,
+    "parkingMethod": "升降車位",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_WS91182": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 13.9,
+    "siteUniPrice": null
+  },
+  "hb_WS93887": {
+    "detailV2": true,
+    "parkingMethod": "升降機械",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_WS75112": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": 68.0
+  },
+  "hb_YS207947": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 4.07,
+    "siteUniPrice": null
+  },
+  "hb_YS207932": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.67,
+    "siteUniPrice": null
+  },
+  "hb_WS91660": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.67,
+    "siteUniPrice": null
+  },
+  "hb_WS91362": {
+    "detailV2": true,
+    "parkingMethod": "坡平",
+    "carPing": 4.07,
+    "siteUniPrice": null
+  },
+  "hb_WS92712": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 2.18,
+    "siteUniPrice": null
+  },
+  "hb_WS90536": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_YS198490": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.9,
+    "siteUniPrice": null
+  },
+  "hb_WS91928": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 4.99,
+    "siteUniPrice": null
+  },
+  "hb_YS182078": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面",
+    "carPing": 13.9,
+    "siteUniPrice": null
+  },
+  "hb_WS91620": {
+    "detailV2": true,
+    "parkingMethod": "機械機械",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_WS92274": {
+    "detailV2": true,
+    "parkingMethod": "機械車位",
+    "carPing": 8.04,
+    "siteUniPrice": null
+  },
+  "hb_YS196123": {
+    "detailV2": true,
+    "parkingMethod": "電腦塔式",
+    "carPing": 3.79,
+    "siteUniPrice": null
+  },
+  "hb_YS205374": {
+    "detailV2": true,
+    "parkingMethod": "倉儲式",
+    "carPing": 2.18,
+    "siteUniPrice": null
+  },
+  "hb_WS86009": {
+    "detailV2": true,
+    "parkingMethod": "機械-機械",
+    "carPing": 2.18,
+    "siteUniPrice": null
+  },
+  "hb_WS84831": {
+    "detailV2": true,
+    "parkingMethod": "機械",
+    "carPing": null,
+    "siteUniPrice": null
   }
 }

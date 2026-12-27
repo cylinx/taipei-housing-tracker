@@ -944,8 +944,6 @@
           <label for="fSource">來源平台</label>
           <select id="fSource" onchange="resetPageAndRenderListings()">
             <option value="ALL">全部平台</option>
-            <option value="yungching">永慶房仲網</option>
-            <option value="sinyi">信義房屋</option>
           </select>
         </div>
 
@@ -1407,6 +1405,19 @@
     if (prev === 'ALL' || ordered.includes(prev)) sel.value = prev;
   }
 
+  function populateSourceDropdown() {
+    if (!listingsData) return;
+    const stObj = listingsData.sourceStatus || {};
+    const sel = document.getElementById('fSource');
+    const prev = sel.value || 'ALL';
+    const entries = Object.entries(stObj);
+    sel.innerHTML = `<option value="ALL">全部平台（${entries.length} 家）</option>` +
+      entries.map(([key, info]) =>
+        `<option value="${escapeHtml(key)}">${escapeHtml(info.name || key)}（${info.count || 0}）</option>`
+      ).join('');
+    if (prev === 'ALL' || stObj[prev]) sel.value = prev;
+  }
+
   function populateMrtStationDropdown() {
     if (!listingsData) return;
     const counts = {};
@@ -1801,6 +1812,7 @@
 
       configureBudgetSliderCap(listingsData.filters && listingsData.filters.maxPriceWan);
       populateDistrictDropdown();
+      populateSourceDropdown();
       document.getElementById('fMinPrice').value = userPrefs.minBudgetWan || '';
       document.getElementById('fMaxPrice').value = userPrefs.maxBudgetWan || '';
       syncBudgetControlsUI(userPrefs.maxBudgetWan || '');

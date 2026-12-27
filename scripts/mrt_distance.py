@@ -327,6 +327,59 @@ def extract_yungching_parking_detail(url, ctx):
         return None
 
 
+def extract_hbhousing_parking_detail(url, ctx):
+    """從住商不動產詳情頁 __NUXT_DATA__ 取得精確車位類型（parkingMethod）、車位坪數與單價。"""
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=18, context=ctx) as resp:
+            html = resp.read().decode("utf-8", errors="replace")
+        m = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+        if not m:
+            return None
+        arr = json.loads(m.group(1))
+
+        def res(idx, d=0):
+            if d > 4 or not isinstance(idx, int) or idx < 0 or idx >= len(arr):
+                return idx
+            v = arr[idx]
+            if isinstance(v, list):
+                if len(v) == 2 and isinstance(v[0], str) and v[0] in ("ShallowReactive", "Reactive", "Ref"):
+                    return res(v[1], d + 1)
+                return [res(x, d + 1) if isinstance(x, int) else x for x in v[:10]]
+            if isinstance(v, dict):
+                return {k: (res(val, d + 1) if isinstance(val, int) else val) for k, val in v.items()}
+            return v
+
+        target = None
+        for i, it in enumerate(arr):
+            if isinstance(it, dict) and "parkingArea" in it and "uprice" in it:
+                target = res(i)
+                break
+        if not target:
+            return None
+
+        pm = str(target.get("parkingMethod") or "").strip()
+        p_area = float(target.get("parkingArea") or 0)
+        f_area = float(target.get("facilityParkingArea") or 0)
+        car_ping = round(p_area if p_area > 0 else f_area, 2) if (p_area > 0 or f_area > 0) else None
+        if car_ping is not None and car_ping >= 40:
+            car_ping = None
+
+        uprice = target.get("uprice")
+        site_uni = None
+        if isinstance(uprice, (int, float)) and 20 <= float(uprice) <= 350:
+            site_uni = round(float(uprice), 2)
+
+        return {
+            "detailV2": True,
+            "parkingMethod": pm,
+            "carPing": car_ping,
+            "siteUniPrice": site_uni,
+        }
+    except Exception:
+        return None
+
+
 def geocode_nominatim(query, ctx):
     """使用 OpenStreetMap Nominatim 查詢台北市路段/社區座標（回傳 (lat, lng) 或 None）。"""
     q = str(query or "").strip()
@@ -489,10 +542,36 @@ def enrich_listings_with_details_and_mrt(listings, mrt_cache_path, geo_cache_pat
                     ok_cnt += 1
         print(f"  [DETAIL] Yungching parking details resolved: {ok_cnt}/{len(yc_park_todo)}")
 
+    # 2.5 住商不動產：僅針對「有車位」且尚未取得 detailV2 的物件抓精確車位類型與車位坪數
+    hb_park_todo = [
+        item for item in listings
+        if item.get("sourceKey") == "hbhousing"
+        and bool(item.get("parking")) and str(item.get("parking")) not in ("無", "無車位")
+        and not (isinstance(mrt_cache.get(item["id"]), dict) and mrt_cache[item["id"]].get("detailV2"))
+    ][:max_new_details]
+
+    if hb_park_todo:
+        print(f"  [DETAIL] Fetching HBHousing parking details for {len(hb_park_todo)} listings...")
+
+        def hb_worker(item):
+            return item["id"], extract_hbhousing_parking_detail(item["url"], ctx)
+
+        ok_cnt = 0
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futures = [ex.submit(hb_worker, it) for it in hb_park_todo]
+            for fut in as_completed(futures):
+                uid, detail = fut.result()
+                if detail:
+                    mrt_cache[uid] = detail
+                    ok_cnt += 1
+        print(f"  [DETAIL] HBHousing parking details resolved: {ok_cnt}/{len(hb_park_todo)}")
+
     # 3. 永慶（及其他缺少精確座標者）：查詢唯一路段座標
     unique_addrs_todo = []
     seen_q = set()
     for item in listings:
+        if item.get("lat") and item.get("lng"):
+            continue
         c = mrt_cache.get(item["id"])
         if isinstance(c, dict) and c.get("lat") and c.get("lng"):
             continue
@@ -539,11 +618,18 @@ def enrich_listings_with_details_and_mrt(listings, mrt_cache_path, geo_cache_pat
                 item["floor"] = det["floor"]
             is_park = bool(det.get("isParking") or item.get("parking") or item.get("carPriceWan") or item.get("carPing"))
         else:
-            if det.get("carPing"):
+            if item.get("sourceKey") == "hbhousing" and det.get("detailV2"):
+                if det.get("parkingMethod"):
+                    item["parking"] = det["parkingMethod"]
+            if det.get("carPing") and not item.get("carPing"):
                 item["carPing"] = det["carPing"]
             if det.get("carPriceWan") and not item.get("carPriceWan"):
                 item["carPriceWan"] = det["carPriceWan"]
-            is_park = bool(item.get("parking") or item.get("carPriceWan") or item.get("carPing"))
+            is_park = bool(
+                (item.get("parking") and str(item.get("parking")).strip() not in ("無", "無車位"))
+                or item.get("carPriceWan")
+                or item.get("carPing")
+            )
 
         item["hasParking"] = is_park
         item["parkingCategory"] = normalize_parking_category(item.get("parking"), is_parking=is_park)
@@ -557,11 +643,13 @@ def enrich_listings_with_details_and_mrt(listings, mrt_cache_path, geo_cache_pat
         else:
             stats["has_park_unsplit"] += 1
 
-        # 捷運距離計算
+        # 捷運距離計算（優先採用物件自帶精確經緯度，如住商/中信或信義快取座標）
         info = None
         precision = ""
-        if det.get("lat") and det.get("lng"):
-            info = find_nearest_mrt(det["lat"], det["lng"])
+        item_lat = item.get("lat") or det.get("lat")
+        item_lng = item.get("lng") or det.get("lng")
+        if item_lat and item_lng:
+            info = find_nearest_mrt(float(item_lat), float(item_lng))
             if info:
                 precision = "exact"
                 stats["exact"] += 1

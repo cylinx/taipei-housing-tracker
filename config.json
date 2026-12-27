@@ -36,7 +36,9 @@
     "max_age_years": null,
     "pages_per_district": {
       "yungching": 3,
-      "sinyi": 4
+      "sinyi": 4,
+      "hbhousing": 3,
+      "cthouse": 3
     },
     "new_badge_days": 3,
     "request_delay_sec": 0.6

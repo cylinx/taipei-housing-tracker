@@ -320,6 +320,300 @@ def scrape_sinyi_district(district_name, zip_code, pages, delay, ctx, max_price_
     return list(items_by_id.values())
 
 
+def post_json(url, payload, referer, ctx, retries=2):
+    last_err = None
+    data = json.dumps(payload).encode("utf-8")
+    hdrs = dict(HEADERS)
+    hdrs["Content-Type"] = "application/json"
+    hdrs["Accept"] = "application/json, */*;q=0.8"
+    hdrs["Referer"] = referer
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, data=data, headers=hdrs, method="POST")
+            with urllib.request.urlopen(req, timeout=22, context=ctx) as resp:
+                return json.loads(resp.read().decode("utf-8", errors="replace"))
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+    raise last_err
+
+
+def scrape_hbhousing_district(district_name, zip_code, pages, delay, ctx, max_price_wan=None):
+    """抓取住商不動產（含大家房屋聯賣）台北市指定行政區：電梯大樓(3) + 華廈(1)、2 房以上。"""
+    items_by_id = {}
+    api_url = "https://www.hbhousing.com.tw/proxy/api/HB/BuyHouseRelated/GetHouseDataCount"
+    page_rows = 25
+
+    for pg in range(1, pages + 1):
+        body = {
+            "page": pg,
+            "pageRows": page_rows,
+            "cityNo": "3",  # 台北市
+            "zipCode": [str(zip_code)],
+            "style": ["1", "3"],  # 1=華廈, 3=大樓
+            "roomStart": 2,
+        }
+        if max_price_wan:
+            body["priceFinish"] = int(max_price_wan)
+
+        res = post_json(api_url, body, "https://www.hbhousing.com.tw/", ctx)
+        rows = (res.get("data") or {}).get("buyHouseListDatas") or []
+        if not rows:
+            break
+
+        page_new = 0
+        for r in rows:
+            sn = str(r.get("sn") or "").strip()
+            if not sn:
+                continue
+            uid = f"hb_{sn}"
+            if uid in items_by_id:
+                continue
+
+            raw_type = str(r.get("style") or "").strip()
+            obj_type = str(r.get("type") or "").strip()
+            if any(bad in obj_type for bad in EXCLUDED_TYPE_KEYWORDS):
+                continue
+            btype = normalize_building_type(raw_type)
+
+            price_wan = parse_number(r.get("price") or r.get("salePrice"))
+            origin_wan = parse_number(r.get("originalPrice"))
+            total_ping = parse_number(r.get("area"))
+            main_a = parse_number(r.get("mainArea")) or 0.0
+            aff_a = parse_number(r.get("affiliatedArea")) or 0.0
+            main_ping = round(main_a + aff_a, 2) if main_a > 0 else None
+
+            age_years = parse_number(r.get("age"))
+            rooms = r.get("room")
+            rooms = int(rooms) if isinstance(rooms, (int, float)) and rooms > 0 else parse_rooms(r.get("special"))
+
+            layout_text = str(r.get("special") or "").strip()
+            layout_text = re.sub(r"\(室\)", "", layout_text)
+            if not layout_text and rooms:
+                hall = r.get("hall") or 0
+                bath = r.get("bath") or 0
+                layout_text = f"{rooms}房{hall}廳{bath}衛"
+
+            fl = str(r.get("floor") or "").strip()
+            flt = str(r.get("floorTotal") or "").strip()
+            floor_text = f"{fl}/{flt}樓" if (fl and flt) else (f"{fl}樓" if fl else "")
+
+            doorplate = str(r.get("doorplate") or "").strip()
+            address = doorplate if doorplate.startswith(("台北", "臺北")) else f"台北市{doorplate or district_name}"
+
+            parking_raw = str(r.get("parking") or "").strip()
+            if parking_raw in ("無", "無車位", "None"):
+                parking_raw = ""
+
+            lat = r.get("lat")
+            lng = r.get("lon")
+            if lat is not None and lng is not None:
+                try:
+                    lat, lng = float(lat), float(lng)
+                    if not (24.90 <= lat <= 25.25 and 121.40 <= lng <= 121.70):
+                        lat, lng = None, None
+                except (ValueError, TypeError):
+                    lat, lng = None, None
+
+            tags = []
+            if r.get("mrt"):
+                tags.append(str(r["mrt"]).replace("捷運-", "近捷運") + "站")
+            if r.get("rooftopAddition"):
+                tags.append("含頂加")
+
+            unit_price_wan = round(price_wan / total_ping, 1) if (price_wan and total_ping and total_ping > 0) else None
+
+            items_by_id[uid] = {
+                "id": uid,
+                "source": "住商不動產",
+                "sourceKey": "hbhousing",
+                "district": district_name,
+                "title": str(r.get("objName") or "").strip(),
+                "address": address,
+                "community": str(r.get("community") or "").strip(),
+                "buildingType": btype,
+                "rawType": raw_type,
+                "priceWan": round(price_wan, 1) if price_wan else None,
+                "siteOriginPriceWan": round(origin_wan, 1) if origin_wan else None,
+                "carPriceWan": None,
+                "carPing": None,
+                "totalPing": round(total_ping, 2) if total_ping else None,
+                "mainPing": main_ping,
+                "unitPriceWan": unit_price_wan,
+                "ageYears": round(age_years, 1) if age_years is not None else None,
+                "floor": floor_text,
+                "layout": layout_text,
+                "rooms": rooms,
+                "parking": parking_raw,
+                "tags": tags[:5],
+                "url": f"https://www.hbhousing.com.tw/detail?sn={sn}",
+                "image": str(r.get("photo1") or ""),
+                "lat": lat,
+                "lng": lng,
+            }
+            page_new += 1
+
+        if page_new == 0 or len(rows) < page_rows:
+            break
+        if pg < pages:
+            time.sleep(delay)
+
+    return list(items_by_id.values())
+
+
+def scrape_cthouse_district(district_name, pages, delay, ctx, max_price_wan=None):
+    """抓取中信房屋台北市指定行政區：電梯大樓 + 華廈、2 房以上（API 自帶精確座標、車位價與車位坪數）。"""
+    items_by_id = {}
+    api_url = "https://buy.cthouse.com.tw/api/house_list.ashx"
+    price_seg = f"0-{int(max_price_wan)}-price/" if max_price_wan else ""
+    arg = f"台北市-city/{district_name}-town/{price_seg}2-up-room/電梯大樓-華廈-type/"
+
+    for pg in range(1, pages + 1):
+        res = post_json(api_url, {"arg": arg, "page": pg}, "https://buy.cthouse.com.tw/", ctx)
+        houses = res.get("houses") or []
+        if not houses:
+            break
+
+        page_new = 0
+        for h in houses:
+            hid = h.get("id")
+            if not hid:
+                continue
+            uid = f"ct_{hid}"
+            if uid in items_by_id:
+                continue
+
+            # 排除非住宅用途（house_type_usage: 1=住宅）
+            usage = h.get("house_type_usage")
+            if usage is not None and str(usage) not in ("1", ""):
+                continue
+
+            # house_type_class: 1=電梯大樓, 2=華廈；若總樓層 >= 11 亦視為電梯大樓
+            htc = h.get("house_type_class")
+            total_floors = parse_number(h.get("storey_above_ground"))
+            if htc == 1 or (total_floors and total_floors >= 11):
+                btype = "電梯大樓"
+                raw_type = "電梯大樓"
+            elif htc == 2 or (total_floors and total_floors <= 10):
+                btype = "電梯華廈"
+                raw_type = "華廈"
+            else:
+                btype = "電梯大樓"
+                raw_type = "電梯大樓"
+
+            price_wan = parse_number(h.get("sell_price"))
+            origin_wan = parse_number(h.get("origin_trust_fee"))
+            total_ping = parse_number(h.get("house_area") or h.get("size_val"))
+            main_ping = parse_number(h.get("area_size"))
+            if not main_ping:
+                mb = parse_number(h.get("main_build")) or 0.0
+                pa = parse_number(h.get("porch_area")) or 0.0
+                main_ping = round(mb + pa, 2) if mb > 0 else None
+
+            age_years = parse_number(h.get("age") if h.get("age") is not None else h.get("age_val"))
+            rooms = h.get("room")
+            rooms = int(rooms) if isinstance(rooms, (int, float)) and rooms > 0 else parse_rooms(h.get("r_type"))
+            layout_text = str(h.get("r_type") or h.get("type_val") or "").strip()
+            floor_text = str(h.get("floor_val") or "").strip().replace("共", "")
+
+            # 解析中信車位類型、車位價、車位坪數（mortgage 欄位為車位坪數）
+            parking_parts = []
+            car_price_wan = parse_number(h.get("parking_lot_price"))
+            car_ping = parse_number(h.get("mortgage"))
+            pmulti = h.get("parking_lot_multi")
+            if isinstance(pmulti, list) and pmulti:
+                for p in pmulti:
+                    if not isinstance(p, dict):
+                        continue
+                    ex = str(p.get("parking_lot_exit") or "").strip()
+                    tp = str(p.get("parking_lot_type") or "").strip()
+                    combo = f"{ex}{tp}".strip()
+                    if combo and combo not in parking_parts:
+                        parking_parts.append(combo)
+                    if not car_price_wan and p.get("parking_lot_price"):
+                        car_price_wan = parse_number(p.get("parking_lot_price"))
+                    if not car_ping and p.get("mortgage"):
+                        car_ping = parse_number(p.get("mortgage"))
+            parking_text = "、".join(parking_parts)
+            if car_ping is not None and (car_ping <= 0 or car_ping >= 40):
+                car_ping = None
+            if car_price_wan is not None and (car_price_wan <= 0 or car_price_wan >= 1500):
+                car_price_wan = None
+
+            # 從 object_tag 取得社區名稱與特色標籤
+            community = ""
+            tags = []
+            otags = h.get("object_tag")
+            if isinstance(otags, list):
+                for t in otags:
+                    if isinstance(t, list) and len(t) >= 2:
+                        t_kind, t_label = str(t[0]), str(t[1]).strip()
+                        if t_kind == "1" and not community:
+                            community = t_label
+                        elif t_kind == "2" and len(tags) < 3:
+                            tags.append(t_label.replace("捷運-", "近捷運") + "站")
+            if h.get("direction"):
+                tags.append(str(h["direction"]).strip())
+
+            lat = h.get("latitude")
+            lng = h.get("longitude")
+            if lat is not None and lng is not None:
+                try:
+                    lat, lng = float(lat), float(lng)
+                    if not (24.90 <= lat <= 25.25 and 121.40 <= lng <= 121.70):
+                        lat, lng = None, None
+                except (ValueError, TypeError):
+                    lat, lng = None, None
+
+            rel_url = str(h.get("url") or f"/house/{hid}.html")
+            full_url = rel_url if rel_url.startswith("http") else f"https://buy.cthouse.com.tw{rel_url}"
+            img = str(h.get("hp_photo1s") or "")
+            if not img and isinstance(h.get("s_imgs"), list) and h["s_imgs"]:
+                img = str(h["s_imgs"][0])
+
+            addr = str(h.get("address") or f"台北市{district_name}").replace("臺北市", "台北市")
+            unit_price_wan = round(price_wan / total_ping, 1) if (price_wan and total_ping and total_ping > 0) else None
+
+            items_by_id[uid] = {
+                "id": uid,
+                "source": "中信房屋",
+                "sourceKey": "cthouse",
+                "district": district_name,
+                "title": str(h.get("case_name") or "").strip(),
+                "address": addr,
+                "community": community,
+                "buildingType": btype,
+                "rawType": raw_type,
+                "priceWan": round(price_wan, 1) if price_wan else None,
+                "siteOriginPriceWan": round(origin_wan, 1) if origin_wan else None,
+                "carPriceWan": round(car_price_wan, 1) if car_price_wan else None,
+                "carPing": round(car_ping, 2) if car_ping else None,
+                "totalPing": round(total_ping, 2) if total_ping else None,
+                "mainPing": round(main_ping, 2) if main_ping else None,
+                "unitPriceWan": unit_price_wan,
+                "ageYears": round(age_years, 1) if age_years is not None else None,
+                "floor": floor_text,
+                "layout": layout_text,
+                "rooms": rooms,
+                "parking": parking_text,
+                "tags": tags[:5],
+                "url": full_url,
+                "image": img,
+                "lat": lat,
+                "lng": lng,
+            }
+            page_new += 1
+
+        total_pages = int(res.get("totalpage") or 1)
+        if page_new == 0 or pg >= total_pages:
+            break
+        if pg < pages:
+            time.sleep(delay)
+
+    return list(items_by_id.values())
+
+
 def load_json_safe(path, fallback):
     if not os.path.exists(path):
         return fallback
@@ -344,7 +638,7 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
 
     moi_data = load_json_safe(moi_path, {})
     prev_listings_payload = load_json_safe(output_path, {"listings": []})
-    prev_by_source = {"yungching": [], "sinyi": []}
+    prev_by_source = {"yungching": [], "sinyi": [], "hbhousing": [], "cthouse": []}
     for old_item in prev_listings_payload.get("listings", []):
         sk = old_item.get("sourceKey")
         if sk in prev_by_source:
@@ -430,11 +724,83 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
             "updatedAt": prev_listings_payload.get("sourceStatus", {}).get("sinyi", {}).get("updatedAt", ""),
         }
 
-    # 3. 整合歷史快照（NEW / 降價追蹤）與實價登錄均價溢折價對比
+    # 3. 住商不動產（含大家房屋聯賣）
+    hb_items = []
+    hb_errors = []
+    hb_pages = int(pages_cfg.get("hbhousing", 3))
+    for d in targets:
+        dname = d["name"]
+        zcode = d["zip"]
+        try:
+            raw_list = scrape_hbhousing_district(dname, zcode, hb_pages, delay, ctx, max_price_wan=max_price_wan)
+            valid = [x for x in raw_list if is_valid_residential_listing(x, min_rooms, max_price_wan, max_age_years)]
+            hb_items.extend(valid)
+            print(f"  [住商] {dname}: {len(valid)}/{len(raw_list)} items kept")
+        except Exception as e:
+            hb_errors.append(f"{dname}: {e}")
+            print(f"  [住商 ERR] {dname}: {e}")
+        time.sleep(delay)
+
+    if hb_items:
+        collected.extend(hb_items)
+        source_status["hbhousing"] = {
+            "name": "住商不動產",
+            "status": "ok" if not hb_errors else "partial",
+            "count": len(hb_items),
+            "errors": hb_errors,
+            "updatedAt": now_iso,
+        }
+    else:
+        collected.extend(prev_by_source["hbhousing"])
+        source_status["hbhousing"] = {
+            "name": "住商不動產",
+            "status": "stale" if prev_by_source["hbhousing"] else "error",
+            "count": len(prev_by_source["hbhousing"]),
+            "errors": hb_errors or ["無回傳物件"],
+            "updatedAt": prev_listings_payload.get("sourceStatus", {}).get("hbhousing", {}).get("updatedAt", ""),
+        }
+
+    # 4. 中信房屋
+    ct_items = []
+    ct_errors = []
+    ct_pages = int(pages_cfg.get("cthouse", 3))
+    for d in targets:
+        dname = d["name"]
+        try:
+            raw_list = scrape_cthouse_district(dname, ct_pages, delay, ctx, max_price_wan=max_price_wan)
+            valid = [x for x in raw_list if is_valid_residential_listing(x, min_rooms, max_price_wan, max_age_years)]
+            ct_items.extend(valid)
+            print(f"  [中信] {dname}: {len(valid)}/{len(raw_list)} items kept")
+        except Exception as e:
+            ct_errors.append(f"{dname}: {e}")
+            print(f"  [中信 ERR] {dname}: {e}")
+        time.sleep(delay)
+
+    if ct_items:
+        collected.extend(ct_items)
+        source_status["cthouse"] = {
+            "name": "中信房屋",
+            "status": "ok" if not ct_errors else "partial",
+            "count": len(ct_items),
+            "errors": ct_errors,
+            "updatedAt": now_iso,
+        }
+    else:
+        collected.extend(prev_by_source["cthouse"])
+        source_status["cthouse"] = {
+            "name": "中信房屋",
+            "status": "stale" if prev_by_source["cthouse"] else "error",
+            "count": len(prev_by_source["cthouse"]),
+            "errors": ct_errors or ["無回傳物件"],
+            "updatedAt": prev_listings_payload.get("sourceStatus", {}).get("cthouse", {}).get("updatedAt", ""),
+        }
+
+    # 5. 整合歷史快照（NEW / 降價追蹤）與實價登錄均價溢折價對比
     moi_elev_summary = moi_data.get("summary", {}).get("elevator_used", {})
     moi_all_summary = moi_data.get("summary", {}).get("all_used", {})
     is_initial_run = len(history) == 0
     prev_districts = {x.get("district") for x in prev_listings_payload.get("listings", []) if x.get("district")}
+    prev_sources = {x.get("sourceKey") for x in prev_listings_payload.get("listings", []) if x.get("sourceKey")}
 
     enriched = []
     seen_uids = set()
@@ -446,7 +812,8 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
 
         price = item.get("priceWan")
         dname = item["district"]
-        is_new_district_baseline = (not is_initial_run) and (dname not in prev_districts)
+        skey = item.get("sourceKey")
+        is_new_baseline = (not is_initial_run) and ((dname not in prev_districts) or (skey not in prev_sources))
         hist = history.get(uid)
 
         if not hist:
@@ -455,7 +822,7 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
                 "lastSeen": today_str,
                 "initialPriceWan": price,
                 "lastPriceWan": price,
-                "baselineOnly": is_initial_run or is_new_district_baseline,
+                "baselineOnly": is_initial_run or is_new_baseline,
                 "priceEvents": [{"date": today_str, "priceWan": price}],
             }
             history[uid] = hist
