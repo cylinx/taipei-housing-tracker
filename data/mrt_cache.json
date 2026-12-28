@@ -6464,5 +6464,23 @@
     "parkingMethod": "機械",
     "carPing": null,
     "siteUniPrice": null
+  },
+  "sy_1340PC": {
+    "detailV2": true,
+    "lat": 24.988237,
+    "lng": 121.548357,
+    "isParking": true,
+    "parking": "1個坡道平面(車位總價：300萬)",
+    "carPriceWan": 300.0,
+    "carPing": 13.51,
+    "mainPing": 24.42,
+    "floor": "7/9樓",
+    "siteUniPrice": null
+  },
+  "hb_YS209022": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 12.67,
+    "siteUniPrice": null
   }
 }
