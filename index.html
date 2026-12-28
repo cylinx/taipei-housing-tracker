@@ -540,6 +540,110 @@
     .badge-fair { background: #f1f5f9; color: #475569; }
     .badge-high { background: var(--amber-bg); color: #92400e; border: 1px solid #fde68a; }
     .badge-mrt { background: #ecfeff; color: #155e75; border: 1px solid #a5f3fc; }
+    .badge-dup { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
+    .badge-spread { background: #fff1f2; color: #be123c; border: 1px solid #fecdd3; }
+
+    /* 相同物件展開比價區塊 */
+    .dup-compare-wrap {
+      margin: 0 12px 10px;
+      border: 1px solid #c7d2fe;
+      border-radius: 10px;
+      background: #f8fafc;
+      overflow: hidden;
+    }
+
+    .dup-compare-toggle {
+      width: 100%;
+      border: none;
+      background: #eef2ff;
+      color: #312e81;
+      padding: 8px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      text-align: left;
+    }
+
+    .dup-compare-toggle:hover { background: #e0e7ff; }
+
+    .dup-compare-list {
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: #ffffff;
+    }
+
+    .dup-row {
+      display: grid;
+      grid-template-columns: 74px 90px 1fr auto;
+      gap: 8px;
+      align-items: center;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+    }
+
+    .dup-row.best {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+    }
+
+    .dup-src {
+      font-weight: 700;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .dup-price-col {
+      font-weight: 800;
+      color: var(--red);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .dup-diff-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 4px;
+      margin-left: 3px;
+    }
+
+    .dup-diff-best { background: #d1fae5; color: #065f46; }
+    .dup-diff-more { background: #fee2e2; color: #b91c1c; }
+
+    .dup-title-col {
+      min-width: 0;
+      color: #475569;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .dup-title-col a {
+      color: #1e293b;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .dup-title-col a:hover { color: var(--primary); text-decoration: underline; }
+
+    @media (max-width: 560px) {
+      .dup-row {
+        grid-template-columns: 68px 1fr auto;
+      }
+      .dup-title-col {
+        grid-column: 1 / -1;
+      }
+    }
 
     .l-title {
       font-size: 0.96rem;
@@ -963,6 +1067,8 @@
         <button type="button" class="btn-sm" onclick="setQuickBudget(4000)">4000萬內</button>
         <button type="button" class="btn-sm" onclick="setQuickBudget(null)">不限預算</button>
 
+        <button type="button" class="toggle-chip active" id="chipFoldDup" onclick="toggleFoldDuplicates()">📚 折疊相同物件</button>
+        <button type="button" class="toggle-chip" id="chipOnlySpread" onclick="toggleQuickChip('onlySpread')">💸 只看有價差</button>
         <button type="button" class="toggle-chip" id="chipMrt500" onclick="toggleQuickMrt500()">🚇 捷運 500m 內</button>
         <button type="button" class="toggle-chip" id="chipHasPark" onclick="toggleQuickParking('HAS')">🚗 含車位</button>
         <button type="button" class="toggle-chip" id="chipFlatPark" onclick="toggleQuickParking('FLAT')">🅿️ 坡道平面</button>
@@ -982,6 +1088,7 @@
         <label for="fSort" style="font-size:0.8rem; white-space:nowrap;">排序：</label>
         <select id="fSort" onchange="resetPageAndRenderListings()" style="width:auto; min-width:190px;">
           <option value="recommended">推薦（新上架 / 降價 / 折價優先）</option>
+          <option value="spreadDesc">跨仲介價差：由大到小</option>
           <option value="mrtAsc">捷運距離：由近到遠</option>
           <option value="vsMoiAsc">相對同區實登（最划算優先）</option>
           <option value="priceAsc">總價：由低到高</option>
@@ -1032,10 +1139,11 @@
         minBudgetWan: parsed.minBudgetWan ?? '',
         maxBudgetWan: parsed.maxBudgetWan ?? '',
         mrtMaxDist: parsed.mrtMaxDist ?? '99999',
-        parkingFilter: parsed.parkingFilter ?? 'ALL'
+        parkingFilter: parsed.parkingFilter ?? 'ALL',
+        foldDuplicates: parsed.foldDuplicates !== undefined ? Boolean(parsed.foldDuplicates) : true
       };
     } catch (_) {
-      return { favorites: [], hidden: [], notes: {}, minBudgetWan: '', maxBudgetWan: '', mrtMaxDist: '99999', parkingFilter: 'ALL' };
+      return { favorites: [], hidden: [], notes: {}, minBudgetWan: '', maxBudgetWan: '', mrtMaxDist: '99999', parkingFilter: 'ALL', foldDuplicates: true };
     }
   }
 
@@ -1060,9 +1168,11 @@
     onlyDrop: false,
     belowMoi: false,
     onlyFav: false,
-    showHidden: false
+    showHidden: false,
+    onlySpread: false
   };
 
+  let expandedGroups = new Set();
   let visibleLimit = 36;
 
   function escapeHtml(str) {
@@ -1432,6 +1542,19 @@
     if (prev === 'ALL' || counts[prev]) sel.value = prev;
   }
 
+  function toggleFoldDuplicates() {
+    userPrefs.foldDuplicates = !userPrefs.foldDuplicates;
+    document.getElementById('chipFoldDup').classList.toggle('active', userPrefs.foldDuplicates);
+    saveUserPrefs();
+    resetPageAndRenderListings();
+  }
+
+  function toggleCompareGroup(groupKey) {
+    if (expandedGroups.has(groupKey)) expandedGroups.delete(groupKey);
+    else expandedGroups.add(groupKey);
+    renderListings();
+  }
+
   function toggleQuickChip(key) {
     quickFlags[key] = !quickFlags[key];
     const idMap = {
@@ -1439,7 +1562,8 @@
       onlyDrop: 'chipOnlyDrop',
       belowMoi: 'chipBelowMoi',
       onlyFav: 'chipOnlyFav',
-      showHidden: 'chipShowHidden'
+      showHidden: 'chipShowHidden',
+      onlySpread: 'chipOnlySpread'
     };
     document.getElementById(idMap[key]).classList.toggle('active', quickFlags[key]);
     resetPageAndRenderListings();
@@ -1469,6 +1593,9 @@
     document.getElementById('fSort').value = 'recommended';
     Object.keys(quickFlags).forEach(k => { quickFlags[k] = false; });
     document.querySelectorAll('.toggle-chip').forEach(el => el.classList.remove('active'));
+    userPrefs.foldDuplicates = true;
+    document.getElementById('chipFoldDup').classList.add('active');
+    saveUserPrefs();
     resetPageAndRenderListings();
   }
 
@@ -1495,14 +1622,17 @@
     renderListings();
   }
 
-  function toggleHidden(id) {
-    const idx = userPrefs.hidden.indexOf(id);
-    if (idx === -1) {
-      userPrefs.hidden.push(id);
-      showToast('已隱藏此物件（可點「顯示已隱藏」找回）');
+  function toggleHidden(id, groupIdsCsv = '') {
+    const ids = groupIdsCsv ? groupIdsCsv.split(',').filter(Boolean) : [id];
+    const allHidden = ids.every(x => userPrefs.hidden.includes(x));
+    if (!allHidden) {
+      ids.forEach(x => {
+        if (!userPrefs.hidden.includes(x)) userPrefs.hidden.push(x);
+      });
+      showToast(ids.length > 1 ? `已一鍵隱藏此同物件全部 ${ids.length} 筆刊登` : '已隱藏此物件（可點「顯示已隱藏」找回）');
     } else {
-      userPrefs.hidden.splice(idx, 1);
-      showToast('已恢復顯示此物件');
+      userPrefs.hidden = userPrefs.hidden.filter(x => !ids.includes(x));
+      showToast(ids.length > 1 ? `已恢復顯示此物件全部 ${ids.length} 筆刊登` : '已恢復顯示此物件');
     }
     saveUserPrefs();
     renderListings();
@@ -1592,6 +1722,7 @@
       if (quickFlags.onlyNew && !item.isNew) return false;
       if (quickFlags.onlyDrop && !(item.priceDropWan > 0)) return false;
       if (quickFlags.belowMoi && !(item.vsMoiPct !== null && item.vsMoiPct <= 0)) return false;
+      if (quickFlags.onlySpread && !((item.dupPriceSpreadWan || 0) > 0)) return false;
 
       if (fDist !== 'ALL' && item.district !== fDist) return false;
       if (fType !== 'ALL' && item.buildingType !== fType) return false;
@@ -1623,8 +1754,79 @@
       return true;
     });
 
+    // 依設定決定是否將相同物件（同 dupGroupId）折疊為單一比價卡片
+    let entries = [];
+    if (userPrefs.foldDuplicates) {
+      const groupMap = new Map();
+      filtered.forEach(item => {
+        const gKey = item.dupGroupId || `single_${item.id}`;
+        if (!groupMap.has(gKey)) groupMap.set(gKey, []);
+        groupMap.get(gKey).push(item);
+      });
+
+      groupMap.forEach((members, gKey) => {
+        // 挑選最佳代表物件：開價最低優先 > 已扣車位單價 > 精確捷運座標 > 有圖 > 資訊完整
+        const sortedMembers = [...members].sort((a, b) => {
+          const pa = a.priceWan || 1e9;
+          const pb = b.priceWan || 1e9;
+          if (pa !== pb) return pa - pb;
+          const ea = a.unitPriceExcludesParking ? 0 : 1;
+          const eb = b.unitPriceExcludesParking ? 0 : 1;
+          if (ea !== eb) return ea - eb;
+          const ma = a.mrtPrecision === 'exact' ? 0 : 1;
+          const mb = b.mrtPrecision === 'exact' ? 0 : 1;
+          if (ma !== mb) return ma - mb;
+          return (b.image ? 1 : 0) - (a.image ? 1 : 0);
+        });
+        const rep = sortedMembers[0];
+        const prices = sortedMembers.map(m => m.priceWan).filter(p => p > 0);
+        const minP = prices.length ? Math.min(...prices) : rep.priceWan;
+        const maxP = prices.length ? Math.max(...prices) : rep.priceWan;
+        const spread = (minP && maxP) ? Math.round((maxP - minP) * 10) / 10 : 0;
+        const brokers = Array.from(new Set(sortedMembers.map(m => m.source)));
+
+        entries.push({
+          groupKey: gKey,
+          rep,
+          members: sortedMembers,
+          brokerCount: brokers.length,
+          minPriceWan: minP,
+          maxPriceWan: maxP,
+          spreadWan: spread,
+          anyNew: sortedMembers.some(m => m.isNew),
+          maxDropWan: Math.max(...sortedMembers.map(m => m.priceDropWan || 0)),
+          anyFav: sortedMembers.some(m => favSet.has(m.id)),
+          allHidden: sortedMembers.every(m => hideSet.has(m.id))
+        });
+      });
+
+      if (quickFlags.onlySpread) {
+        entries = entries.filter(e => e.spreadWan > 0);
+      }
+    } else {
+      entries = filtered.map(item => ({
+        groupKey: `single_${item.id}`,
+        rep: item,
+        members: [item],
+        brokerCount: 1,
+        minPriceWan: item.priceWan,
+        maxPriceWan: item.priceWan,
+        spreadWan: item.dupPriceSpreadWan || 0,
+        anyNew: Boolean(item.isNew),
+        maxDropWan: item.priceDropWan || 0,
+        anyFav: favSet.has(item.id),
+        allHidden: hideSet.has(item.id)
+      }));
+    }
+
     // 排序
-    filtered.sort((a, b) => {
+    entries.sort((ea, eb) => {
+      const a = ea.rep;
+      const b = eb.rep;
+      if (fSort === 'spreadDesc') {
+        if (eb.spreadWan !== ea.spreadWan) return eb.spreadWan - ea.spreadWan;
+        return eb.members.length - ea.members.length;
+      }
       if (fSort === 'priceAsc') return (a.priceWan || 1e9) - (b.priceWan || 1e9);
       if (fSort === 'priceDesc') return (b.priceWan || 0) - (a.priceWan || 0);
       if (fSort === 'unitAsc') return (a.unitPriceWan || 1e9) - (b.unitPriceWan || 1e9);
@@ -1633,24 +1835,29 @@
       if (fSort === 'mrtAsc') return (a.mrtDistanceM ?? 999999) - (b.mrtDistanceM ?? 999999);
       if (fSort === 'vsMoiAsc') return (a.vsMoiPct ?? 999) - (b.vsMoiPct ?? 999);
       // recommended
-      const aNew = a.isNew ? 0 : 1;
-      const bNew = b.isNew ? 0 : 1;
+      const aNew = ea.anyNew ? 0 : 1;
+      const bNew = eb.anyNew ? 0 : 1;
       if (aNew !== bNew) return aNew - bNew;
-      const aDrop = (a.priceDropWan || 0) > 0 ? 0 : 1;
-      const bDrop = (b.priceDropWan || 0) > 0 ? 0 : 1;
+      const aDrop = ea.maxDropWan > 0 ? 0 : 1;
+      const bDrop = eb.maxDropWan > 0 ? 0 : 1;
       if (aDrop !== bDrop) return aDrop - bDrop;
       return (a.vsMoiPct ?? 999) - (b.vsMoiPct ?? 999);
     });
 
     // KPI 更新
-    document.getElementById('kpiMatched').textContent = filtered.length.toLocaleString();
-    document.getElementById('kpiNew').textContent = filtered.filter(x => x.isNew).length.toLocaleString();
-    document.getElementById('kpiDrop').textContent = filtered.filter(x => x.priceDropWan > 0).length.toLocaleString();
+    const matchedRawCount = entries.reduce((sum, e) => sum + e.members.length, 0);
+    document.getElementById('kpiMatched').textContent = userPrefs.foldDuplicates
+      ? `${entries.length.toLocaleString()} 戶`
+      : `${entries.length.toLocaleString()} 筆`;
+    document.getElementById('kpiNew').textContent = entries.filter(e => e.anyNew).length.toLocaleString();
+    document.getElementById('kpiDrop').textContent = entries.filter(e => e.maxDropWan > 0).length.toLocaleString();
     document.getElementById('kpiFavHide').textContent = `${userPrefs.favorites.length} / ${userPrefs.hidden.length}`;
 
-    const shown = filtered.slice(0, visibleLimit);
-    document.getElementById('listCountInfo').textContent =
-      `顯示 ${shown.length} / 共 ${filtered.length} 筆符合條件（總收錄 ${allItems.length} 筆）`;
+    const shown = entries.slice(0, visibleLimit);
+    const spreadGroupsInView = entries.filter(e => e.spreadWan > 0).length;
+    document.getElementById('listCountInfo').textContent = userPrefs.foldDuplicates
+      ? `顯示 ${shown.length} / 共 ${entries.length} 戶（已折疊 ${matchedRawCount} 筆刊登，其中 ${spreadGroupsInView} 戶有跨仲介價差）`
+      : `顯示 ${shown.length} / 共 ${entries.length} 筆符合條件（總收錄 ${allItems.length} 筆）`;
 
     const grid = document.getElementById('listingsGrid');
     if (shown.length === 0) {
@@ -1659,11 +1866,17 @@
       return;
     }
 
-    grid.innerHTML = shown.map(item => {
-      const isFav = favSet.has(item.id);
-      const isHidden = hideSet.has(item.id);
-      const note = userPrefs.notes[item.id] || '';
+    grid.innerHTML = shown.map(entry => {
+      const item = entry.rep;
+      const members = entry.members;
+      const isMulti = members.length >= 2;
+      const isFav = entry.anyFav;
+      const isHidden = entry.allHidden;
+      const memberIdsCsv = members.map(m => m.id).join(',');
+      const note = members.map(m => userPrefs.notes[m.id]).find(Boolean) || '';
       const safeId = escapeHtml(item.id);
+      const safeGroupKey = escapeHtml(entry.groupKey);
+      const safeIdsCsv = escapeHtml(memberIdsCsv);
 
       // 溢折價徽章
       let moiBadge = '';
@@ -1676,11 +1889,26 @@
         moiBadge = `<span class="badge ${cls}" title="開價 ${item.unitPriceWan} 萬/坪 vs ${item.district}近期電梯實登均價 ${item.districtMoiAvg} 萬/坪">${escapeHtml(label)}</span>`;
       }
 
-      const dropBadge = item.priceDropWan > 0
-        ? `<span class="badge badge-drop">📉 降 ${Number(item.priceDropWan).toLocaleString()} 萬</span>`
+      const dropBadge = entry.maxDropWan > 0
+        ? `<span class="badge badge-drop">📉 降 ${Number(entry.maxDropWan).toLocaleString()} 萬</span>`
         : '';
 
-      const newBadge = item.isNew ? `<span class="badge badge-new">🆕 NEW</span>` : '';
+      const newBadge = entry.anyNew ? `<span class="badge badge-new">🆕 NEW</span>` : '';
+
+      let dupBadge = '';
+      let spreadBadge = '';
+      if (isMulti) {
+        const bText = entry.brokerCount > 1 ? `${entry.brokerCount}家刊登・共${members.length}筆` : `同物件 ${members.length} 筆`;
+        dupBadge = `<span class="badge badge-dup">📚 ${bText}</span>`;
+        if (entry.spreadWan > 0) {
+          spreadBadge = `<span class="badge badge-spread">💸 價差 ${Number(entry.spreadWan).toLocaleString()} 萬</span>`;
+        }
+      } else if (!userPrefs.foldDuplicates && item.dupGroupSize > 1) {
+        dupBadge = `<span class="badge badge-dup">📚 同物件共 ${item.dupGroupSize} 筆</span>`;
+        if (item.dupPriceSpreadWan > 0) {
+          spreadBadge = `<span class="badge badge-spread">💸 價差 ${Number(item.dupPriceSpreadWan).toLocaleString()} 萬</span>`;
+        }
+      }
 
       let mrtBadge = '';
       if (item.nearestMrt && item.mrtDistanceM !== null && item.mrtDistanceM !== undefined) {
@@ -1734,8 +1962,59 @@
         ? `<div class="l-note-preview">📝 ${escapeHtml(note)}</div>`
         : '';
 
+      // 相同物件跨仲介比價折疊面板
+      let compareHtml = '';
+      if (isMulti) {
+        const isExpanded = expandedGroups.has(entry.groupKey);
+        const rangeText = entry.spreadWan > 0
+          ? `最低 ${Number(entry.minPriceWan).toLocaleString()} 萬 ～ 最高 ${Number(entry.maxPriceWan).toLocaleString()} 萬（差價 ${Number(entry.spreadWan).toLocaleString()} 萬）`
+          : `各筆開價相同（${Number(entry.minPriceWan).toLocaleString()} 萬）`;
+
+        const rowsHtml = isExpanded ? `
+          <div class="dup-compare-list">
+            ${members.map(m => {
+              const diff = (m.priceWan && entry.minPriceWan) ? Math.round((m.priceWan - entry.minPriceWan) * 10) / 10 : 0;
+              const isBest = diff <= 0;
+              const diffTag = entry.spreadWan > 0
+                ? (isBest
+                    ? `<span class="dup-diff-tag dup-diff-best">最低</span>`
+                    : `<span class="dup-diff-tag dup-diff-more">+${diff.toLocaleString()}萬</span>`)
+                : '';
+              const uStr = m.unitPriceWan
+                ? `${m.unitPriceWan}萬/坪${m.hasParking && m.unitPriceExcludesParking === false ? '(含車)' : ''}`
+                : '';
+              return `
+                <div class="dup-row ${isBest && entry.spreadWan > 0 ? 'best' : ''}">
+                  <span class="dup-src">${escapeHtml(m.source)}</span>
+                  <span class="dup-price-col">${m.priceWan ? Number(m.priceWan).toLocaleString() : '--'}萬${diffTag}</span>
+                  <div class="dup-title-col">
+                    <a href="${escapeHtml(m.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(m.title || '查看詳情')}</a>
+                    ${uStr ? `<span style="color:var(--muted); margin-left:4px;">(${escapeHtml(uStr)})</span>` : ''}
+                  </div>
+                  <a class="l-btn" href="${escapeHtml(m.url)}" target="_blank" rel="noopener noreferrer">查看 ↗</a>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        ` : '';
+
+        compareHtml = `
+          <div class="dup-compare-wrap">
+            <button type="button" class="dup-compare-toggle" onclick="toggleCompareGroup('${safeGroupKey}')">
+              <span>⚖️ ${isExpanded ? '收合' : '展開'}跨仲介比價（${members.length} 筆）：${rangeText}</span>
+              <span>${isExpanded ? '▴' : '▾'}</span>
+            </button>
+            ${rowsHtml}
+          </div>
+        `;
+      }
+
       const imgHtml = item.image
         ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">`
+        : '';
+
+      const priceRangeInline = isMulti && entry.spreadWan > 0
+        ? `<span style="font-size:0.78rem; color:#be123c; font-weight:700;">~ ${Number(entry.maxPriceWan).toLocaleString()}萬</span>`
         : '';
 
       return `
@@ -1743,12 +2022,14 @@
           <div class="l-card-top">
             <div class="l-thumb">
               ${imgHtml}
-              <span class="src-tag">${escapeHtml(item.source)}</span>
+              <span class="src-tag">${escapeHtml(item.source)}${isMulti ? ` 等${entry.brokerCount}家` : ''}</span>
             </div>
             <div class="l-main">
               <div class="badges-row">
                 <span class="badge badge-dist">${escapeHtml(item.district)}</span>
                 <span class="badge badge-type">${escapeHtml(item.buildingType)}</span>
+                ${dupBadge}
+                ${spreadBadge}
                 ${newBadge}
                 ${dropBadge}
                 ${mrtBadge}
@@ -1758,6 +2039,7 @@
               <div class="l-addr">${escapeHtml(item.address)}${item.community ? ` ・ ${escapeHtml(item.community)}` : ''}</div>
               <div class="l-price-row">
                 <span class="l-price">${item.priceWan ? Number(item.priceWan).toLocaleString() : '--'} 萬</span>
+                ${priceRangeInline}
                 ${originPrice}
                 ${unitPriceHtml}
                 ${item.districtMoiAvg ? `<span style="font-size:0.74rem; color:var(--muted);">(同區實登 ${item.districtMoiAvg})</span>` : ''}
@@ -1767,24 +2049,25 @@
 
           <div class="l-specs">${specs.map(s => `<span>${s}</span>`).join('')}</div>
           ${tagsHtml}
+          ${compareHtml}
           ${noteHtml}
 
           <div class="l-footer">
             <div class="l-footer-left">
               <button type="button" class="l-btn ${isFav ? 'fav-on' : ''}" onclick="toggleFavorite('${safeId}')">${isFav ? '★ 已收藏' : '☆ 收藏'}</button>
               <button type="button" class="l-btn" onclick="editNote('${safeId}')">📝 筆記</button>
-              <button type="button" class="l-btn" onclick="toggleHidden('${safeId}')">${isHidden ? '👁️ 取消隱藏' : '🙈 隱藏'}</button>
+              <button type="button" class="l-btn" onclick="toggleHidden('${safeId}', '${safeIdsCsv}')">${isHidden ? '👁️ 取消隱藏' : (isMulti ? `🙈 隱藏全組(${members.length})` : '🙈 隱藏')}</button>
             </div>
-            <a class="l-btn primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">原站詳情 ↗</a>
+            <a class="l-btn primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${isMulti ? '最低價原站 ↗' : '原站詳情 ↗'}</a>
           </div>
         </article>
       `;
     }).join('');
 
     const loadMoreWrap = document.getElementById('loadMoreWrap');
-    if (filtered.length > visibleLimit) {
+    if (entries.length > visibleLimit) {
       loadMoreWrap.style.display = 'block';
-      loadMoreWrap.querySelector('button').textContent = `載入更多物件（尚有 ${filtered.length - visibleLimit} 筆）`;
+      loadMoreWrap.querySelector('button').textContent = `載入更多物件（尚有 ${entries.length - visibleLimit} ${userPrefs.foldDuplicates ? '戶' : '筆'}）`;
     } else {
       loadMoreWrap.style.display = 'none';
     }
@@ -1820,6 +2103,7 @@
       document.getElementById('chipMrt500').classList.toggle('active', userPrefs.mrtMaxDist === '500');
       document.getElementById('fParking').value = userPrefs.parkingFilter || 'ALL';
       syncParkingChips(userPrefs.parkingFilter || 'ALL');
+      document.getElementById('chipFoldDup').classList.toggle('active', userPrefs.foldDuplicates);
       populateMrtStationDropdown();
 
       renderTrends();

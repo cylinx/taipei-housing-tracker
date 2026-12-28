@@ -15,8 +15,12 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import defaultdict
 from datetime import datetime, timezone, timedelta
-from bs4 import BeautifulSoup
+try:
+    from bs4 import BeautifulSoup
+except ImportError:
+    BeautifulSoup = None
 from mrt_distance import enrich_listings_with_details_and_mrt
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
@@ -624,6 +628,126 @@ def load_json_safe(path, fallback):
         return fallback
 
 
+def _norm_floor_pair(floor_text):
+    s = str(floor_text or "").replace("共", "").replace("樓", "").strip()
+    m = re.match(r"^(B?\d+(?:~B?\d+)?)/(\d+)$", s)
+    return (m.group(1), m.group(2)) if m else (None, None)
+
+
+def _norm_road_name(addr):
+    s = str(addr or "").replace("臺北市", "台北市")
+    s = re.sub(r"^台北市.{2,3}區", "", s)
+    tr = str.maketrans("123456789", "一二三四五六七八九")
+    s = re.sub(r"(\d)段", lambda m: m.group(1).translate(tr) + "段", s)
+    return s.strip()
+
+
+def _are_same_unit(a, b):
+    if a.get("district") != b.get("district"):
+        return False
+    pa, pb = a.get("totalPing"), b.get("totalPing")
+    if not pa or not pb or abs(pa - pb) > 0.25:
+        return False
+    ra, rb = a.get("rooms"), b.get("rooms")
+    if ra and rb and ra != rb:
+        return False
+    aa, ab = a.get("ageYears"), b.get("ageYears")
+    if aa is not None and ab is not None and abs(aa - ab) > 1.2:
+        return False
+    fa1, ft1 = _norm_floor_pair(a.get("floor"))
+    fa2, ft2 = _norm_floor_pair(b.get("floor"))
+    if fa1 and fa2 and fa1 != fa2:
+        return False
+    if ft1 and ft2 and ft1 != ft2:
+        return False
+    ma, mb = a.get("mainPing"), b.get("mainPing")
+    if ma is not None and mb is not None and abs(ma - mb) > 1.0:
+        return False
+    pra, prb = a.get("priceWan"), b.get("priceWan")
+    if pra and prb and abs(pra - prb) / max(pra, prb) > 0.18:
+        return False
+    road_a, road_b = _norm_road_name(a.get("address")), _norm_road_name(b.get("address"))
+    road_match = bool(road_a and road_b and (road_a == road_b or road_a in road_b or road_b in road_a))
+    if not road_match:
+        main_close = (ma is not None and mb is not None and abs(ma - mb) <= 0.3)
+        if not (abs(pa - pb) <= 0.08 and main_close):
+            return False
+    return True
+
+
+def assign_duplicate_groups(listings):
+    """
+    以 Union-Find 找出跨平台/同平台疑似相同物件（同區、同路段、同建坪/主+陽、同樓層、同房數、同屋齡），
+    寫入 dupGroupId / dupGroupSize / dupBrokerCount / dupMinPriceWan / dupMaxPriceWan / dupPriceSpreadWan。
+    """
+    n = len(listings)
+    parent = list(range(n))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(i, j):
+        ri, rj = find(i), find(j)
+        if ri != rj:
+            parent[ri] = rj
+
+    by_dist = defaultdict(list)
+    for idx, it in enumerate(listings):
+        by_dist[it.get("district", "")].append(idx)
+
+    for idxs in by_dist.values():
+        k = len(idxs)
+        for i in range(k):
+            ii = idxs[i]
+            a = listings[ii]
+            for j in range(i + 1, k):
+                jj = idxs[j]
+                if _are_same_unit(a, listings[jj]):
+                    union(ii, jj)
+
+    clusters = defaultdict(list)
+    for idx in range(n):
+        clusters[find(idx)].append(idx)
+
+    multi_group_count = 0
+    spread_group_count = 0
+
+    for idxs in clusters.values():
+        members = [listings[i] for i in idxs]
+        if len(members) >= 2:
+            multi_group_count += 1
+            stable_gid = "g_" + min(str(m["id"]) for m in members)
+            prices = [m["priceWan"] for m in members if m.get("priceWan")]
+            min_p = min(prices) if prices else None
+            max_p = max(prices) if prices else None
+            spread = round(max_p - min_p, 1) if (min_p is not None and max_p is not None) else 0.0
+            if spread > 0:
+                spread_group_count += 1
+            broker_cnt = len({m.get("sourceKey") for m in members if m.get("sourceKey")})
+            for m in members:
+                m["dupGroupId"] = stable_gid
+                m["dupGroupSize"] = len(members)
+                m["dupBrokerCount"] = broker_cnt
+                m["dupMinPriceWan"] = min_p
+                m["dupMaxPriceWan"] = max_p
+                m["dupPriceSpreadWan"] = spread
+        else:
+            m = members[0]
+            m["dupGroupId"] = None
+            m["dupGroupSize"] = 1
+            m["dupBrokerCount"] = 1
+            m["dupMinPriceWan"] = m.get("priceWan")
+            m["dupMaxPriceWan"] = m.get("priceWan")
+            m["dupPriceSpreadWan"] = 0.0
+
+    unique_count = len(clusters)
+    print(f"  [DEDUP] Unique properties={unique_count} / {n} raw listings | multi_groups={multi_group_count}, with_price_spread={spread_group_count}")
+    return unique_count, multi_group_count, spread_group_count
+
+
 def fetch_all_listings(config_path, moi_path, history_path, output_path):
     with open(config_path, "r", encoding="utf-8") as f:
         cfg = json.load(f)["listings"]
@@ -888,6 +1012,9 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
         else:
             item_out["vsMoiPct"] = None
 
+    # 3.7 相同物件跨平台分群與價差計算（供網頁折疊與比價）
+    unique_count, multi_group_count, spread_group_count = assign_duplicate_groups(enriched)
+
     # 依「新上架 > 有降價 > 相對實登折價幅度 > 總價由低到高」排序
     enriched.sort(key=lambda x: (
         0 if x.get("isNew") else 1,
@@ -914,6 +1041,9 @@ def fetch_all_listings(config_path, moi_path, history_path, output_path):
             "maxAgeYears": max_age_years,
         },
         "totalCount": len(enriched),
+        "uniquePropertyCount": unique_count,
+        "multiGroupCount": multi_group_count,
+        "priceSpreadGroupCount": spread_group_count,
         "newCount": sum(1 for x in enriched if x.get("isNew")),
         "priceDropCount": sum(1 for x in enriched if (x.get("priceDropWan") or 0) > 0),
         "sourceStatus": source_status,
