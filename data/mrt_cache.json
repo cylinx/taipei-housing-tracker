@@ -6482,5 +6482,23 @@
     "parkingMethod": "坡道平面車位",
     "carPing": 12.67,
     "siteUniPrice": null
+  },
+  "hb_WS94055": {
+    "detailV2": true,
+    "parkingMethod": "平面",
+    "carPing": 8.44,
+    "siteUniPrice": null
+  },
+  "hb_QS55045": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 4.5,
+    "siteUniPrice": null
+  },
+  "hb_QS46269": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械車位",
+    "carPing": 9.32,
+    "siteUniPrice": null
   }
 }
