@@ -6500,5 +6500,47 @@
     "parkingMethod": "坡道機械車位",
     "carPing": 9.32,
     "siteUniPrice": null
+  },
+  "yc_5606924": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7532740": {
+    "detailV2": true,
+    "carPing": 10.72,
+    "carPriceWan": 180.0,
+    "siteExParkUniPrice": 58.69
+  },
+  "yc_7652682": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7654130": {
+    "detailV2": true,
+    "carPing": 7.27,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 130.07
+  },
+  "yc_7649832": {
+    "detailV2": true,
+    "carPing": 11.74,
+    "carPriceWan": 350.0,
+    "siteExParkUniPrice": 92.51
+  },
+  "hb_WS94159": {
+    "detailV2": true,
+    "parkingMethod": "倉儲式",
+    "carPing": 2.21,
+    "siteUniPrice": null
+  },
+  "hb_YS209169": {
+    "detailV2": true,
+    "parkingMethod": "坡道機械",
+    "carPing": null,
+    "siteUniPrice": 83.17
   }
 }
