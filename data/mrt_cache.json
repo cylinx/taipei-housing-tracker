@@ -6542,5 +6542,77 @@
     "parkingMethod": "坡道機械",
     "carPing": null,
     "siteUniPrice": 83.17
+  },
+  "yc_7222325": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7063369": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7156089": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_7261154": {
+    "detailV2": true,
+    "carPing": 8.27,
+    "carPriceWan": 320.0,
+    "siteExParkUniPrice": 56.19
+  },
+  "yc_7386691": {
+    "detailV2": true,
+    "carPing": 8.74,
+    "carPriceWan": 250.0,
+    "siteExParkUniPrice": null
+  },
+  "yc_7563152": {
+    "detailV2": true,
+    "carPing": null,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6263481": {
+    "detailV2": true,
+    "carPing": 7.01,
+    "carPriceWan": null,
+    "siteExParkUniPrice": null
+  },
+  "yc_6816131": {
+    "detailV2": true,
+    "carPing": 10.37,
+    "carPriceWan": 200.0,
+    "siteExParkUniPrice": 67.51
+  },
+  "yc_7577875": {
+    "detailV2": true,
+    "carPing": 9.78,
+    "carPriceWan": 170.0,
+    "siteExParkUniPrice": 104.8
+  },
+  "hb_WS94218": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 8.24,
+    "siteUniPrice": null
+  },
+  "hb_WS93818": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": null,
+    "siteUniPrice": null
+  },
+  "hb_HS58881": {
+    "detailV2": true,
+    "parkingMethod": "雙車庫",
+    "carPing": null,
+    "siteUniPrice": null
   }
 }
