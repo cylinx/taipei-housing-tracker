@@ -1,9 +1,8 @@
 {
-  "updatedAt": "2026-12-31T15:07:58+08:00",
+  "updatedAt": "2027-01-01T15:31:01+08:00",
   "source": "內政部不動產交易實價登錄開放資料 (plvr.land.moi.gov.tw)",
   "methodology": "台北市12區中古住宅（屋齡≥5年），已排除車位價積、親友/特殊交易、預售與毛胚屋，單價為萬/坪。",
   "loadedSeasons": [
-    "112S4",
     "113S1",
     "113S2",
     "113S3",
@@ -15,20 +14,12 @@
     "115S1",
     "115S2",
     "115S3",
-    "10d_20261001",
-    "10d_20261011",
-    "10d_20261021",
-    "10d_20261101",
-    "10d_20261111",
-    "10d_20261121",
-    "10d_20261201",
-    "10d_20261211",
+    "115S4",
     "current"
   ],
-  "totalRawRows": 78269,
-  "totalValidDeals": 35984,
+  "totalRawRows": 72265,
+  "totalValidDeals": 32722,
   "months": [
-    "2024-06",
     "2024-07",
     "2024-08",
     "2024-09",
@@ -76,11 +67,6 @@
   "series": {
     "all_used": {
       "中正區": [
-        {
-          "avg": 94.6,
-          "median": 94.8,
-          "count": 80
-        },
         {
           "avg": 99.2,
           "median": 92.1,
@@ -197,9 +183,9 @@
           "count": 45
         },
         {
-          "avg": 102.8,
-          "median": 95.9,
-          "count": 52
+          "avg": 105.6,
+          "median": 97.0,
+          "count": 53
         },
         {
           "avg": 103.8,
@@ -207,27 +193,22 @@
           "count": 47
         },
         {
-          "avg": 104.3,
-          "median": 95.7,
-          "count": 41
+          "avg": 105.1,
+          "median": 98.8,
+          "count": 45
         },
         {
-          "avg": 103.7,
-          "median": 100.0,
-          "count": 36
+          "avg": 103.9,
+          "median": 99.9,
+          "count": 39
         },
         {
-          "avg": 102.0,
-          "median": 95.7,
-          "count": 15
+          "avg": 105.5,
+          "median": 96.0,
+          "count": 26
         }
       ],
       "大同區": [
-        {
-          "avg": 74.8,
-          "median": 74.5,
-          "count": 53
-        },
         {
           "avg": 74.7,
           "median": 69.0,
@@ -339,9 +320,9 @@
           "count": 38
         },
         {
-          "avg": 80.8,
-          "median": 83.8,
-          "count": 45
+          "avg": 80.9,
+          "median": 84.0,
+          "count": 46
         },
         {
           "avg": 75.6,
@@ -349,32 +330,27 @@
           "count": 31
         },
         {
-          "avg": 76.1,
-          "median": 73.5,
-          "count": 27
-        },
-        {
-          "avg": 80.5,
-          "median": 87.0,
-          "count": 16
-        },
-        {
-          "avg": 72.5,
-          "median": 66.7,
-          "count": 12
-        },
-        {
           "avg": 76.0,
-          "median": 82.6,
-          "count": 17
+          "median": 73.2,
+          "count": 28
+        },
+        {
+          "avg": 80.4,
+          "median": 87.0,
+          "count": 18
+        },
+        {
+          "avg": 70.3,
+          "median": 66.6,
+          "count": 13
+        },
+        {
+          "avg": 75.1,
+          "median": 70.0,
+          "count": 19
         }
       ],
       "中山區": [
-        {
-          "avg": 87.1,
-          "median": 80.2,
-          "count": 217
-        },
         {
           "avg": 86.8,
           "median": 84.8,
@@ -486,42 +462,37 @@
           "count": 110
         },
         {
-          "avg": 85.4,
-          "median": 82.0,
-          "count": 123
+          "avg": 85.3,
+          "median": 81.8,
+          "count": 124
         },
         {
-          "avg": 89.1,
-          "median": 89.3,
-          "count": 143
+          "avg": 88.8,
+          "median": 88.2,
+          "count": 145
         },
         {
-          "avg": 85.0,
+          "avg": 85.1,
           "median": 83.3,
-          "count": 126
+          "count": 128
         },
         {
-          "avg": 83.7,
-          "median": 77.5,
-          "count": 110
+          "avg": 83.4,
+          "median": 76.5,
+          "count": 117
         },
         {
-          "avg": 83.6,
-          "median": 76.7,
-          "count": 79
+          "avg": 84.6,
+          "median": 78.3,
+          "count": 82
         },
         {
-          "avg": 86.0,
-          "median": 82.4,
-          "count": 44
+          "avg": 84.4,
+          "median": 80.3,
+          "count": 58
         }
       ],
       "松山區": [
-        {
-          "avg": 88.6,
-          "median": 85.9,
-          "count": 80
-        },
         {
           "avg": 88.1,
           "median": 86.8,
@@ -628,14 +599,14 @@
           "count": 70
         },
         {
-          "avg": 91.5,
+          "avg": 91.4,
           "median": 90.1,
           "count": 76
         },
         {
-          "avg": 91.1,
-          "median": 87.2,
-          "count": 81
+          "avg": 91.2,
+          "median": 87.5,
+          "count": 82
         },
         {
           "avg": 98.4,
@@ -643,9 +614,9 @@
           "count": 65
         },
         {
-          "avg": 92.4,
-          "median": 90.5,
-          "count": 56
+          "avg": 91.7,
+          "median": 89.6,
+          "count": 58
         },
         {
           "avg": 90.2,
@@ -653,22 +624,17 @@
           "count": 54
         },
         {
-          "avg": 97.5,
+          "avg": 96.7,
           "median": 91.4,
-          "count": 41
+          "count": 47
         },
         {
-          "avg": 103.1,
-          "median": 87.5,
-          "count": 15
+          "avg": 97.0,
+          "median": 87.2,
+          "count": 22
         }
       ],
       "大安區": [
-        {
-          "avg": 111.0,
-          "median": 108.2,
-          "count": 143
-        },
         {
           "avg": 108.9,
           "median": 103.0,
@@ -760,9 +726,9 @@
           "count": 112
         },
         {
-          "avg": 104.7,
-          "median": 101.6,
-          "count": 93
+          "avg": 106.5,
+          "median": 101.7,
+          "count": 94
         },
         {
           "avg": 105.3,
@@ -782,40 +748,35 @@
         {
           "avg": 107.5,
           "median": 104.1,
-          "count": 105
+          "count": 107
         },
         {
           "avg": 111.9,
           "median": 103.2,
-          "count": 100
+          "count": 102
         },
         {
           "avg": 107.1,
           "median": 102.4,
-          "count": 87
+          "count": 91
         },
         {
-          "avg": 106.3,
+          "avg": 105.9,
           "median": 98.2,
-          "count": 86
+          "count": 89
         },
         {
-          "avg": 108.1,
-          "median": 105.5,
-          "count": 57
+          "avg": 107.2,
+          "median": 103.2,
+          "count": 67
         },
         {
-          "avg": 110.7,
+          "avg": 110.3,
           "median": 101.7,
-          "count": 39
+          "count": 43
         }
       ],
       "萬華區": [
-        {
-          "avg": 66.1,
-          "median": 64.8,
-          "count": 96
-        },
         {
           "avg": 66.6,
           "median": 67.0,
@@ -937,32 +898,27 @@
           "count": 50
         },
         {
-          "avg": 69.1,
-          "median": 64.6,
-          "count": 39
+          "avg": 69.2,
+          "median": 64.7,
+          "count": 40
         },
         {
           "avg": 65.5,
-          "median": 63.3,
-          "count": 43
+          "median": 64.3,
+          "count": 44
         },
         {
-          "avg": 67.2,
-          "median": 68.2,
-          "count": 27
+          "avg": 64.8,
+          "median": 63.8,
+          "count": 34
         },
         {
-          "avg": 63.4,
-          "median": 65.0,
-          "count": 21
+          "avg": 64.0,
+          "median": 65.8,
+          "count": 26
         }
       ],
       "信義區": [
-        {
-          "avg": 90.6,
-          "median": 87.0,
-          "count": 117
-        },
         {
           "avg": 86.1,
           "median": 80.8,
@@ -1069,9 +1025,9 @@
           "count": 55
         },
         {
-          "avg": 91.2,
-          "median": 83.4,
-          "count": 74
+          "avg": 91.9,
+          "median": 83.8,
+          "count": 75
         },
         {
           "avg": 93.8,
@@ -1079,37 +1035,32 @@
           "count": 90
         },
         {
-          "avg": 102.8,
-          "median": 90.8,
-          "count": 69
-        },
-        {
-          "avg": 94.5,
-          "median": 84.2,
+          "avg": 103.7,
+          "median": 90.9,
           "count": 70
         },
         {
-          "avg": 93.3,
-          "median": 84.7,
-          "count": 64
+          "avg": 96.0,
+          "median": 84.9,
+          "count": 72
         },
         {
-          "avg": 85.7,
-          "median": 84.4,
-          "count": 39
+          "avg": 94.6,
+          "median": 85.4,
+          "count": 66
         },
         {
-          "avg": 99.6,
-          "median": 95.8,
-          "count": 25
+          "avg": 85.0,
+          "median": 84.1,
+          "count": 40
+        },
+        {
+          "avg": 89.3,
+          "median": 83.8,
+          "count": 41
         }
       ],
       "士林區": [
-        {
-          "avg": 74.2,
-          "median": 68.3,
-          "count": 115
-        },
         {
           "avg": 71.8,
           "median": 70.0,
@@ -1221,42 +1172,37 @@
           "count": 68
         },
         {
+          "avg": 71.2,
+          "median": 66.9,
+          "count": 70
+        },
+        {
+          "avg": 66.6,
+          "median": 69.0,
+          "count": 57
+        },
+        {
+          "avg": 74.2,
+          "median": 69.2,
+          "count": 46
+        },
+        {
+          "avg": 72.4,
+          "median": 67.3,
+          "count": 60
+        },
+        {
           "avg": 71.1,
-          "median": 66.9,
-          "count": 69
+          "median": 63.8,
+          "count": 39
         },
         {
-          "avg": 66.2,
-          "median": 67.7,
-          "count": 56
-        },
-        {
-          "avg": 74.4,
-          "median": 69.5,
-          "count": 45
-        },
-        {
-          "avg": 70.2,
-          "median": 66.9,
-          "count": 56
-        },
-        {
-          "avg": 72.0,
-          "median": 65.4,
-          "count": 33
-        },
-        {
-          "avg": 64.8,
+          "avg": 66.5,
           "median": 65.0,
-          "count": 18
+          "count": 22
         }
       ],
       "北投區": [
-        {
-          "avg": 57.9,
-          "median": 55.8,
-          "count": 111
-        },
         {
           "avg": 59.0,
           "median": 60.6,
@@ -1349,8 +1295,8 @@
         },
         {
           "avg": 57.6,
-          "median": 52.8,
-          "count": 59
+          "median": 53.3,
+          "count": 60
         },
         {
           "avg": 56.6,
@@ -1378,32 +1324,27 @@
           "count": 69
         },
         {
-          "avg": 66.1,
-          "median": 62.7,
-          "count": 69
+          "avg": 66.6,
+          "median": 63.1,
+          "count": 70
         },
         {
-          "avg": 62.6,
+          "avg": 62.2,
           "median": 60.3,
-          "count": 51
+          "count": 52
         },
         {
-          "avg": 57.3,
+          "avg": 57.5,
           "median": 56.9,
-          "count": 54
+          "count": 56
         },
         {
-          "avg": 50.6,
-          "median": 45.1,
-          "count": 19
+          "avg": 52.5,
+          "median": 46.4,
+          "count": 25
         }
       ],
       "內湖區": [
-        {
-          "avg": 71.3,
-          "median": 69.7,
-          "count": 151
-        },
         {
           "avg": 75.9,
           "median": 70.5,
@@ -1511,8 +1452,8 @@
         },
         {
           "avg": 74.2,
-          "median": 70.1,
-          "count": 92
+          "median": 70.0,
+          "count": 93
         },
         {
           "avg": 77.0,
@@ -1520,37 +1461,32 @@
           "count": 83
         },
         {
-          "avg": 75.1,
+          "avg": 75.3,
           "median": 75.9,
-          "count": 93
+          "count": 94
         },
         {
-          "avg": 74.8,
-          "median": 71.2,
-          "count": 93
+          "avg": 74.6,
+          "median": 70.7,
+          "count": 94
         },
         {
           "avg": 75.8,
           "median": 74.5,
-          "count": 84
+          "count": 86
         },
         {
-          "avg": 77.9,
+          "avg": 78.2,
           "median": 77.2,
-          "count": 58
+          "count": 64
         },
         {
-          "avg": 79.6,
-          "median": 82.7,
-          "count": 35
+          "avg": 79.7,
+          "median": 81.9,
+          "count": 44
         }
       ],
       "南港區": [
-        {
-          "avg": 81.5,
-          "median": 83.2,
-          "count": 62
-        },
         {
           "avg": 74.6,
           "median": 74.0,
@@ -1662,9 +1598,9 @@
           "count": 29
         },
         {
-          "avg": 74.7,
-          "median": 73.2,
-          "count": 33
+          "avg": 74.6,
+          "median": 72.5,
+          "count": 34
         },
         {
           "avg": 83.4,
@@ -1682,22 +1618,17 @@
           "count": 20
         },
         {
-          "avg": 69.2,
-          "median": 63.9,
-          "count": 18
+          "avg": 70.2,
+          "median": 64.1,
+          "count": 19
         },
         {
-          "avg": 90.3,
-          "median": 91.2,
-          "count": 10
+          "avg": 84.9,
+          "median": 81.0,
+          "count": 17
         }
       ],
       "文山區": [
-        {
-          "avg": 61.3,
-          "median": 58.7,
-          "count": 121
-        },
         {
           "avg": 64.0,
           "median": 60.4,
@@ -1814,9 +1745,9 @@
           "count": 81
         },
         {
-          "avg": 64.1,
-          "median": 63.1,
-          "count": 69
+          "avg": 64.4,
+          "median": 63.2,
+          "count": 70
         },
         {
           "avg": 58.9,
@@ -1824,29 +1755,24 @@
           "count": 53
         },
         {
-          "avg": 63.2,
-          "median": 59.7,
-          "count": 62
+          "avg": 62.8,
+          "median": 59.8,
+          "count": 67
         },
         {
-          "avg": 62.9,
-          "median": 61.9,
-          "count": 57
+          "avg": 63.8,
+          "median": 62.6,
+          "count": 64
         },
         {
-          "avg": 58.1,
-          "median": 56.8,
-          "count": 23
+          "avg": 63.8,
+          "median": 63.8,
+          "count": 38
         }
       ]
     },
     "elevator_used": {
       "中正區": [
-        {
-          "avg": 99.7,
-          "median": 98.9,
-          "count": 64
-        },
         {
           "avg": 104.3,
           "median": 95.6,
@@ -1963,9 +1889,9 @@
           "count": 36
         },
         {
-          "avg": 109.4,
-          "median": 105.2,
-          "count": 39
+          "avg": 113.0,
+          "median": 105.5,
+          "count": 40
         },
         {
           "avg": 107.8,
@@ -1973,27 +1899,22 @@
           "count": 37
         },
         {
-          "avg": 109.8,
-          "median": 102.2,
-          "count": 34
+          "avg": 110.2,
+          "median": 104.0,
+          "count": 38
         },
         {
-          "avg": 106.0,
-          "median": 102.0,
-          "count": 28
+          "avg": 106.1,
+          "median": 100.0,
+          "count": 31
         },
         {
-          "avg": 106.7,
-          "median": 93.2,
-          "count": 12
+          "avg": 106.6,
+          "median": 95.7,
+          "count": 21
         }
       ],
       "大同區": [
-        {
-          "avg": 77.9,
-          "median": 79.4,
-          "count": 37
-        },
         {
           "avg": 81.3,
           "median": 74.2,
@@ -2106,8 +2027,8 @@
         },
         {
           "avg": 87.5,
-          "median": 85.9,
-          "count": 33
+          "median": 85.8,
+          "count": 34
         },
         {
           "avg": 81.0,
@@ -2115,9 +2036,9 @@
           "count": 22
         },
         {
-          "avg": 80.3,
-          "median": 82.2,
-          "count": 20
+          "avg": 79.9,
+          "median": 80.5,
+          "count": 21
         },
         {
           "avg": 88.3,
@@ -2130,17 +2051,12 @@
           "count": 12
         },
         {
-          "avg": 79.0,
-          "median": 83.8,
-          "count": 15
+          "avg": 78.4,
+          "median": 83.2,
+          "count": 16
         }
       ],
       "中山區": [
-        {
-          "avg": 87.9,
-          "median": 82.3,
-          "count": 188
-        },
         {
           "avg": 87.7,
           "median": 85.1,
@@ -2252,42 +2168,37 @@
           "count": 93
         },
         {
-          "avg": 87.1,
-          "median": 83.8,
-          "count": 104
+          "avg": 86.9,
+          "median": 83.3,
+          "count": 105
         },
         {
-          "avg": 90.0,
-          "median": 89.7,
-          "count": 124
+          "avg": 89.7,
+          "median": 88.8,
+          "count": 126
         },
         {
           "avg": 87.4,
           "median": 87.9,
-          "count": 109
+          "count": 111
         },
         {
-          "avg": 85.0,
-          "median": 80.0,
-          "count": 95
+          "avg": 84.5,
+          "median": 78.7,
+          "count": 102
         },
         {
-          "avg": 85.4,
-          "median": 82.1,
-          "count": 65
+          "avg": 86.6,
+          "median": 83.5,
+          "count": 68
         },
         {
-          "avg": 86.7,
+          "avg": 85.7,
           "median": 82.8,
-          "count": 39
+          "count": 49
         }
       ],
       "松山區": [
-        {
-          "avg": 91.2,
-          "median": 91.2,
-          "count": 56
-        },
         {
           "avg": 90.6,
           "median": 90.9,
@@ -2394,14 +2305,14 @@
           "count": 54
         },
         {
-          "avg": 94.3,
+          "avg": 94.1,
           "median": 90.2,
           "count": 55
         },
         {
-          "avg": 95.4,
-          "median": 91.3,
-          "count": 64
+          "avg": 95.5,
+          "median": 91.8,
+          "count": 65
         },
         {
           "avg": 98.4,
@@ -2409,9 +2320,9 @@
           "count": 51
         },
         {
-          "avg": 95.1,
+          "avg": 94.9,
           "median": 93.9,
-          "count": 44
+          "count": 45
         },
         {
           "avg": 94.3,
@@ -2419,22 +2330,17 @@
           "count": 40
         },
         {
-          "avg": 101.6,
-          "median": 97.1,
-          "count": 32
+          "avg": 100.2,
+          "median": 96.9,
+          "count": 37
         },
         {
-          "avg": 111.5,
-          "median": 103.4,
-          "count": 12
+          "avg": 107.0,
+          "median": 92.0,
+          "count": 15
         }
       ],
       "大安區": [
-        {
-          "avg": 114.5,
-          "median": 110.8,
-          "count": 125
-        },
         {
           "avg": 111.9,
           "median": 104.2,
@@ -2526,9 +2432,9 @@
           "count": 87
         },
         {
-          "avg": 107.8,
-          "median": 103.2,
-          "count": 69
+          "avg": 110.2,
+          "median": 103.7,
+          "count": 70
         },
         {
           "avg": 108.7,
@@ -2546,42 +2452,37 @@
           "count": 106
         },
         {
-          "avg": 113.1,
-          "median": 106.2,
-          "count": 77
+          "avg": 112.8,
+          "median": 106.1,
+          "count": 78
         },
         {
-          "avg": 115.9,
+          "avg": 115.6,
+          "median": 108.9,
+          "count": 85
+        },
+        {
+          "avg": 110.2,
+          "median": 104.3,
+          "count": 72
+        },
+        {
+          "avg": 108.2,
+          "median": 99.9,
+          "count": 66
+        },
+        {
+          "avg": 111.3,
+          "median": 105.5,
+          "count": 55
+        },
+        {
+          "avg": 116.7,
           "median": 109.2,
-          "count": 84
-        },
-        {
-          "avg": 109.8,
-          "median": 104.1,
-          "count": 69
-        },
-        {
-          "avg": 108.8,
-          "median": 98.9,
-          "count": 63
-        },
-        {
-          "avg": 112.2,
-          "median": 107.3,
-          "count": 47
-        },
-        {
-          "avg": 117.9,
-          "median": 109.2,
-          "count": 32
+          "count": 36
         }
       ],
       "萬華區": [
-        {
-          "avg": 71.7,
-          "median": 71.4,
-          "count": 66
-        },
         {
           "avg": 68.4,
           "median": 69.2,
@@ -2703,32 +2604,27 @@
           "count": 37
         },
         {
-          "avg": 71.1,
-          "median": 67.4,
-          "count": 31
+          "avg": 71.3,
+          "median": 68.9,
+          "count": 32
         },
         {
-          "avg": 69.7,
-          "median": 68.1,
-          "count": 34
+          "avg": 69.6,
+          "median": 67.6,
+          "count": 35
         },
         {
-          "avg": 68.0,
-          "median": 74.1,
-          "count": 16
+          "avg": 67.3,
+          "median": 72.9,
+          "count": 19
         },
         {
-          "avg": 64.7,
-          "median": 66.5,
-          "count": 17
+          "avg": 65.8,
+          "median": 67.5,
+          "count": 21
         }
       ],
       "信義區": [
-        {
-          "avg": 100.6,
-          "median": 94.0,
-          "count": 70
-        },
         {
           "avg": 91.0,
           "median": 86.5,
@@ -2835,9 +2731,9 @@
           "count": 31
         },
         {
-          "avg": 101.8,
+          "avg": 102.8,
           "median": 88.3,
-          "count": 46
+          "count": 47
         },
         {
           "avg": 110.6,
@@ -2845,19 +2741,19 @@
           "count": 51
         },
         {
-          "avg": 114.1,
-          "median": 96.6,
-          "count": 50
+          "avg": 115.1,
+          "median": 96.8,
+          "count": 51
         },
         {
-          "avg": 111.8,
-          "median": 105.3,
-          "count": 37
-        },
-        {
-          "avg": 103.0,
-          "median": 93.5,
+          "avg": 113.7,
+          "median": 105.7,
           "count": 39
+        },
+        {
+          "avg": 104.7,
+          "median": 95.0,
+          "count": 41
         },
         {
           "avg": 87.5,
@@ -2865,17 +2761,12 @@
           "count": 26
         },
         {
-          "avg": 113.1,
-          "median": 105.5,
-          "count": 17
+          "avg": 109.9,
+          "median": 103.4,
+          "count": 22
         }
       ],
       "士林區": [
-        {
-          "avg": 81.8,
-          "median": 76.5,
-          "count": 65
-        },
         {
           "avg": 80.1,
           "median": 77.7,
@@ -2988,28 +2879,28 @@
         },
         {
           "avg": 81.9,
-          "median": 78.2,
-          "count": 33
+          "median": 79.4,
+          "count": 34
         },
         {
-          "avg": 80.2,
+          "avg": 80.4,
           "median": 75.7,
-          "count": 25
+          "count": 26
         },
         {
-          "avg": 80.2,
+          "avg": 80.3,
           "median": 78.1,
           "count": 28
         },
         {
-          "avg": 75.1,
+          "avg": 78.2,
           "median": 77.1,
-          "count": 33
+          "count": 37
         },
         {
-          "avg": 83.6,
-          "median": 77.6,
-          "count": 14
+          "avg": 81.5,
+          "median": 75.3,
+          "count": 15
         },
         {
           "avg": 77.6,
@@ -3018,11 +2909,6 @@
         }
       ],
       "北投區": [
-        {
-          "avg": 62.6,
-          "median": 59.1,
-          "count": 63
-        },
         {
           "avg": 60.3,
           "median": 61.6,
@@ -3114,9 +3000,9 @@
           "count": 39
         },
         {
-          "avg": 60.0,
-          "median": 55.5,
-          "count": 37
+          "avg": 59.9,
+          "median": 56.7,
+          "count": 38
         },
         {
           "avg": 59.8,
@@ -3144,32 +3030,27 @@
           "count": 46
         },
         {
-          "avg": 67.0,
-          "median": 66.0,
-          "count": 47
+          "avg": 67.7,
+          "median": 66.1,
+          "count": 48
         },
         {
-          "avg": 68.3,
-          "median": 64.8,
-          "count": 28
+          "avg": 67.4,
+          "median": 64.4,
+          "count": 29
         },
         {
-          "avg": 59.0,
-          "median": 56.0,
-          "count": 33
+          "avg": 59.4,
+          "median": 56.9,
+          "count": 34
         },
         {
-          "avg": 52.1,
-          "median": 45.1,
-          "count": 15
+          "avg": 54.2,
+          "median": 46.4,
+          "count": 19
         }
       ],
       "內湖區": [
-        {
-          "avg": 78.5,
-          "median": 77.9,
-          "count": 92
-        },
         {
           "avg": 84.1,
           "median": 80.1,
@@ -3291,32 +3172,27 @@
           "count": 72
         },
         {
-          "avg": 81.4,
-          "median": 82.2,
-          "count": 59
+          "avg": 81.1,
+          "median": 81.6,
+          "count": 60
         },
         {
-          "avg": 80.5,
-          "median": 79.6,
-          "count": 63
+          "avg": 80.2,
+          "median": 79.1,
+          "count": 64
         },
         {
-          "avg": 87.6,
-          "median": 88.9,
-          "count": 40
+          "avg": 87.3,
+          "median": 88.7,
+          "count": 43
         },
         {
-          "avg": 83.6,
-          "median": 83.9,
-          "count": 26
+          "avg": 84.3,
+          "median": 83.8,
+          "count": 33
         }
       ],
       "南港區": [
-        {
-          "avg": 87.6,
-          "median": 87.4,
-          "count": 39
-        },
         {
           "avg": 83.5,
           "median": 82.3,
@@ -3428,9 +3304,9 @@
           "count": 21
         },
         {
-          "avg": 80.5,
-          "median": 82.9,
-          "count": 24
+          "avg": 80.1,
+          "median": 80.4,
+          "count": 25
         },
         {
           "avg": 92.9,
@@ -3448,22 +3324,17 @@
           "count": 12
         },
         {
-          "avg": 79.2,
-          "median": 84.0,
-          "count": 11
+          "avg": 80.0,
+          "median": 86.2,
+          "count": 12
         },
         {
-          "avg": 95.2,
-          "median": 96.0,
-          "count": 8
+          "avg": 88.6,
+          "median": 86.4,
+          "count": 14
         }
       ],
       "文山區": [
-        {
-          "avg": 66.6,
-          "median": 66.1,
-          "count": 75
-        },
         {
           "avg": 68.6,
           "median": 68.0,
@@ -3580,9 +3451,9 @@
           "count": 52
         },
         {
-          "avg": 68.6,
-          "median": 68.9,
-          "count": 46
+          "avg": 68.8,
+          "median": 69.3,
+          "count": 47
         },
         {
           "avg": 62.2,
@@ -3590,19 +3461,19 @@
           "count": 34
         },
         {
-          "avg": 69.2,
+          "avg": 67.5,
+          "median": 66.5,
+          "count": 47
+        },
+        {
+          "avg": 67.8,
           "median": 68.2,
-          "count": 44
+          "count": 43
         },
         {
-          "avg": 66.9,
-          "median": 67.9,
-          "count": 38
-        },
-        {
-          "avg": 62.1,
-          "median": 64.2,
-          "count": 13
+          "avg": 69.8,
+          "median": 70.0,
+          "count": 25
         }
       ]
     }
@@ -3610,174 +3481,174 @@
   "summary": {
     "all_used": {
       "中正區": {
-        "recent3mAvg": 103.7,
-        "recent3mMedian": 96.4,
-        "recent3mCount": 92,
-        "qoqPct": 2.6,
-        "yoyPct": 2.0
+        "recent3mAvg": 104.8,
+        "recent3mMedian": 97.7,
+        "recent3mCount": 110,
+        "qoqPct": 2.5,
+        "yoyPct": 3.0
       },
       "大同區": {
-        "recent3mAvg": 76.7,
-        "recent3mMedian": 74.6,
-        "recent3mCount": 45,
-        "qoqPct": -1.7,
-        "yoyPct": 0.1
+        "recent3mAvg": 75.8,
+        "recent3mMedian": 70.8,
+        "recent3mCount": 50,
+        "qoqPct": -2.8,
+        "yoyPct": -1.0
       },
       "中山區": {
-        "recent3mAvg": 84.1,
-        "recent3mMedian": 79.2,
-        "recent3mCount": 233,
+        "recent3mAvg": 84.0,
+        "recent3mMedian": 78.5,
+        "recent3mCount": 257,
         "qoqPct": -2.9,
-        "yoyPct": 0.5
+        "yoyPct": 0.4
       },
       "松山區": {
-        "recent3mAvg": 94.7,
-        "recent3mMedian": 90.2,
-        "recent3mCount": 110,
-        "qoqPct": 1.0,
-        "yoyPct": 4.6
+        "recent3mAvg": 93.9,
+        "recent3mMedian": 90.1,
+        "recent3mCount": 123,
+        "qoqPct": 0.3,
+        "yoyPct": 3.8
       },
       "大安區": {
-        "recent3mAvg": 107.8,
-        "recent3mMedian": 101.5,
-        "recent3mCount": 182,
-        "qoqPct": -1.0,
-        "yoyPct": -0.6
+        "recent3mAvg": 107.3,
+        "recent3mMedian": 101.3,
+        "recent3mCount": 199,
+        "qoqPct": -1.5,
+        "yoyPct": -1.0
       },
       "萬華區": {
-        "recent3mAvg": 65.5,
-        "recent3mMedian": 65.0,
-        "recent3mCount": 91,
-        "qoqPct": -0.9,
-        "yoyPct": 10.6
+        "recent3mAvg": 64.9,
+        "recent3mMedian": 64.7,
+        "recent3mCount": 104,
+        "qoqPct": -2.0,
+        "yoyPct": 9.6
       },
       "信義區": {
-        "recent3mAvg": 92.2,
-        "recent3mMedian": 85.2,
-        "recent3mCount": 128,
-        "qoqPct": -4.7,
-        "yoyPct": 5.3
+        "recent3mAvg": 90.6,
+        "recent3mMedian": 84.4,
+        "recent3mCount": 147,
+        "qoqPct": -7.1,
+        "yoyPct": 3.4
       },
       "士林區": {
-        "recent3mAvg": 69.8,
+        "recent3mAvg": 70.9,
         "recent3mMedian": 65.5,
-        "recent3mCount": 107,
-        "qoqPct": -0.9,
-        "yoyPct": 1.0
+        "recent3mCount": 121,
+        "qoqPct": 0.6,
+        "yoyPct": 2.6
       },
       "北投區": {
-        "recent3mAvg": 58.5,
-        "recent3mMedian": 58.1,
-        "recent3mCount": 124,
-        "qoqPct": -7.1,
-        "yoyPct": -0.3
+        "recent3mAvg": 58.4,
+        "recent3mMedian": 57.8,
+        "recent3mCount": 133,
+        "qoqPct": -7.4,
+        "yoyPct": -0.5
       },
       "內湖區": {
-        "recent3mAvg": 77.2,
-        "recent3mMedian": 75.9,
-        "recent3mCount": 177,
-        "qoqPct": 2.1,
-        "yoyPct": 4.7
+        "recent3mAvg": 77.5,
+        "recent3mMedian": 76.4,
+        "recent3mCount": 194,
+        "qoqPct": 2.5,
+        "yoyPct": 5.2
       },
       "南港區": {
         "recent3mAvg": 78.2,
-        "recent3mMedian": 74.6,
-        "recent3mCount": 48,
-        "qoqPct": -0.3,
+        "recent3mMedian": 77.2,
+        "recent3mCount": 56,
+        "qoqPct": -0.1,
         "yoyPct": 6.5
       },
       "文山區": {
-        "recent3mAvg": 62.3,
-        "recent3mMedian": 60.1,
-        "recent3mCount": 142,
-        "qoqPct": -1.6,
-        "yoyPct": 2.8
+        "recent3mAvg": 63.4,
+        "recent3mMedian": 61.9,
+        "recent3mCount": 169,
+        "qoqPct": 0.0,
+        "yoyPct": 4.6
       }
     },
     "elevator_used": {
       "中正區": {
         "recent3mAvg": 107.9,
-        "recent3mMedian": 101.1,
-        "recent3mCount": 74,
-        "qoqPct": 1.5,
+        "recent3mMedian": 102.2,
+        "recent3mCount": 90,
+        "qoqPct": 0.3,
         "yoyPct": 3.8
       },
       "大同區": {
-        "recent3mAvg": 79.4,
-        "recent3mMedian": 82.6,
-        "recent3mCount": 37,
-        "qoqPct": -5.1,
-        "yoyPct": -0.6
+        "recent3mAvg": 79.2,
+        "recent3mMedian": 82.5,
+        "recent3mCount": 38,
+        "qoqPct": -5.3,
+        "yoyPct": -0.9
       },
       "中山區": {
-        "recent3mAvg": 85.5,
-        "recent3mMedian": 81.9,
-        "recent3mCount": 199,
-        "qoqPct": -3.2,
-        "yoyPct": 0.4
+        "recent3mAvg": 85.4,
+        "recent3mMedian": 81.3,
+        "recent3mCount": 219,
+        "qoqPct": -3.1,
+        "yoyPct": 0.2
       },
       "松山區": {
-        "recent3mAvg": 99.6,
-        "recent3mMedian": 97.4,
-        "recent3mCount": 84,
-        "qoqPct": 3.4,
-        "yoyPct": 5.7
+        "recent3mAvg": 98.8,
+        "recent3mMedian": 96.2,
+        "recent3mCount": 92,
+        "qoqPct": 2.6,
+        "yoyPct": 4.9
       },
       "大安區": {
-        "recent3mAvg": 112.0,
-        "recent3mMedian": 105.5,
-        "recent3mCount": 142,
-        "qoqPct": -1.0,
-        "yoyPct": 1.3
+        "recent3mAvg": 111.2,
+        "recent3mMedian": 104.9,
+        "recent3mCount": 157,
+        "qoqPct": -1.6,
+        "yoyPct": 0.5
       },
       "萬華區": {
         "recent3mAvg": 68.0,
         "recent3mMedian": 67.6,
-        "recent3mCount": 67,
+        "recent3mCount": 75,
         "qoqPct": -3.7,
         "yoyPct": 3.8
       },
       "信義區": {
-        "recent3mAvg": 100.2,
-        "recent3mMedian": 93.1,
-        "recent3mCount": 82,
+        "recent3mAvg": 101.0,
+        "recent3mMedian": 93.5,
+        "recent3mCount": 89,
         "qoqPct": -10.7,
-        "yoyPct": 2.3
+        "yoyPct": 3.2
       },
       "士林區": {
-        "recent3mAvg": 77.6,
-        "recent3mMedian": 77.1,
-        "recent3mCount": 55,
-        "qoqPct": -4.0,
-        "yoyPct": 0.6
+        "recent3mAvg": 78.9,
+        "recent3mMedian": 76.7,
+        "recent3mCount": 60,
+        "qoqPct": -2.5,
+        "yoyPct": 2.3
       },
       "北投區": {
-        "recent3mAvg": 61.1,
-        "recent3mMedian": 60.3,
-        "recent3mCount": 76,
-        "qoqPct": -6.7,
-        "yoyPct": -1.1
+        "recent3mAvg": 61.0,
+        "recent3mMedian": 60.4,
+        "recent3mCount": 82,
+        "qoqPct": -7.2,
+        "yoyPct": -1.3
       },
       "內湖區": {
-        "recent3mAvg": 83.3,
-        "recent3mMedian": 83.0,
-        "recent3mCount": 129,
-        "qoqPct": 2.5,
-        "yoyPct": 5.8
+        "recent3mAvg": 83.4,
+        "recent3mMedian": 82.9,
+        "recent3mCount": 140,
+        "qoqPct": 2.7,
+        "yoyPct": 6.0
       },
       "南港區": {
-        "recent3mAvg": 86.1,
-        "recent3mMedian": 86.9,
-        "recent3mCount": 31,
-        "qoqPct": 0.7,
-        "yoyPct": 6.6
+        "recent3mAvg": 85.2,
+        "recent3mMedian": 85.7,
+        "recent3mCount": 38,
+        "qoqPct": 0.0,
+        "yoyPct": 5.4
       },
       "文山區": {
-        "recent3mAvg": 67.3,
-        "recent3mMedian": 67.1,
-        "recent3mCount": 95,
-        "qoqPct": -0.1,
-        "yoyPct": 0.9
+        "recent3mAvg": 68.1,
+        "recent3mMedian": 68.2,
+        "recent3mCount": 115,
+        "qoqPct": 0.9,
+        "yoyPct": 2.1
       }
     }
   }
