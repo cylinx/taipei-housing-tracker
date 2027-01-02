@@ -6800,5 +6800,17 @@
     "parkingMethod": "坡道平面",
     "carPing": 14.63,
     "siteUniPrice": null
+  },
+  "hb_YS209115": {
+    "detailV2": true,
+    "parkingMethod": "",
+    "carPing": null,
+    "siteUniPrice": 163.98
+  },
+  "hb_WS94364": {
+    "detailV2": true,
+    "parkingMethod": "坡道平面車位",
+    "carPing": 9.65,
+    "siteUniPrice": null
   }
 }
